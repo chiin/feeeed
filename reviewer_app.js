@@ -304,8 +304,10 @@ function showAnswer() {
 }
 
 function playAudio(elementId) {
-    if (elementId === "frontAudio" && cards[0]?.front.speak_cantonese) {
-        playDeviceCantonese(cards[0].front.speak_cantonese);
+    const side = elementId === "frontAudio" ? "front" : elementId === "backAudio" ? "back" : null;
+    const speakText = side ? cards[0]?.[side]?.speak_cantonese : null;
+    if (speakText) {
+        playDeviceCantonese(speakText);
         return;
     }
     const audio = document.getElementById(elementId);

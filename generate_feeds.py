@@ -978,6 +978,7 @@ def cantonese_recall_card(card: dict) -> dict:
         "back": {
             "text": yale or characters,
             "notes": "\n\n".join(filter(None, (characters if yale and yale != characters else "", context))) or None,
+            **({"speak_cantonese": characters} if characters else {}),
         },
     }
 
