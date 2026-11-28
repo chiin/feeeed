@@ -484,6 +484,28 @@ def sentence_cards(content: dict) -> list[dict]:
     return cards
 
 
+def example_sentences_by_word_id(content: dict) -> dict[str, dict]:
+    examples = {}
+    for sentence in content.get("sentences", []):
+        payload = sentence.get("payload")
+        if not isinstance(payload, dict) or not payload.get("primary_text"):
+            continue
+        example = {
+            "text": payload["primary_text"],
+            "transliteration": payload.get("transliteration") or None,
+            "translation": payload.get("translation") or None,
+            **(
+                {"speak_cantonese": payload["primary_text"]}
+                if sentence.get("card_type") == "cantonese_device_listening"
+                else {}
+            ),
+        }
+        for word_id in sentence.get("target_word_ids", []):
+            if isinstance(word_id, str) and word_id:
+                examples[word_id] = example
+    return examples
+
+
 def promoted_word_ids(program_state: dict) -> set[str]:
     vocabulary = program_state.get("vocabulary", {})
     return {

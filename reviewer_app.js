@@ -196,6 +196,7 @@ function renderNextCard() {
     document.getElementById("frontText").innerText = card.front.text || "";
     document.getElementById("backText").innerText = card.back.text || "";
     document.getElementById("backNotes").innerText = card.back.notes || "";
+    renderExampleSentence(card.back.example_sentence || null);
     renderCharacterLinks(card.character_links || []);
     renderMedia("front", card.front);
     renderMedia("back", card.back);
@@ -205,6 +206,44 @@ function renderNextCard() {
         document.getElementById(`int-${index + 1}`).innerText =
             previews[rating] || (rating === "again" ? "10m" : "");
     });
+}
+
+function renderExampleSentence(example) {
+    const container = document.getElementById("exampleSentence");
+    const body = document.getElementById("exampleSentenceBody");
+    const toggleBtn = document.getElementById("exampleSentenceBtn");
+    const audioBtn = document.getElementById("exampleSentenceAudioBtn");
+    body.style.display = "none";
+    toggleBtn.textContent = "Show example sentence";
+    if (!example || !example.text) {
+        container.style.display = "none";
+        return;
+    }
+    container.style.display = "block";
+    document.getElementById("exampleSentenceText").innerText = example.text;
+    const transliteration = document.getElementById("exampleSentenceTransliteration");
+    transliteration.innerText = example.transliteration || "";
+    transliteration.style.display = example.transliteration ? "block" : "none";
+    const translation = document.getElementById("exampleSentenceTranslation");
+    translation.innerText = example.translation || "";
+    translation.style.display = example.translation ? "block" : "none";
+    audioBtn.style.display = example.speak_cantonese ? "inline-block" : "none";
+    if (example.speak_cantonese && window.speechSynthesis) {
+        window.speechSynthesis.getVoices();
+    }
+}
+
+function toggleExampleSentence() {
+    const body = document.getElementById("exampleSentenceBody");
+    const toggleBtn = document.getElementById("exampleSentenceBtn");
+    const expanded = body.style.display === "block";
+    body.style.display = expanded ? "none" : "block";
+    toggleBtn.textContent = expanded ? "Show example sentence" : "Hide example sentence";
+}
+
+function playExampleSentence() {
+    const speakText = cards[0]?.back?.example_sentence?.speak_cantonese;
+    if (speakText) playDeviceCantonese(speakText);
 }
 
 function renderCharacterLinks(links) {

@@ -76,6 +76,28 @@
         }
         .answer-text { color: #30d158; font-size: 1.3rem; font-weight: 600; }
         .notes-text { margin-top: 8px; color: #8e8e93; font-size: .95rem; font-style: italic; }
+        .example-sentence { display: none; margin-top: 16px; }
+        .example-toggle {
+            padding: 6px 14px;
+            border: 1px solid #48484a;
+            border-radius: 16px;
+            background: #3a3a3c;
+            color: #64d2ff;
+            font-size: .85rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .example-sentence-body {
+            display: none;
+            margin-top: 12px;
+            padding: 12px 14px;
+            border: 1px solid #3a3a3c;
+            border-radius: 12px;
+            background: #1c1c1e;
+            text-align: center;
+        }
+        .example-sentence-text { color: #fff; font-size: 1.05rem; font-weight: 600; line-height: 1.45; }
+        .example-sentence-translation { margin-top: 6px; color: #d1d1d6; font-size: .95rem; }
         .character-links { display: none; margin-top: 18px; }
         .character-links-label { margin-bottom: 8px; color: #8e8e93; font-size: .85rem; }
         .character-link {
@@ -215,6 +237,15 @@
                     <img id="backImage" class="card-img" alt="">
                     <button id="backAudioBtn" class="audio-btn" onclick="playAudio('backAudio')">Play Audio</button>
                     <div id="backNotes" class="notes-text"></div>
+                    <div id="exampleSentence" class="example-sentence">
+                        <button id="exampleSentenceBtn" class="example-toggle" type="button" onclick="toggleExampleSentence()">Show example sentence</button>
+                        <div id="exampleSentenceBody" class="example-sentence-body">
+                            <div id="exampleSentenceText" class="example-sentence-text"></div>
+                            <div id="exampleSentenceTransliteration" class="notes-text"></div>
+                            <div id="exampleSentenceTranslation" class="example-sentence-translation"></div>
+                            <button id="exampleSentenceAudioBtn" class="audio-btn" type="button" onclick="playExampleSentence()">Play Cantonese</button>
+                        </div>
+                    </div>
                     <div id="characterLinks" class="character-links"></div>
                 </div>
             </div>
@@ -275,6 +306,6 @@
     </div>
 
     <script src="reviewer_state.js?v=8"></script>
-    <script src="reviewer_app.js?v=11"></script>
+    <script src="reviewer_app.js?v=12"></script>
 </body>
 </html>

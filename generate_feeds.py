@@ -31,6 +31,7 @@ from sentence_program import (
     build_combined_snapshot,
     controls_source_new_cards,
     eligible_source_word_ids,
+    example_sentences_by_word_id,
     load_sentence_content,
     prepare_sentence_program,
     prune_sentence_audio,
@@ -681,6 +682,7 @@ def main():
             preprocessed_anki_streams.add(dispatch_deck_id)
     generated_card_overrides = {}
     gated_new_cards = {}
+    example_sentences_by_stream = {}
     sentence_content_updates = {}
     sentence_content_programs = {}
     sentence_program_contexts = {}
@@ -741,6 +743,9 @@ def main():
             run_now,
         )
         generated_card_overrides[sentence_stream_id] = sentence_cards(content)
+        example_sentences_by_stream[source_stream_id] = example_sentences_by_word_id(
+            content
+        )
         sentence_content_updates[content_path] = content
         sentence_content_programs[content_path] = program_id
         sentence_program_contexts[sentence_stream_id] = (
@@ -861,6 +866,7 @@ def main():
                 eligible_new_card_ids=gated_new_cards.get(stream_key),
                 after_review_events=after_review_events,
                 reviews_preprocessed=stream_key in preprocessed_anki_streams,
+                example_sentences=example_sentences_by_stream.get(stream_key),
             )
             if snapshot is not None:
                 anki_snapshots[stream_key] = snapshot
@@ -1169,6 +1175,7 @@ def process_anki_deck(
     eligible_new_card_ids: set[str] | None = None,
     after_review_events=None,
     reviews_preprocessed: bool = False,
+    example_sentences: dict[str, dict] | None = None,
 ):
     now = now or datetime.now(timezone.utc)
     if all_cards_override is None:
@@ -1247,6 +1254,11 @@ def process_anki_deck(
     if stream_key == "cantonese_vocab":
         # Reverse only the review view: generation still targets the Cantonese form.
         compiled_payload["cards"] = [cantonese_recall_card(card) for card in compiled_payload["cards"]]
+    if example_sentences:
+        for card in compiled_payload["cards"]:
+            example = example_sentences.get(card["id"])
+            if example:
+                card["back"] = {**card["back"], "example_sentence": example}
     if not compiled_payload["cards"]:
         print(f"[{stream_key}] No cards due today!")
 
