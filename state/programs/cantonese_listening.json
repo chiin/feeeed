@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 20,
+  "revision": 21,
   "vocabulary": {
     "yue-0001": {
       "status": "sentence_reinforcement",
@@ -271,6 +271,12 @@
       "sentence_pass_count": 0,
       "introduced_at": "2026-11-28T05:22:47.125703Z",
       "introduction_strategy": "sentence_discovery"
+    },
+    "cantonese_listening-discovered-bb1ba8d2a950daa6": {
+      "status": "sentence_complete",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-11-28T05:22:47.125703Z",
+      "introduction_strategy": "sentence_discovery"
     }
   },
   "processed_events": {
@@ -337,8 +343,9 @@
       "pronunciation": "m\u00e1t yeh",
       "source_sentence_id": "cantonese_listening-2026-11-28-yue-0031",
       "source_sentence_text": "\u6211\u5514\u6e05\u695a\u4f62\u8b1b\u5605\u4e5c\u5622\u3002",
-      "status": "pending",
-      "created_at": "2026-11-28T05:22:47.125703Z"
+      "status": "approved",
+      "created_at": "2026-11-28T05:22:47.125703Z",
+      "decided_at": "2026-11-28T18:35:43.541000Z"
     },
     "cantonese_listening-discovered-743bcc90a4bc81c9": {
       "surface_form": "\u8001\u53cb",
@@ -393,6 +400,10 @@
     },
     "5af82a55-1826-4181-b212-2909d9b5b25b": {
       "processed_at": "2026-11-28T18:36:34.928526Z",
+      "status": "applied"
+    },
+    "189c1ac3-4f48-46a6-99ec-ca0cf4e775dc": {
+      "processed_at": "2026-11-28T18:39:05.518678Z",
       "status": "applied"
     }
   },
