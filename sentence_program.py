@@ -506,6 +506,33 @@ def example_sentences_by_word_id(content: dict) -> dict[str, dict]:
     return examples
 
 
+def _active_review_word_ids(source_stream_state: dict) -> set[str]:
+    batch = source_stream_state.get("daily_batch") or {}
+    word_ids = set(batch.get("card_ids") or [])
+    for entry in batch.get("active") or []:
+        if isinstance(entry, dict) and isinstance(entry.get("card_id"), str):
+            word_ids.add(entry["card_id"])
+    return word_ids
+
+
+def _prioritize_review_candidates(
+    candidates: list[dict],
+    source_stream_state: dict,
+) -> list[dict]:
+    active_batch_ids = _active_review_word_ids(source_stream_state)
+    reviewed_ids = set(source_stream_state.get("cards") or {})
+
+    def priority(item: dict) -> int:
+        word_id = item["id"]
+        if word_id in active_batch_ids:
+            return 0
+        if word_id in reviewed_ids:
+            return 1
+        return 2
+
+    return sorted(candidates, key=priority)
+
+
 def promoted_word_ids(program_state: dict) -> set[str]:
     vocabulary = program_state.get("vocabulary", {})
     return {
@@ -1879,11 +1906,14 @@ def prepare_sentence_program(
         target_count = min(daily_target, available_slots)
         previously_exposed = set(program_state["grandfathered_word_ids"])
         if trigger == "catalog_order":
-            candidates = [
-                item
-                for word_id, item in vocabulary.items()
-                if word_id not in tracked
-            ][:target_count]
+            candidates = _prioritize_review_candidates(
+                [
+                    item
+                    for word_id, item in vocabulary.items()
+                    if word_id not in tracked
+                ],
+                source_stream_state,
+            )[:target_count]
         elif strategy == "sentence_first":
             candidates = [
                 item
@@ -1895,15 +1925,20 @@ def prepare_sentence_program(
                 )
             ][:target_count]
         else:
-            candidates = [
-                item
-                for word_id, item in vocabulary.items()
-                if (
-                    word_id not in tracked
-                    and _passing_review_count(source_scheduler_cards.get(word_id))
-                    >= minimum_passing_reviews
-                )
-            ][:target_count]
+            candidates = _prioritize_review_candidates(
+                [
+                    item
+                    for word_id, item in vocabulary.items()
+                    if (
+                        word_id not in tracked
+                        and _passing_review_count(
+                            source_scheduler_cards.get(word_id)
+                        )
+                        >= minimum_passing_reviews
+                    )
+                ],
+                source_stream_state,
+            )[:target_count]
 
         if candidates:
             generated_targets = [
