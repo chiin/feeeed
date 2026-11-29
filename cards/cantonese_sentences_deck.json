@@ -5,12 +5,12 @@
   "front_text_scale": 1.0,
   "batch_id": "2026-11-29",
   "batch_date": "2026-11-29",
-  "compiled_at": "2026-11-29T06:11:32.130052Z",
-  "state_revision": 14,
+  "compiled_at": "2026-11-29T06:12:11.827594Z",
+  "state_revision": 16,
   "daily_progress": {
     "total": 17,
-    "new": 9,
-    "review": 8,
+    "new": 8,
+    "review": 9,
     "done": 0
   },
   "processed_event_ids": [
@@ -23,7 +23,9 @@
     "4e8d3140-4312-49ad-9f51-818158e85bce",
     "3ef8a57a-884b-44a8-9497-432c127a1f34",
     "c0df6a79-456f-4a2d-acde-ae23f4fa979b",
-    "e9f93307-400a-4a8c-9d97-c3b550bcf9fc"
+    "e9f93307-400a-4a8c-9d97-c3b550bcf9fc",
+    "e9d5ceba-ec80-4925-a321-4d65da75f4b6",
+    "8695b447-cd64-43da-8343-872e1365bfce"
   ],
   "cards": [
     {
@@ -231,62 +233,6 @@
       }
     },
     {
-      "id": "cantonese_listening-2026-11-26-yue-0003",
-      "front": {
-        "text": "",
-        "speak_cantonese": "\u9ede\u89e3\u4f60\u4eca\u65e5\u5481\u9072\uff1f",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Why are you so late today?",
-        "notes": "D\u00edm g\u00e1ai n\u00e9ih g\u0101m yaht gam ch\u00ech?\n\n\u9ede\u89e3\u4f60\u4eca\u65e5\u5481\u9072\uff1f\n\n\u9ede\u89e3 is an interrogative adverb meaning \u201cwhy\u201d and introduces the question."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-11-28T05:27:39.861000Z",
-        "next_due_at": "2026-11-28T05:37:39.861000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "3d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-26-yue-0008",
-      "front": {
-        "text": "",
-        "speak_cantonese": "\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "He works at night and sleeps in the afternoon.",
-        "notes": "K\u00e9uih jeh m\u00e1ahn juhk g\u016bng, ngaam jauh fan gaau.\n\n\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002\n\n\u505a\u5de5 is a verb phrase meaning \u201cto work/do a job\u201d and is the main predicate."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "cantonese_listening-2026-11-26-yue-0010",
       "front": {
         "text": "",
@@ -488,6 +434,74 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-11-29T06:06:09.303000Z",
         "next_due_at": "2026-11-29T06:16:09.303000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "cantonese_listening-2026-11-26-yue-0003",
+      "front": {
+        "text": "",
+        "speak_cantonese": "\u9ede\u89e3\u4f60\u4eca\u65e5\u5481\u9072\uff1f",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Why are you so late today?",
+        "notes": "D\u00edm g\u00e1ai n\u00e9ih g\u0101m yaht gam ch\u00ech?\n\n\u9ede\u89e3\u4f60\u4eca\u65e5\u5481\u9072\uff1f\n\n\u9ede\u89e3 is an interrogative adverb meaning \u201cwhy\u201d and introduces the question."
+      },
+      "presentation": "audio_only",
+      "available_at": "2026-11-29T06:21:02.292000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.10088578982099844,
+        "difficulty": 8.806304468856837,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-11-29T06:11:02.292000Z",
+        "next_due_at": "2026-11-29T06:21:02.292000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "cantonese_listening-2026-11-26-yue-0008",
+      "front": {
+        "text": "",
+        "speak_cantonese": "\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "He works at night and sleeps in the afternoon.",
+        "notes": "K\u00e9uih jeh m\u00e1ahn juhk g\u016bng, ngaam jauh fan gaau.\n\n\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002\n\n\u505a\u5de5 is a verb phrase meaning \u201cto work/do a job\u201d and is the main predicate."
+      },
+      "presentation": "audio_only",
+      "available_at": "2026-11-29T06:21:43.170000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-11-29T06:11:43.170000Z",
+        "next_due_at": "2026-11-29T06:21:43.170000Z"
       },
       "schedule_previews": {
         "again": "10m",
