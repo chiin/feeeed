@@ -439,7 +439,10 @@ def save_sentence_content(path: Path, content: dict) -> None:
         temporary_path.unlink(missing_ok=True)
 
 
-def sentence_cards(content: dict) -> list[dict]:
+def sentence_cards(
+    content: dict,
+    language_code: str | None = None,
+) -> list[dict]:
     cards = []
     for sentence in content["sentences"]:
         if sentence.get("status") != "active":
@@ -447,6 +450,12 @@ def sentence_cards(content: dict) -> list[dict]:
         payload = sentence["payload"]
         device_voice = sentence.get("card_type") == "cantonese_device_listening"
         audio_listening = device_voice or sentence.get("card_type") == "audio_listening"
+        speak_lang = language_code or ("yue-HK" if device_voice else None)
+        speak = (
+            {"text": payload["primary_text"], "lang": speak_lang}
+            if speak_lang and payload.get("primary_text") and not payload.get("audio_url")
+            else None
+        )
         secondary_text = payload["primary_text"] if device_voice else (
             payload.get("translation") if audio_listening else None
         )
@@ -464,7 +473,7 @@ def sentence_cards(content: dict) -> list[dict]:
                 "id": sentence["id"],
                 "front": {
                     "text": "" if audio_listening else payload["primary_text"],
-                    **({"speak_cantonese": payload["primary_text"]} if device_voice else {}),
+                    **({"speak": speak} if speak else {}),
                     "audio": payload.get("audio_url"),
                     "image": None,
                 },
@@ -484,19 +493,27 @@ def sentence_cards(content: dict) -> list[dict]:
     return cards
 
 
-def example_sentences_by_word_id(content: dict) -> dict[str, dict]:
+def example_sentences_by_word_id(
+    content: dict,
+    language_code: str | None = None,
+) -> dict[str, dict]:
     examples = {}
     for sentence in content.get("sentences", []):
         payload = sentence.get("payload")
         if not isinstance(payload, dict) or not payload.get("primary_text"):
             continue
+        speak_lang = language_code or (
+            "yue-HK"
+            if sentence.get("card_type") == "cantonese_device_listening"
+            else None
+        )
         example = {
             "text": payload["primary_text"],
             "transliteration": payload.get("transliteration") or None,
             "translation": payload.get("translation") or None,
             **(
-                {"speak_cantonese": payload["primary_text"]}
-                if sentence.get("card_type") == "cantonese_device_listening"
+                {"speak": {"text": payload["primary_text"], "lang": speak_lang}}
+                if speak_lang
                 else {}
             ),
         }

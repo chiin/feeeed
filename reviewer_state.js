@@ -236,6 +236,99 @@
             }));
     }
 
+    function escapeRegExp(value) {
+        return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function getSpeechSpec(content) {
+        if (!content || typeof content !== "object") return null;
+        if (
+            content.speak
+            && typeof content.speak.text === "string"
+            && content.speak.text
+            && typeof content.speak.lang === "string"
+            && content.speak.lang
+        ) {
+            return { text: content.speak.text, lang: content.speak.lang };
+        }
+        if (typeof content.speak_cantonese === "string" && content.speak_cantonese) {
+            return { text: content.speak_cantonese, lang: "yue-HK" };
+        }
+        return null;
+    }
+
+    function speechLanguageProfile(lang) {
+        const normalized = String(lang || "").trim().replaceAll("_", "-");
+        if (/^(?:yue(?:-|$)|zh-(?:hant-)?hk$)/i.test(normalized)) {
+            return {
+                label: "Cantonese",
+                buttonText: "Play Cantonese",
+                matchers: [
+                    { pattern: /^(?:yue(?:-|$)|zh-(?:hant-)?hk$)/i, fallbackLabel: null }
+                ],
+                missingMessage: "No Cantonese voice is available. Enable a Cantonese voice in iPhone Accessibility settings, then retry in Safari."
+            };
+        }
+        if (/^(?:zh(?:-|$)|cmn(?:-|$))/i.test(normalized)) {
+            return {
+                label: "Mandarin",
+                buttonText: "Play Mandarin",
+                matchers: [
+                    { pattern: /^(?:zh-(?:hans-)?cn|zh-hans|cmn(?:-hans)?(?:-cn)?)$/i, fallbackLabel: null },
+                    { pattern: /^(?:zh-(?:hant-)?tw|zh-(?:hans-)?sg|cmn(?:-|$)|zh$)/i, fallbackLabel: null }
+                ],
+                missingMessage: "No Mandarin voice is available. Enable a Mandarin voice in iPhone Accessibility settings, then retry in Safari."
+            };
+        }
+        if (/^sk(?:-|$)/i.test(normalized)) {
+            return {
+                label: "Slovak",
+                buttonText: "Play Slovak",
+                matchers: [
+                    { pattern: /^sk(?:-|$)/i, fallbackLabel: null },
+                    { pattern: /^cs(?:-|$)/i, fallbackLabel: "Czech" }
+                ],
+                missingMessage: "No Slovak or Czech voice is available. Enable a Slovak or Czech voice in iPhone Accessibility settings, then retry in Safari."
+            };
+        }
+        const primary = normalized.split("-")[0];
+        const matchers = [];
+        if (normalized) {
+            matchers.push({
+                pattern: new RegExp(`^${escapeRegExp(normalized)}$`, "i"),
+                fallbackLabel: null
+            });
+        }
+        if (primary) {
+            matchers.push({
+                pattern: new RegExp(`^${escapeRegExp(primary)}(?:-|$)`, "i"),
+                fallbackLabel: null
+            });
+        }
+        return {
+            label: normalized || "Audio",
+            buttonText: "Play Audio",
+            matchers,
+            missingMessage: `No ${normalized || "matching"} voice is available. Enable a voice in iPhone Accessibility settings, then retry in Safari.`
+        };
+    }
+
+    function selectSpeechVoice(voices, lang) {
+        const profile = speechLanguageProfile(lang);
+        const list = Array.isArray(voices) ? voices : [];
+        for (const matcher of profile.matchers) {
+            const voice = list.find(candidate =>
+                candidate
+                && typeof candidate.lang === "string"
+                && matcher.pattern.test(candidate.lang.replaceAll("_", "-"))
+            );
+            if (voice) {
+                return { voice, fallbackLabel: matcher.fallbackLabel, profile };
+            }
+        }
+        return { voice: null, fallbackLabel: null, profile };
+    }
+
     return {
         DurableOutbox,
         ANKI_RETRY_DELAYS_MS,
@@ -245,6 +338,9 @@
         groupReviewEventsByDeck,
         reconcileCards,
         reconcileVocabularyCandidates,
-        reconcilePdfItems
+        reconcilePdfItems,
+        getSpeechSpec,
+        speechLanguageProfile,
+        selectSpeechVoice
     };
 });

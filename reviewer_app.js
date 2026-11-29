@@ -227,8 +227,12 @@ function renderExampleSentence(example) {
     const translation = document.getElementById("exampleSentenceTranslation");
     translation.innerText = example.translation || "";
     translation.style.display = example.translation ? "block" : "none";
-    audioBtn.style.display = example.speak_cantonese ? "inline-block" : "none";
-    if (example.speak_cantonese && window.speechSynthesis) {
+    const speech = ReviewerState.getSpeechSpec(example);
+    audioBtn.style.display = speech ? "inline-block" : "none";
+    audioBtn.textContent = speech
+        ? ReviewerState.speechLanguageProfile(speech.lang).buttonText
+        : "Play Audio";
+    if (speech && window.speechSynthesis) {
         window.speechSynthesis.getVoices();
     }
 }
@@ -242,8 +246,8 @@ function toggleExampleSentence() {
 }
 
 function playExampleSentence() {
-    const speakText = cards[0]?.back?.example_sentence?.speak_cantonese;
-    if (speakText) playDeviceCantonese(speakText);
+    const speech = ReviewerState.getSpeechSpec(cards[0]?.back?.example_sentence);
+    if (speech) playDeviceSpeech(speech);
 }
 
 function renderCharacterLinks(links) {
@@ -273,9 +277,12 @@ function renderMedia(side, content) {
     image.style.display = content.image ? "block" : "none";
     if (content.image) image.src = content.image;
     const audioButton = document.getElementById(`${side}AudioBtn`);
-    audioButton.style.display = content.audio || content.speak_cantonese ? "inline-block" : "none";
-    audioButton.textContent = content.speak_cantonese ? "Play Cantonese" : "Play Audio";
-    if (content.speak_cantonese && window.speechSynthesis) window.speechSynthesis.getVoices();
+    const speech = ReviewerState.getSpeechSpec(content);
+    audioButton.style.display = content.audio || speech ? "inline-block" : "none";
+    audioButton.textContent = speech
+        ? ReviewerState.speechLanguageProfile(speech.lang).buttonText
+        : "Play Audio";
+    if (speech && window.speechSynthesis) window.speechSynthesis.getVoices();
     if (content.audio) document.getElementById(`${side}Audio`).src = content.audio;
 }
 
@@ -344,9 +351,9 @@ function showAnswer() {
 
 function playAudio(elementId) {
     const side = elementId === "frontAudio" ? "front" : elementId === "backAudio" ? "back" : null;
-    const speakText = side ? cards[0]?.[side]?.speak_cantonese : null;
-    if (speakText) {
-        playDeviceCantonese(speakText);
+    const speech = side ? ReviewerState.getSpeechSpec(cards[0]?.[side]) : null;
+    if (speech) {
+        playDeviceSpeech(speech);
         return;
     }
     const audio = document.getElementById(elementId);
@@ -361,7 +368,7 @@ function stopDeviceSpeech() {
 
 window.addEventListener("pagehide", stopDeviceSpeech);
 
-function playDeviceCantonese(text) {
+function playDeviceSpeech(spec) {
     stopDeviceSpeech();
     const status = document.getElementById("speechStatus");
     const synth = window.speechSynthesis;
@@ -369,22 +376,23 @@ function playDeviceCantonese(text) {
         status.textContent = "Speech playback is unavailable here. Try opening this card in Safari.";
         return;
     }
-    const voice = synth.getVoices().find(v =>
-        /^(?:yue(?:-|$)|zh-(?:hant-)?hk$)/i.test(v.lang.replaceAll("_", "-"))
+    const { voice, fallbackLabel, profile } = ReviewerState.selectSpeechVoice(
+        synth.getVoices(),
+        spec.lang
     );
     if (!voice) {
-        status.textContent = "No Cantonese voice is available. Enable a Cantonese voice in iPhone Accessibility settings, then retry in Safari.";
+        status.textContent = profile.missingMessage;
         return;
     }
-    const speech = new SpeechSynthesisUtterance(text);
+    const speech = new SpeechSynthesisUtterance(spec.text);
     speech.voice = voice;
     speech.lang = voice.lang;
     currentSpeech = speech;
-    status.textContent = "";
+    status.textContent = fallbackLabel ? `Using ${fallbackLabel} voice.` : "";
     speech.onerror = () => {
         if (currentSpeech !== speech) return;
         currentSpeech = null;
-        status.textContent = "Cantonese playback failed. Tap Play again or try Safari.";
+        status.textContent = `${profile.label} playback failed. Tap Play again or try Safari.`;
     };
     speech.onend = () => {
         if (currentSpeech === speech) currentSpeech = null;
