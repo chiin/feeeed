@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-11-29",
   "batch_date": "2026-11-29",
-  "compiled_at": "2026-11-29T06:08:19.788965Z",
-  "state_revision": 25,
+  "compiled_at": "2026-11-29T06:08:39.246023Z",
+  "state_revision": 28,
   "daily_progress": {
     "total": 41,
-    "new": 29,
-    "review": 10,
-    "done": 2
+    "new": 26,
+    "review": 11,
+    "done": 4
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -34,7 +34,10 @@
     "05ea32e0-8c83-4a66-98ef-df71c8604cc1",
     "8c458774-f62d-436e-80ed-52141054db61",
     "ab4915cf-dc4c-4b4d-aadc-2d12fb13cc97",
-    "79451705-879a-4f22-a5db-cbaf1617e472"
+    "79451705-879a-4f22-a5db-cbaf1617e472",
+    "909d2e17-d982-42aa-a580-40eae1867fc8",
+    "ff08024a-8934-4cc9-b1d3-f893eb5c6b8a",
+    "83d4b2ad-a12c-4ebd-b6a3-6718a5fc2277"
   ],
   "cards": [
     {
@@ -728,62 +731,6 @@
       }
     },
     {
-      "id": "yue-0027",
-      "entry_type": "term",
-      "front": {
-        "text": "an answer",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "daap on",
-        "notes": "\u7b54\u6848",
-        "speak_cantonese": "\u7b54\u6848",
-        "example_sentence": {
-          "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
-          "transliteration": "n\u00e9ih j\u012b m\u0300h j\u012b n\u00e9i t\u00e0ih ge h\u01cep?",
-          "translation": "Do you know the answer to this question?",
-          "speak_cantonese": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f"
-        }
-      },
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0029",
-      "entry_type": "term",
-      "front": {
-        "text": "should",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "y\u012bngg\u014di",
-        "notes": "\u61c9\u8a72",
-        "speak_cantonese": "\u61c9\u8a72",
-        "example_sentence": {
-          "text": "\u4f60\u61c9\u8a72\u65e9\u5572\u7747\u91ab\u751f\u3002",
-          "transliteration": "n\u00e9ih j\u012bng g\u00f3i j\u00f3u d\u012b t\u00f3i y\u012b s\u0101ng.",
-          "translation": "You should see the doctor early.",
-          "speak_cantonese": "\u4f60\u61c9\u8a72\u65e9\u5572\u7747\u91ab\u751f\u3002"
-        }
-      },
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0030",
       "entry_type": "term",
       "front": {
@@ -1186,25 +1133,43 @@
       }
     },
     {
-      "id": "yue-0051",
+      "id": "yue-0027",
       "entry_type": "term",
       "front": {
-        "text": "can, to be able",
+        "text": "an answer",
         "audio": null,
         "image": null
       },
       "back": {
-        "text": "h\u00f3y\u00edh",
-        "notes": "\u53ef\u4ee5",
-        "speak_cantonese": "\u53ef\u4ee5"
+        "text": "daap on",
+        "notes": "\u7b54\u6848",
+        "speak_cantonese": "\u7b54\u6848",
+        "example_sentence": {
+          "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
+          "transliteration": "n\u00e9ih j\u012b m\u0300h j\u012b n\u00e9i t\u00e0ih ge h\u01cep?",
+          "translation": "Do you know the answer to this question?",
+          "speak_cantonese": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f"
+        }
       },
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-11-29T06:17:10.029000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-11-29T06:07:10.029000Z",
+        "next_due_at": "2026-11-29T06:17:10.029000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       }
     }
   ]
