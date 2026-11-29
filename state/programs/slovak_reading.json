@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 395,
+  "revision": 396,
   "vocabulary": {
     "slovak-0001": {
       "status": "sentence_complete",
@@ -871,6 +871,12 @@
       "sentence_pass_count": 0,
       "introduced_at": "2026-11-29T05:02:32.040802Z",
       "introduction_strategy": "vocabulary_first"
+    },
+    "slovak_reading-discovered-fad733938316cd75": {
+      "status": "sentence_complete",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-11-29T05:02:32.040802Z",
+      "introduction_strategy": "sentence_discovery"
     }
   },
   "processed_events": {
@@ -2830,8 +2836,9 @@
       "pronunciation": "\u02c8v\u025bt\u0283\u025bru",
       "source_sentence_id": "slovak_reading-2026-11-29-slovak-0178",
       "source_sentence_text": "Dnes rob\u00edme ve\u010deru spolu.",
-      "status": "pending",
-      "created_at": "2026-11-29T05:02:32.040802Z"
+      "status": "approved",
+      "created_at": "2026-11-29T05:02:32.040802Z",
+      "decided_at": "2026-11-29T05:54:02.738000Z"
     }
   },
   "processed_candidate_events": {
@@ -2841,6 +2848,10 @@
     },
     "7fe3bb50-404b-44db-8dd4-daea7b7cf43b": {
       "processed_at": "2026-11-28T08:08:00.196562Z",
+      "status": "applied"
+    },
+    "f386d59b-4ccd-4d14-bc9a-5ec77a7752d7": {
+      "processed_at": "2026-11-29T05:54:23.834169Z",
       "status": "applied"
     }
   },
