@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-11-29",
   "batch_date": "2026-11-29",
-  "compiled_at": "2026-11-29T06:13:34.734298Z",
-  "state_revision": 399,
+  "compiled_at": "2026-11-29T06:13:53.665807Z",
+  "state_revision": 402,
   "source_revisions": {
     "slovak_vocab": 1134,
-    "slovak_sentences": 505
+    "slovak_sentences": 508
   },
   "daily_progress": {
     "total": 60,
     "new": 9,
-    "review": 9,
-    "done": 42
+    "review": 6,
+    "done": 45
   },
   "processed_event_ids": [
     "e2a50b75-d248-405d-b356-11c32e62b65f",
@@ -1437,7 +1437,10 @@
     "b085c27d-fb75-43c3-a5d8-cc16dc95482a",
     "2bb5f51d-dcf1-47e5-a6d1-3b56d5fb988c",
     "5aa5d821-8e07-4b6f-ab42-36c900b363c6",
-    "1ae39f20-a6c4-45c8-a883-e34c95802203"
+    "1ae39f20-a6c4-45c8-a883-e34c95802203",
+    "d8f2fa13-a7da-49c7-80b1-43d5b4c92502",
+    "a8205209-3873-4a98-8b08-5fd2a6d5c8b4",
+    "1cff0253-81cd-4a2d-8135-352eed597b87"
   ],
   "cards": [
     {
@@ -1765,78 +1768,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-11-27-slovak-0107",
-      "front": {
-        "text": "Teraz \u010dak\u00e1m na teba pred hotelom.",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I am waiting for you in front of the hotel now.",
-        "notes": "[\u02c8t\u0361\u0283aka\u02d0m]\n\nFirst-person singular present of \u010daka\u0165, meaning 'I wait / I am waiting'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T08:23:08.257000Z",
-        "next_due_at": "2026-11-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-11-27-slovak-0109",
-      "front": {
-        "text": "My \u010dak\u00e1me na kamar\u00e1ta pred hotelom.",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We are waiting for a friend in front of the hotel.",
-        "notes": "[\u02c8t\u0361\u0283aka\u02d0me]\n\nFirst-person plural present of \u010daka\u0165, meaning 'we wait / we are waiting'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T08:22:52.242000Z",
-        "next_due_at": "2026-11-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak-0388",
       "entry_type": "term",
       "front": {
@@ -1895,42 +1826,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-11-28-slovak-0114",
-      "front": {
-        "text": "Nie, ja tu neb\u00fdvam, len tu ob\u010das presp\u00edm.",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "No, I don't live here; I only stay overnight here occasionally.",
-        "notes": "[\u0272i\u032fe ja tu \u02c8n\u025bbi\u02d0vam]\n\nThe target combines the negative answer 'nie' with 'ja tu neb\u00fdvam' ('I don't live here'); 'tu' means 'here', and 'neb\u00fdvam' is the first-person singular negative present form of 'b\u00fdva\u0165' ('to live, reside')."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-11-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.08335671711031604,
-        "difficulty": 9.192797649512254,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-11-28T09:13:27.481000Z",
-        "next_due_at": "2026-11-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak_reading-discovered-f6b4fa155f5d5bd8",
