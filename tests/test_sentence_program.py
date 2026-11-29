@@ -10,6 +10,7 @@ from sentence_program import (
     AzureSpeechSynthesizer,
     DeterministicSentenceGenerator,
     OpenRouterSentenceGenerator,
+    _validate_generated_sentences,
     apply_sentence_review_results,
     apply_vocabulary_candidate_event,
     approved_vocabulary_cards,
@@ -846,6 +847,24 @@ class VocabularyFirstSentenceProgramTests(unittest.TestCase):
             "Na stole sú tri knihy.",
         )
 
+    def test_sentence_translation_must_not_be_source_or_pronunciation(self):
+        for primary, target, pronunciation, bad, english in [
+            ("To auto je škaredé.", "auto", "[ˈʃkareːdeː]", "/ʃkareːdeː/", "That car is ugly."),
+            ("他的兒子在學校學習。", "兒子", "Tā de érzi zài xuéxiào xuéxí.",
+             "ta de erzi zai xuexiao xuexi", "His son studies at school."),
+            ("我今天下午會看那本書。", "書", "Wǒ jīntiān xiàwǔ huì kàn nà běn shū.",
+             "我今天下午會看那本書。", "I will read that book this afternoon."),
+        ]:
+            with self.subTest(primary=primary):
+                targets = [{"id": "target-1", "surface_form": target}]
+                sentence = dict(target_word_id="target-1", primary_text=primary,
+                                transliteration=pronunciation, translation=bad,
+                                cloze_text="___", target_breakdown="example")
+                with self.assertRaisesRegex(ValueError, "English sentence translation"):
+                    _validate_generated_sentences([sentence], targets)
+                sentence["translation"] = english
+                self.assertEqual(_validate_generated_sentences([sentence], targets)[0]["translation"], english)
+
     def test_failed_target_is_skipped_without_discarding_valid_sentences(self):
         class PartialGenerator:
             def __init__(self):
@@ -1155,6 +1174,225 @@ class SentenceAudioTests(unittest.TestCase):
             'voice name="yue-HK-HiuMaanNeural"',
             request.data.decode("utf-8"),
         )
+
+    def test_device_voice_generates_listening_front_without_audio_service(self):
+        cfg = json.loads((Path(__file__).resolve().parents[1] / "config.json").read_text())
+        content = {"schema_version": 1, "program_id": "cantonese_listening", "sentences": []}
+        result = prepare_sentence_program(
+            "cantonese_listening", cfg["programs"]["cantonese_listening"], {}, {}, content,
+            [source_card("test", "飲茶")], {}, {}, NOW,
+            lambda _: DeterministicSentenceGenerator(),
+            lambda _: self.fail("Device speech must not call Azure"),
+        )
+        self.assertEqual(result["audio_generated"], 0)
+        card, = sentence_cards(content)
+        self.assertFalse(card["front"]["audio"])
+        self.assertEqual(card["front"]["text"], "")
+        payload = content["sentences"][0]["payload"]
+        self.assertEqual(
+            card["front"]["speak"],
+            {"text": payload["primary_text"], "lang": "yue-HK"},
+        )
+        self.assertEqual(card["back"]["text"], payload["translation"])
+        self.assertEqual(card["back"]["notes"].split("\n\n")[:2],
+                         [payload["transliteration"], payload["primary_text"]])
+
+    def test_cantonese_recall_keeps_generator_target_and_discovery_context(self):
+        from generate_feeds import cantonese_recall_card
+        source = source_card("test", "飲茶")
+        source["back"] = {"text": "to have dim sum", "notes": "yám chàh\n\nDiscovered in: 去飲茶"}
+        card = cantonese_recall_card(source)
+        self.assertEqual(card["id"], source["id"])
+        self.assertEqual(card["front"]["text"], "to have dim sum")
+        self.assertNotIn("speak", card["front"])
+        self.assertEqual(
+            card["back"],
+            {
+                "text": "yám chàh",
+                "notes": "飲茶\n\nDiscovered in: 去飲茶",
+                "speak": {"text": "飲茶", "lang": "yue-HK"},
+            },
+        )
+        self.assertEqual(source["front"]["text"], "飲茶")
+
+    def test_example_sentences_by_word_id_includes_archived_and_language_speech(self):
+        from sentence_program import example_sentences_by_word_id
+
+        content = {
+            "sentences": [
+                {
+                    "id": "s1",
+                    "status": "archived",
+                    "card_type": "text_reading",
+                    "target_word_ids": ["w1"],
+                    "payload": {
+                        "primary_text": "舊句子。",
+                        "transliteration": "jiù jùzi.",
+                        "translation": "Old sentence.",
+                    },
+                },
+                {
+                    "id": "s2",
+                    "status": "active",
+                    "card_type": "cantonese_device_listening",
+                    "target_word_ids": ["w2"],
+                    "payload": {
+                        "primary_text": "我哋去飲茶。",
+                        "transliteration": "ngóhdeih heui yám chàh.",
+                        "translation": "Let's go for dim sum.",
+                    },
+                },
+            ]
+        }
+        examples = example_sentences_by_word_id(content)
+        self.assertEqual(
+            examples["w1"],
+            {
+                "text": "舊句子。",
+                "transliteration": "jiù jùzi.",
+                "translation": "Old sentence.",
+            },
+        )
+        self.assertNotIn("speak", examples["w1"])
+        self.assertEqual(
+            examples["w2"],
+            {
+                "text": "我哋去飲茶。",
+                "transliteration": "ngóhdeih heui yám chàh.",
+                "translation": "Let's go for dim sum.",
+                "speak": {"text": "我哋去飲茶。", "lang": "yue-HK"},
+            },
+        )
+
+        mandarin_examples = example_sentences_by_word_id(
+            {"sentences": [content["sentences"][0]]},
+            language_code="zh-CN",
+        )
+        self.assertEqual(
+            mandarin_examples["w1"]["speak"],
+            {"text": "舊句子。", "lang": "zh-CN"},
+        )
+
+    def test_sentence_and_vocab_cards_include_language_speech_for_mandarin_and_slovak(self):
+        from feedgen.feed import FeedGenerator
+        from generate_feeds import process_anki_deck
+        from sentence_program import example_sentences_by_word_id
+
+        mandarin_content = {
+            "schema_version": 1,
+            "program_id": "mandarin_reading",
+            "sentences": [
+                {
+                    "id": "m1",
+                    "status": "active",
+                    "card_type": "text_reading",
+                    "target_word_ids": ["hsk-1"],
+                    "payload": {
+                        "primary_text": "這件衣服很漂亮。",
+                        "transliteration": "Zhè jiàn yīfu hěn piàoliang.",
+                        "translation": "This piece of clothing is very pretty.",
+                    },
+                }
+            ],
+        }
+        mandarin_card, = sentence_cards(mandarin_content, language_code="zh-CN")
+        self.assertEqual(
+            mandarin_card["front"]["speak"],
+            {"text": "這件衣服很漂亮。", "lang": "zh-CN"},
+        )
+
+        slovak_content = {
+            "schema_version": 1,
+            "program_id": "slovak_reading",
+            "sentences": [
+                {
+                    "id": "sk1",
+                    "status": "active",
+                    "card_type": "text_reading",
+                    "target_word_ids": ["slovak-1"],
+                    "payload": {
+                        "primary_text": "Bývam v malom meste.",
+                        "transliteration": "ˈmes.ce",
+                        "translation": "I live in a small town.",
+                    },
+                }
+            ],
+        }
+        slovak_card, = sentence_cards(slovak_content, language_code="sk-SK")
+        self.assertEqual(
+            slovak_card["front"]["speak"],
+            {"text": "Bývam v malom meste.", "lang": "sk-SK"},
+        )
+
+        with tempfile.TemporaryDirectory() as directory:
+            old_cwd = os.getcwd()
+            os.chdir(directory)
+            try:
+                fg = FeedGenerator()
+                fg.id("https://example.com/slovak_vocab.xml")
+                fg.title("Slovak Vocabulary")
+                fg.description("Test")
+                snapshot = process_anki_deck(
+                    "slovak_vocab",
+                    {"feed_title": "Slovak Vocabulary", "new_cards_per_day": 5},
+                    {},
+                    fg,
+                    "https://example.com",
+                    {},
+                    now=NOW,
+                    all_cards_override=[source_card("slovak-1", "mesto")],
+                    example_sentences=example_sentences_by_word_id(
+                        slovak_content,
+                        language_code="sk-SK",
+                    ),
+                    speech_language_code="sk-SK",
+                )
+            finally:
+                os.chdir(old_cwd)
+
+        vocab_card = snapshot["cards"][0]
+        self.assertEqual(
+            vocab_card["front"]["speak"],
+            {"text": "mesto", "lang": "sk-SK"},
+        )
+        self.assertEqual(
+            vocab_card["back"]["example_sentence"]["speak"],
+            {"text": "Bývam v malom meste.", "lang": "sk-SK"},
+        )
+
+    def test_catalog_order_prioritizes_active_and_reviewed_vocab_cards(self):
+        cfg = json.loads((Path(__file__).resolve().parents[1] / "config.json").read_text())
+        program_cfg = {
+            **cfg["programs"]["cantonese_listening"],
+            "daily_sentence_target": 3,
+        }
+        content = {"schema_version": 1, "program_id": "cantonese_listening", "sentences": []}
+        cards = [
+            source_card("w-untouched", "人哋"),
+            source_card("w-reviewed", "點解"),
+            source_card("w-active", "遊客"),
+            source_card("w-untouched-2", "邊度"),
+        ]
+        source_stream_state = {
+            "cards": {"w-reviewed": {"reps": 2}},
+            "daily_batch": {"active": [{"card_id": "w-active"}]},
+        }
+        prepare_sentence_program(
+            "cantonese_listening",
+            program_cfg,
+            {},
+            {},
+            content,
+            cards,
+            source_stream_state,
+            {},
+            NOW,
+            lambda _: DeterministicSentenceGenerator(),
+        )
+        generated_targets = [
+            sentence["target_word_ids"][0] for sentence in content["sentences"]
+        ]
+        self.assertEqual(generated_targets, ["w-active", "w-reviewed", "w-untouched"])
 
     def test_audio_cards_are_cached_projected_and_pruned(self):
         class FakeSynthesizer:

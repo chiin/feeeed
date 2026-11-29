@@ -11,7 +11,10 @@ const {
     groupReviewEventsByDeck,
     reconcileCards,
     reconcileVocabularyCandidates,
-    reconcilePdfItems
+    reconcilePdfItems,
+    getSpeechSpec,
+    speechLanguageProfile,
+    selectSpeechVoice
 } = require("../reviewer_state.js");
 
 class MemoryStorage {
@@ -316,6 +319,66 @@ test("PDF and Anki outboxes use separate storage namespaces", () => {
     });
     assert.equal(anki.events()[0].event_id, "anki-1");
     assert.equal(pdf.events()[0].event_id, "pdf-1");
+});
+
+test("speech spec reads generalized speak field and legacy speak_cantonese", () => {
+    assert.deepEqual(
+        getSpeechSpec({ speak: { text: "mesto", lang: "sk-SK" } }),
+        { text: "mesto", lang: "sk-SK" }
+    );
+    assert.deepEqual(
+        getSpeechSpec({ speak_cantonese: "飲茶" }),
+        { text: "飲茶", lang: "yue-HK" }
+    );
+    assert.equal(getSpeechSpec({ text: "hello" }), null);
+});
+
+test("speech voice selection matches Mandarin without picking Cantonese", () => {
+    const voices = [
+        { name: "Sinji", lang: "zh-HK" },
+        { name: "Meijia", lang: "zh_TW" },
+        { name: "Tingting", lang: "zh-CN" }
+    ];
+    const selected = selectSpeechVoice(voices, "zh-CN");
+    assert.equal(selected.voice.name, "Tingting");
+    assert.equal(selected.fallbackLabel, null);
+    assert.equal(selected.profile.buttonText, "Play Mandarin");
+
+    const hkOnly = selectSpeechVoice([{ name: "Sinji", lang: "zh-HK" }], "zh-CN");
+    assert.equal(hkOnly.voice, null);
+});
+
+test("speech voice selection prefers Slovak and falls back to Czech", () => {
+    const withSlovak = selectSpeechVoice(
+        [
+            { name: "Zuzana", lang: "cs-CZ" },
+            { name: "Laura", lang: "sk-SK" }
+        ],
+        "sk-SK"
+    );
+    assert.equal(withSlovak.voice.name, "Laura");
+    assert.equal(withSlovak.fallbackLabel, null);
+    assert.equal(withSlovak.profile.buttonText, "Play Slovak");
+
+    const czechOnly = selectSpeechVoice(
+        [{ name: "Zuzana", lang: "cs_CZ" }],
+        "sk-SK"
+    );
+    assert.equal(czechOnly.voice.name, "Zuzana");
+    assert.equal(czechOnly.fallbackLabel, "Czech");
+
+    const none = selectSpeechVoice([{ name: "Samantha", lang: "en-US" }], "sk-SK");
+    assert.equal(none.voice, null);
+    assert.match(none.profile.missingMessage, /Slovak or Czech/);
+});
+
+test("speech voice selection matches Cantonese voices", () => {
+    const selected = selectSpeechVoice(
+        [{ name: "Sinji", lang: "zh_HK" }],
+        "yue-HK"
+    );
+    assert.equal(selected.voice.name, "Sinji");
+    assert.equal(speechLanguageProfile("yue-HK").buttonText, "Play Cantonese");
 });
 
 test("different books use separate durable PDF outboxes", () => {
