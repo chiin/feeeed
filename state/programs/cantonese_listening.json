@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 23,
+  "revision": 26,
   "vocabulary": {
     "yue-0001": {
       "status": "sentence_reinforcement",
@@ -337,6 +337,66 @@
       "sentence_pass_count": 0,
       "introduced_at": "2026-11-30T14:59:34.843947Z",
       "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0058": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0060": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0061": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0063": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0064": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0065": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0066": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0067": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0068": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
+    },
+    "yue-0069": {
+      "status": "sentence_reinforcement",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "vocabulary_first"
     }
   },
   "processed_events": {
@@ -455,6 +515,16 @@
       "status": "approved",
       "created_at": "2026-11-28T05:22:47.125703Z",
       "decided_at": "2026-11-28T05:26:35.913000Z"
+    },
+    "cantonese_listening-discovered-53a0272e13f0db9e": {
+      "surface_form": "\u68b3\u5316",
+      "observed_form": "\u68b3\u5316",
+      "translation": "sofa",
+      "pronunciation": "s\u014dfa",
+      "source_sentence_id": "cantonese_listening-2026-12-01-yue-0064",
+      "source_sentence_text": "\u96bb\u8c93\u55ba\u68b3\u5316\u4e0a\u9762\u7793\u89ba\u3002",
+      "status": "pending",
+      "created_at": "2026-12-01T04:32:14.874112Z"
     }
   },
   "processed_candidate_events": {
@@ -498,6 +568,313 @@
   "grandfathered_word_ids": [],
   "source_gate_initialized": true,
   "combined_batch": {
+    "id": "2026-12-01",
+    "date": "2026-12-01",
+    "created_at": "2026-12-01T04:32:14.874112Z",
+    "source_batch_ids": {
+      "cantonese_vocab": "2026-12-01",
+      "cantonese_sentences": "2026-12-01"
+    },
+    "members": [
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "cantonese_listening-discovered-2e64af47a70c7582"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0008"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0006"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0032"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0018"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0042"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0043"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0014"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0022"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0011"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0038"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0009"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0003"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0016"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0046"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0047"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0020"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0013"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0019"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0029"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0017"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0004"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0053"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0018"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0014"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0044"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0010"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0034"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0009"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0036"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0016"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0017"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0023"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0021"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0055"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0050"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0051"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "cantonese_listening-discovered-585ab31153939476"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0001"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0019"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0004"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0054"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0025"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0021"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0052"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "cantonese_listening-discovered-743bcc90a4bc81c9"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0007"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0008"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0045"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0011"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0031"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0048"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0030"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0028"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0041"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0027"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0013"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0056"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0010"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0007"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "cantonese_listening-discovered-915528381189dc5a"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0037"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0035"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0020"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "cantonese_listening-discovered-859edd837439f48a"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "cantonese_listening-discovered-bb1ba8d2a950daa6"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0001"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-26-yue-0006"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0022"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0039"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0033"
+      },
+      {
+        "deck_id": "cantonese_sentences",
+        "card_id": "cantonese_listening-2026-11-27-yue-0023"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0024"
+      },
+      {
+        "deck_id": "cantonese_vocab",
+        "card_id": "yue-0003"
+      }
+    ]
+  },
+  "previous_combined_batch": {
     "id": "2026-11-30",
     "date": "2026-11-30",
     "created_at": "2026-11-30T14:59:34.843947Z",
@@ -769,249 +1146,6 @@
       {
         "deck_id": "cantonese_vocab",
         "card_id": "yue-0016"
-      }
-    ]
-  },
-  "previous_combined_batch": {
-    "id": "2026-11-29",
-    "date": "2026-11-29",
-    "created_at": "2026-11-28T16:00:38.667567Z",
-    "source_batch_ids": {
-      "cantonese_vocab": "2026-11-29",
-      "cantonese_sentences": "2026-11-29"
-    },
-    "members": [
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0007"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0052"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0010"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0027"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0029"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0051"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0033"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0030"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0037"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0003"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0008"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0039"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0010"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0004"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0013"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0048"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-27-yue-0020"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0038"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0034"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0036"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0022"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0042"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0035"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-27-yue-0018"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0008"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0006"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0004"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0024"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0018"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0006"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-27-yue-0019"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-27-yue-0021"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0043"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "cantonese_listening-discovered-915528381189dc5a"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0016"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0044"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0028"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0047"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0046"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-27-yue-0017"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0045"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0023"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0050"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0003"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "cantonese_listening-discovered-2e64af47a70c7582"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0021"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0013"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "cantonese_listening-discovered-859edd837439f48a"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-27-yue-0016"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0009"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-27-yue-0014"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0041"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0009"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0011"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0011"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0014"
-      },
-      {
-        "deck_id": "cantonese_sentences",
-        "card_id": "cantonese_listening-2026-11-26-yue-0001"
-      },
-      {
-        "deck_id": "cantonese_vocab",
-        "card_id": "yue-0017"
       }
     ]
   }
