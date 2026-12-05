@@ -1,7 +1,7 @@
 {
   "pdf_schema_version": 4,
   "strategy": "random_with_replacement",
-  "revision": 406,
+  "revision": 407,
   "completed_ids": [],
   "completion_counts": {
     "article_002_Stone_Age_sculpture.pdf": 1,
@@ -110,7 +110,10 @@
     ],
     "processed_reminder_slots": [
       "2026-12-05T01:00:00Z",
-      "2026-12-05T03:00:00Z"
+      "2026-12-05T03:00:00Z",
+      "2026-12-05T05:00:00Z",
+      "2026-12-05T10:00:00Z",
+      "2026-12-05T11:00:00Z"
     ]
   },
   "next_release_at": "2026-12-05T16:00:00Z",
@@ -153,6 +156,30 @@
       "pdf_id": "article_006_Ancient_Egyptian_sculpture.pdf",
       "title": "Article 006 Ancient Egyptian Sculpture",
       "published_at": "2026-12-05T03:00:00Z",
+      "remaining": 5
+    },
+    {
+      "id": "art_history-pdf-reminder-20261205T050000Z",
+      "batch_date": "2026-12-05",
+      "pdf_id": "article_006_Ancient_Egyptian_sculpture.pdf",
+      "title": "Article 006 Ancient Egyptian Sculpture",
+      "published_at": "2026-12-05T05:00:00Z",
+      "remaining": 5
+    },
+    {
+      "id": "art_history-pdf-reminder-20261205T100000Z",
+      "batch_date": "2026-12-05",
+      "pdf_id": "article_006_Ancient_Egyptian_sculpture.pdf",
+      "title": "Article 006 Ancient Egyptian Sculpture",
+      "published_at": "2026-12-05T10:00:00Z",
+      "remaining": 5
+    },
+    {
+      "id": "art_history-pdf-reminder-20261205T110000Z",
+      "batch_date": "2026-12-05",
+      "pdf_id": "article_006_Ancient_Egyptian_sculpture.pdf",
+      "title": "Article 006 Ancient Egyptian Sculpture",
+      "published_at": "2026-12-05T11:00:00Z",
       "remaining": 5
     }
   ]
