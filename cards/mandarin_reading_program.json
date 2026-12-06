@@ -4,21 +4,19 @@
   "title": "Mandarin Vocabulary and Sentences",
   "batch_id": "2026-12-06",
   "batch_date": "2026-12-06",
-  "compiled_at": "2026-12-06T15:04:00.230777Z",
+  "compiled_at": "2026-12-06T15:04:44.236739Z",
   "state_revision": 397,
   "source_revisions": {
-    "hsk": 4292,
+    "hsk": 4294,
     "mandarin_sentences": 444
   },
   "daily_progress": {
     "total": 232,
     "new": 2,
-    "review": 229,
-    "done": 1
+    "review": 228,
+    "done": 2
   },
   "processed_event_ids": [
-    "377cbbf2-8cae-41d3-904a-b962d341835e",
-    "a458db38-af10-44f6-acef-deb8111dfbb4",
     "a38147ac-9b6f-4bb7-883f-7f378745d6e6",
     "42d60ec6-fa9f-4ec6-9f57-b500e9988a5f",
     "bf3b009d-5314-4362-90e2-a109ce599776",
@@ -1017,6 +1015,8 @@
     "f767fcc9-31dc-4c6d-8eff-cb56589ed84b",
     "71c08b95-5874-4119-b177-1e9ef915b778",
     "4c0f95b7-ebac-4e5c-a79d-750cbe7c8090",
+    "96be2520-755c-49d8-887a-89a9d7c8125a",
+    "f62b2963-0bee-4af7-b85c-f37b7c09a298",
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
     "ef3c3a47-a108-4f22-9fd9-1fb5216bf6f3",
     "84ae58bc-cba5-4c0b-9e9c-ed8fe5704723",
@@ -1371,56 +1371,6 @@
   ],
   "cards": [
     {
-      "id": "hsk-0345",
-      "entry_type": "term",
-      "front": {
-        "text": "\u64d4\u5fc3",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u64d4\u5fc3",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "d\u0101nx\u012bn - to worry",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u64d4",
-          "url": "https://www.dong-chinese.com/wiki/%E6%93%94"
-        },
-        {
-          "character": "\u5fc3",
-          "url": "https://www.dong-chinese.com/wiki/%E5%BF%83"
-        }
-      ],
-      "available_at": "2026-12-05T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.1089760521689613,
-        "difficulty": 9.916154461507643,
-        "interval_days": 2,
-        "reviews": 17,
-        "passing_reviews": 5,
-        "lapses": 6,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T05:17:19.108000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "6d"
-      },
-      "deck_id": "hsk",
-      "deck_title": "HSK Vocabulary",
-      "front_text_scale": 2.0
-    },
-    {
       "id": "hsk-0217",
       "entry_type": "term",
       "front": {
@@ -1446,25 +1396,25 @@
           "url": "https://www.dong-chinese.com/wiki/%E9%81%8A"
         }
       ],
-      "available_at": "2026-12-05T16:00:00Z",
+      "available_at": "2026-12-06T15:14:14.356000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 12.071724157691218,
-        "difficulty": 9.155154585598883,
-        "interval_days": 12,
-        "reviews": 9,
+        "state": "relearning",
+        "step": 0,
+        "stability": 1.548319768567772,
+        "difficulty": 9.70753342653201,
+        "interval_days": 0,
+        "reviews": 10,
         "passing_reviews": 6,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-18T07:43:54.301000Z",
-        "next_due_at": "2026-11-29T16:00:00Z"
+        "lapses": 2,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-06T15:04:14.356000Z",
+        "next_due_at": "2026-12-06T15:14:14.356000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "18d",
-        "good": "22d",
-        "easy": "32d"
+        "hard": "2d",
+        "good": "2d",
+        "easy": "3d"
       },
       "deck_id": "hsk",
       "deck_title": "HSK Vocabulary",

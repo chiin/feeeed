@@ -2731,17 +2731,17 @@
       "next_due_at": "2026-11-30T16:00:00Z"
     },
     "hsk-0217": {
-      "state": "review",
-      "step": null,
-      "stability": 12.071724157691218,
-      "difficulty": 9.155154585598883,
-      "interval_days": 12,
-      "reviews": 9,
+      "state": "relearning",
+      "step": 0,
+      "stability": 1.548319768567772,
+      "difficulty": 9.70753342653201,
+      "interval_days": 0,
+      "reviews": 10,
       "passing_reviews": 6,
-      "lapses": 1,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-11-18T07:43:54.301000Z",
-      "next_due_at": "2026-11-29T16:00:00Z"
+      "lapses": 2,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-06T15:04:14.356000Z",
+      "next_due_at": "2026-12-06T15:14:14.356000Z"
     },
     "hsk-0245": {
       "state": "review",
@@ -5528,15 +5528,15 @@
     "hsk-0345": {
       "state": "review",
       "step": null,
-      "stability": 2.1089760521689613,
-      "difficulty": 9.916154461507643,
-      "interval_days": 2,
-      "reviews": 17,
+      "stability": 3.471934136900888,
+      "difficulty": 9.929567793643518,
+      "interval_days": 3,
+      "reviews": 18,
       "passing_reviews": 5,
       "lapses": 6,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-11-29T05:17:19.108000Z",
-      "next_due_at": "2026-11-30T16:00:00Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-06T15:04:01.765000Z",
+      "next_due_at": "2026-12-08T16:00:00Z"
     },
     "hsk-0446": {
       "state": "review",
@@ -7846,16 +7846,8 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 4292,
+  "revision": 4294,
   "processed_events": {
-    "377cbbf2-8cae-41d3-904a-b962d341835e": {
-      "processed_at": "2026-11-18T08:40:15.133648Z",
-      "status": "applied"
-    },
-    "a458db38-af10-44f6-acef-deb8111dfbb4": {
-      "processed_at": "2026-11-18T08:40:15.133648Z",
-      "status": "applied"
-    },
     "a38147ac-9b6f-4bb7-883f-7f378745d6e6": {
       "processed_at": "2026-11-18T08:40:15.133648Z",
       "status": "applied"
@@ -11847,6 +11839,14 @@
     "4c0f95b7-ebac-4e5c-a79d-750cbe7c8090": {
       "processed_at": "2026-12-06T15:04:00.230777Z",
       "status": "applied"
+    },
+    "96be2520-755c-49d8-887a-89a9d7c8125a": {
+      "processed_at": "2026-12-06T15:04:44.236739Z",
+      "status": "applied"
+    },
+    "f62b2963-0bee-4af7-b85c-f37b7c09a298": {
+      "processed_at": "2026-12-06T15:04:44.236739Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -12125,10 +12125,6 @@
       },
       {
         "card_id": "hsk-0214",
-        "available_at": "2026-12-05T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0217",
         "available_at": "2026-12-05T16:00:00Z"
       },
       {
@@ -12532,10 +12528,6 @@
         "available_at": "2026-12-05T16:00:00Z"
       },
       {
-        "card_id": "hsk-0345",
-        "available_at": "2026-12-05T16:00:00Z"
-      },
-      {
         "card_id": "hsk-0346",
         "available_at": "2026-12-05T16:00:00Z"
       },
@@ -12906,6 +12898,10 @@
       {
         "card_id": "hsk-0592",
         "available_at": "2026-12-05T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0217",
+        "available_at": "2026-12-06T15:14:14.356000Z"
       }
     ]
   },
