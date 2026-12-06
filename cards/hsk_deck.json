@@ -5,16 +5,15 @@
   "front_text_scale": 2.0,
   "batch_id": "2026-12-06",
   "batch_date": "2026-12-06",
-  "compiled_at": "2026-12-06T12:58:30.874699Z",
-  "state_revision": 4291,
+  "compiled_at": "2026-12-06T15:04:00.230777Z",
+  "state_revision": 4292,
   "daily_progress": {
     "total": 211,
     "new": 0,
-    "review": 211,
-    "done": 0
+    "review": 210,
+    "done": 1
   },
   "processed_event_ids": [
-    "1520265b-0785-4ff7-bad2-bbc7675b0cab",
     "377cbbf2-8cae-41d3-904a-b962d341835e",
     "a458db38-af10-44f6-acef-deb8111dfbb4",
     "a38147ac-9b6f-4bb7-883f-7f378745d6e6",
@@ -1013,7 +1012,8 @@
     "66c68b43-2d46-4bfc-84e4-342254362365",
     "8b8c3781-9773-4567-bdf0-a13ce880f389",
     "f767fcc9-31dc-4c6d-8eff-cb56589ed84b",
-    "71c08b95-5874-4119-b177-1e9ef915b778"
+    "71c08b95-5874-4119-b177-1e9ef915b778",
+    "4c0f95b7-ebac-4e5c-a79d-750cbe7c8090"
   ],
   "cards": [
     {
@@ -6507,49 +6507,6 @@
         "hard": "45d",
         "good": "60d",
         "easy": "93d"
-      }
-    },
-    {
-      "id": "hsk-0357",
-      "entry_type": "term",
-      "front": {
-        "text": "\u77ed",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u77ed",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "du\u01cen - short (length)",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u77ed",
-          "url": "https://www.dong-chinese.com/wiki/%E7%9F%AD"
-        }
-      ],
-      "available_at": "2026-12-05T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.721110985524081,
-        "difficulty": 9.73483142571463,
-        "interval_days": 8,
-        "reviews": 12,
-        "passing_reviews": 8,
-        "lapses": 3,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-23T09:21:37.323000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "13d",
-        "easy": "18d"
       }
     },
     {
