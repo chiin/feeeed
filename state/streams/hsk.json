@@ -7846,7 +7846,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 4409,
+  "revision": 4410,
   "processed_events": {
     "8d0b9996-b11c-42bc-83e8-fb3c119b5a82": {
       "processed_at": "2026-11-23T08:43:20.872735Z",
@@ -11850,6 +11850,855 @@
     }
   },
   "daily_batch": {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "created_at": "2026-12-08T16:19:51.084143Z",
+    "card_ids": [
+      "hsk-0040",
+      "hsk-0077",
+      "hsk-0111",
+      "hsk-0188",
+      "hsk-0197",
+      "hsk-0198",
+      "hsk-0207",
+      "hsk-0237",
+      "hsk-0239",
+      "hsk-0248",
+      "hsk-0259",
+      "hsk-0284",
+      "hsk-0303",
+      "hsk-0305",
+      "hsk-0330",
+      "hsk-0348",
+      "hsk-0366",
+      "hsk-0378",
+      "hsk-0404",
+      "hsk-0409",
+      "hsk-0414",
+      "hsk-0417",
+      "hsk-0421",
+      "hsk-0423",
+      "hsk-0426",
+      "hsk-0429",
+      "hsk-0430",
+      "hsk-0431",
+      "hsk-0443",
+      "hsk-0492",
+      "hsk-0494",
+      "hsk-0507",
+      "hsk-0508",
+      "hsk-0522",
+      "hsk-0523",
+      "hsk-0535",
+      "hsk-0550",
+      "hsk-0554",
+      "hsk-0563",
+      "hsk-0575",
+      "hsk-0577",
+      "hsk-0583",
+      "hsk-0584",
+      "hsk-0587",
+      "hsk-0588",
+      "hsk-0011",
+      "hsk-0013",
+      "hsk-0165",
+      "hsk-0275",
+      "hsk-0295",
+      "hsk-0331",
+      "hsk-0336",
+      "hsk-0363",
+      "hsk-0365",
+      "hsk-0375",
+      "hsk-0379",
+      "hsk-0394",
+      "hsk-0425",
+      "hsk-0436",
+      "hsk-0458",
+      "hsk-0462",
+      "hsk-0483",
+      "hsk-0501",
+      "hsk-0505",
+      "hsk-0512",
+      "hsk-0538",
+      "hsk-0564",
+      "hsk-0572",
+      "hsk-0598",
+      "hsk-0169",
+      "hsk-0232",
+      "hsk-0578",
+      "hsk-0205",
+      "hsk-0316",
+      "hsk-0321",
+      "hsk-0328",
+      "hsk-0347",
+      "hsk-0450",
+      "hsk-0474",
+      "hsk-0478",
+      "hsk-0504",
+      "hsk-0162",
+      "hsk-0195",
+      "hsk-0218",
+      "hsk-0320",
+      "hsk-0490",
+      "hsk-0562",
+      "hsk-0602",
+      "hsk-0281",
+      "hsk-0434",
+      "hsk-0438",
+      "hsk-0469",
+      "hsk-0383",
+      "hsk-0451",
+      "hsk-0463",
+      "hsk-0217",
+      "hsk-0157",
+      "hsk-0174",
+      "hsk-0210",
+      "hsk-0216",
+      "hsk-0228",
+      "hsk-0230",
+      "hsk-0233",
+      "hsk-0256",
+      "hsk-0333",
+      "hsk-0368",
+      "hsk-0381",
+      "hsk-0418",
+      "hsk-0440",
+      "hsk-0476",
+      "hsk-0556",
+      "hsk-0567",
+      "hsk-0586",
+      "hsk-0398",
+      "hsk-0401",
+      "hsk-0540",
+      "hsk-0528",
+      "hsk-0406",
+      "hsk-0585",
+      "hsk-0229",
+      "hsk-0377",
+      "hsk-0525",
+      "hsk-0257",
+      "hsk-0570",
+      "hsk-0412",
+      "hsk-0503",
+      "hsk-0046",
+      "hsk-0214",
+      "hsk-0449",
+      "hsk-0568",
+      "hsk-0269",
+      "hsk-0288",
+      "hsk-0292",
+      "hsk-0300",
+      "hsk-0342",
+      "hsk-0370",
+      "hsk-0422",
+      "hsk-0424",
+      "hsk-0445",
+      "hsk-0457",
+      "hsk-0468",
+      "hsk-0487",
+      "hsk-0491",
+      "hsk-0511",
+      "hsk-0529",
+      "hsk-0559",
+      "hsk-0579",
+      "hsk-0580",
+      "hsk-0591",
+      "hsk-0594",
+      "hsk-0603",
+      "hsk-0056",
+      "hsk-0072",
+      "hsk-0265",
+      "hsk-0270",
+      "hsk-0296",
+      "hsk-0317",
+      "hsk-0345",
+      "hsk-0433",
+      "hsk-0452",
+      "hsk-0486",
+      "hsk-0495",
+      "hsk-0506",
+      "hsk-0521",
+      "hsk-0549",
+      "hsk-0573",
+      "hsk-0581",
+      "hsk-0595"
+    ],
+    "active": [
+      {
+        "card_id": "hsk-0040",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0077",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0111",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0188",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0197",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0198",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0207",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0237",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0239",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0248",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0259",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0284",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0303",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0305",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0330",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0348",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0366",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0378",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0404",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0409",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0414",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0417",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0421",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0423",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0426",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0429",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0430",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0431",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0443",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0492",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0494",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0507",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0508",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0522",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0523",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0535",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0550",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0554",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0563",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0575",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0577",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0583",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0584",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0587",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0588",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0011",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0013",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0165",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0275",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0295",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0331",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0336",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0363",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0365",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0375",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0379",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0394",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0425",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0436",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0458",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0462",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0483",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0501",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0505",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0512",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0538",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0564",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0572",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0598",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0169",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0232",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0578",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0205",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0316",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0321",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0328",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0347",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0450",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0474",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0478",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0504",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0162",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0195",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0218",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0320",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0490",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0562",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0602",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0281",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0434",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0438",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0469",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0383",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0451",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0463",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0217",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0157",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0174",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0210",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0216",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0228",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0230",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0233",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0256",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0333",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0368",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0381",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0418",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0440",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0476",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0556",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0567",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0586",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0398",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0401",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0540",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0528",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0406",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0585",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0229",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0377",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0525",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0257",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0570",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0412",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0503",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0046",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0214",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0449",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0568",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0269",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0288",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0292",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0300",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0342",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0370",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0422",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0424",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0445",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0457",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0468",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0487",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0491",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0511",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0529",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0559",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0579",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0580",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0591",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0594",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0603",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0056",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0072",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0265",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0270",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0296",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0317",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0345",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0433",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0452",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0486",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0495",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0506",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0521",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0549",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0573",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0581",
+        "available_at": "2026-12-08T16:00:00Z"
+      },
+      {
+        "card_id": "hsk-0595",
+        "available_at": "2026-12-08T16:00:00Z"
+      }
+    ]
+  },
+  "previous_batch": {
     "id": "2026-12-08",
     "date": "2026-12-08",
     "created_at": "2026-12-07T16:18:58.817087Z",
@@ -12610,761 +13459,6 @@
       {
         "card_id": "hsk-0603",
         "available_at": "2026-12-07T16:00:00Z"
-      }
-    ]
-  },
-  "previous_batch": {
-    "id": "2026-12-07",
-    "date": "2026-12-07",
-    "created_at": "2026-12-06T21:12:15.114219Z",
-    "card_ids": [
-      "hsk-0027",
-      "hsk-0040",
-      "hsk-0064",
-      "hsk-0077",
-      "hsk-0087",
-      "hsk-0111",
-      "hsk-0138",
-      "hsk-0155",
-      "hsk-0175",
-      "hsk-0188",
-      "hsk-0197",
-      "hsk-0198",
-      "hsk-0201",
-      "hsk-0207",
-      "hsk-0214",
-      "hsk-0222",
-      "hsk-0237",
-      "hsk-0239",
-      "hsk-0244",
-      "hsk-0248",
-      "hsk-0251",
-      "hsk-0259",
-      "hsk-0260",
-      "hsk-0270",
-      "hsk-0280",
-      "hsk-0284",
-      "hsk-0303",
-      "hsk-0305",
-      "hsk-0315",
-      "hsk-0317",
-      "hsk-0330",
-      "hsk-0332",
-      "hsk-0348",
-      "hsk-0350",
-      "hsk-0352",
-      "hsk-0364",
-      "hsk-0366",
-      "hsk-0370",
-      "hsk-0373",
-      "hsk-0377",
-      "hsk-0378",
-      "hsk-0386",
-      "hsk-0400",
-      "hsk-0403",
-      "hsk-0404",
-      "hsk-0406",
-      "hsk-0409",
-      "hsk-0413",
-      "hsk-0414",
-      "hsk-0417",
-      "hsk-0421",
-      "hsk-0422",
-      "hsk-0423",
-      "hsk-0424",
-      "hsk-0426",
-      "hsk-0428",
-      "hsk-0429",
-      "hsk-0430",
-      "hsk-0431",
-      "hsk-0443",
-      "hsk-0445",
-      "hsk-0448",
-      "hsk-0452",
-      "hsk-0455",
-      "hsk-0457",
-      "hsk-0477",
-      "hsk-0482",
-      "hsk-0487",
-      "hsk-0489",
-      "hsk-0491",
-      "hsk-0492",
-      "hsk-0494",
-      "hsk-0495",
-      "hsk-0503",
-      "hsk-0506",
-      "hsk-0507",
-      "hsk-0508",
-      "hsk-0516",
-      "hsk-0522",
-      "hsk-0523",
-      "hsk-0535",
-      "hsk-0540",
-      "hsk-0545",
-      "hsk-0547",
-      "hsk-0550",
-      "hsk-0551",
-      "hsk-0554",
-      "hsk-0563",
-      "hsk-0566",
-      "hsk-0568",
-      "hsk-0569",
-      "hsk-0570",
-      "hsk-0573",
-      "hsk-0575",
-      "hsk-0577",
-      "hsk-0581",
-      "hsk-0583",
-      "hsk-0584",
-      "hsk-0587",
-      "hsk-0588",
-      "hsk-0594",
-      "hsk-0595",
-      "hsk-0603",
-      "hsk-0011",
-      "hsk-0013",
-      "hsk-0046",
-      "hsk-0164",
-      "hsk-0165",
-      "hsk-0246",
-      "hsk-0275",
-      "hsk-0295",
-      "hsk-0299",
-      "hsk-0307",
-      "hsk-0331",
-      "hsk-0336",
-      "hsk-0346",
-      "hsk-0363",
-      "hsk-0365",
-      "hsk-0375",
-      "hsk-0379",
-      "hsk-0394",
-      "hsk-0401",
-      "hsk-0420",
-      "hsk-0425",
-      "hsk-0436",
-      "hsk-0458",
-      "hsk-0462",
-      "hsk-0480",
-      "hsk-0483",
-      "hsk-0501",
-      "hsk-0505",
-      "hsk-0512",
-      "hsk-0520",
-      "hsk-0528",
-      "hsk-0534",
-      "hsk-0538",
-      "hsk-0542",
-      "hsk-0564",
-      "hsk-0572",
-      "hsk-0582",
-      "hsk-0598",
-      "hsk-0169",
-      "hsk-0232",
-      "hsk-0254",
-      "hsk-0372",
-      "hsk-0412",
-      "hsk-0525",
-      "hsk-0543",
-      "hsk-0578",
-      "hsk-0585",
-      "hsk-0590",
-      "hsk-0080",
-      "hsk-0205",
-      "hsk-0291",
-      "hsk-0316",
-      "hsk-0321",
-      "hsk-0328",
-      "hsk-0347",
-      "hsk-0387",
-      "hsk-0393",
-      "hsk-0410",
-      "hsk-0450",
-      "hsk-0474",
-      "hsk-0478",
-      "hsk-0504",
-      "hsk-0536",
-      "hsk-0558",
-      "hsk-0036",
-      "hsk-0162",
-      "hsk-0187",
-      "hsk-0195",
-      "hsk-0218",
-      "hsk-0285",
-      "hsk-0320",
-      "hsk-0343",
-      "hsk-0398",
-      "hsk-0415",
-      "hsk-0466",
-      "hsk-0484",
-      "hsk-0490",
-      "hsk-0555",
-      "hsk-0562",
-      "hsk-0599",
-      "hsk-0602",
-      "hsk-0229",
-      "hsk-0267",
-      "hsk-0281",
-      "hsk-0313",
-      "hsk-0358",
-      "hsk-0434",
-      "hsk-0438",
-      "hsk-0441",
-      "hsk-0449",
-      "hsk-0469",
-      "hsk-0481",
-      "hsk-0541",
-      "hsk-0085",
-      "hsk-0257",
-      "hsk-0324",
-      "hsk-0383",
-      "hsk-0389",
-      "hsk-0402",
-      "hsk-0439",
-      "hsk-0451",
-      "hsk-0459",
-      "hsk-0463",
-      "hsk-0509",
-      "hsk-0592",
-      "hsk-0217",
-      "hsk-0157",
-      "hsk-0174",
-      "hsk-0210",
-      "hsk-0216",
-      "hsk-0228",
-      "hsk-0230",
-      "hsk-0233",
-      "hsk-0256",
-      "hsk-0333",
-      "hsk-0368",
-      "hsk-0381",
-      "hsk-0418",
-      "hsk-0440",
-      "hsk-0476",
-      "hsk-0556",
-      "hsk-0567",
-      "hsk-0586"
-    ],
-    "active": [
-      {
-        "card_id": "hsk-0040",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0077",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0111",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0188",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0197",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0198",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0207",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0237",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0239",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0248",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0259",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0284",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0303",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0305",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0330",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0348",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0366",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0378",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0404",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0409",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0414",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0417",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0421",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0423",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0426",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0429",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0430",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0431",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0443",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0492",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0494",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0507",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0508",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0522",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0523",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0535",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0550",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0554",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0563",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0575",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0577",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0583",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0584",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0587",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0588",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0011",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0013",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0165",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0275",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0295",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0331",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0336",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0363",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0365",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0375",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0379",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0394",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0425",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0436",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0458",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0462",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0483",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0501",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0505",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0512",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0538",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0564",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0572",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0598",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0169",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0232",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0578",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0205",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0316",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0321",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0328",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0347",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0450",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0474",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0478",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0504",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0162",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0195",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0218",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0320",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0490",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0562",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0602",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0281",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0434",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0438",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0469",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0383",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0451",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0463",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0217",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0157",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0174",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0210",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0216",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0228",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0230",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0233",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0256",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0333",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0368",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0381",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0418",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0440",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0476",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0556",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0567",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0586",
-        "available_at": "2026-12-06T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0398",
-        "available_at": "2026-12-07T00:20:50.971000Z"
-      },
-      {
-        "card_id": "hsk-0401",
-        "available_at": "2026-12-07T00:21:08.565000Z"
-      },
-      {
-        "card_id": "hsk-0540",
-        "available_at": "2026-12-07T00:21:16.849000Z"
-      },
-      {
-        "card_id": "hsk-0528",
-        "available_at": "2026-12-07T00:21:20.282000Z"
-      },
-      {
-        "card_id": "hsk-0406",
-        "available_at": "2026-12-07T00:21:55.507000Z"
-      },
-      {
-        "card_id": "hsk-0585",
-        "available_at": "2026-12-07T00:22:11.565000Z"
-      },
-      {
-        "card_id": "hsk-0229",
-        "available_at": "2026-12-07T00:22:17.862000Z"
-      },
-      {
-        "card_id": "hsk-0377",
-        "available_at": "2026-12-07T00:22:23.906000Z"
-      },
-      {
-        "card_id": "hsk-0525",
-        "available_at": "2026-12-07T00:23:09.906000Z"
-      },
-      {
-        "card_id": "hsk-0257",
-        "available_at": "2026-12-07T00:26:39.378000Z"
-      },
-      {
-        "card_id": "hsk-0570",
-        "available_at": "2026-12-07T00:27:01.145000Z"
-      },
-      {
-        "card_id": "hsk-0412",
-        "available_at": "2026-12-07T00:27:20.161000Z"
-      },
-      {
-        "card_id": "hsk-0503",
-        "available_at": "2026-12-07T03:22:20.026000Z"
-      },
-      {
-        "card_id": "hsk-0046",
-        "available_at": "2026-12-07T03:27:14.963000Z"
-      },
-      {
-        "card_id": "hsk-0214",
-        "available_at": "2026-12-07T03:27:19.297000Z"
-      },
-      {
-        "card_id": "hsk-0449",
-        "available_at": "2026-12-07T03:30:36.940000Z"
-      },
-      {
-        "card_id": "hsk-0568",
-        "available_at": "2026-12-07T04:11:44.794000Z"
       }
     ]
   }
