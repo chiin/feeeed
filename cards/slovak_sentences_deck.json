@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-15",
   "batch_date": "2026-12-15",
-  "compiled_at": "2026-12-15T09:25:31.632921Z",
-  "state_revision": 533,
+  "compiled_at": "2026-12-15T09:25:52.900182Z",
+  "state_revision": 535,
   "daily_progress": {
     "total": 53,
     "new": 1,
-    "review": 43,
-    "done": 9
+    "review": 41,
+    "done": 11
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -446,7 +446,9 @@
     "bceefd61-08cf-43d7-82ec-12d58b5e61dd",
     "20afea5f-17ed-4703-a966-0085ad21b372",
     "0311f4e1-3832-4d7e-a697-430a1b401085",
-    "71f3f04f-21e4-40ff-bb1e-d1ae41a42f78"
+    "71f3f04f-21e4-40ff-bb1e-d1ae41a42f78",
+    "ace06c4c-16e5-4c69-a8bc-3227d71ca670",
+    "6c9e2f2e-f7df-4de2-9bcb-032c9a291e57"
   ],
   "cards": [
     {
@@ -1264,43 +1266,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-11-27-slovak-0109",
-      "front": {
-        "text": "My \u010dak\u00e1me na kamar\u00e1ta pred hotelom.",
-        "speak": {
-          "text": "My \u010dak\u00e1me na kamar\u00e1ta pred hotelom.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We are waiting for a friend in front of the hotel.",
-        "notes": "[\u02c8t\u0361\u0283aka\u02d0me]\n\nFirst-person plural present of \u010daka\u0165, meaning 'we wait / we are waiting'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T06:13:15.517000Z",
-        "next_due_at": "2026-12-05T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "32d",
-        "good": "49d",
-        "easy": "86d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-11-27-slovak-0111",
       "front": {
         "text": "V\u0161etci \u010dakaj\u00fa v noci.",
@@ -1846,43 +1811,6 @@
         "lapses": 0,
         "last_rating": "easy",
         "last_reviewed_at": "2026-11-27T03:59:59.821000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "45d",
-        "good": "68d",
-        "easy": "117d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-24-slovak-0103",
-      "front": {
-        "text": "Je to zl\u00fd \u010dlovek.",
-        "speak": {
-          "text": "Je to zl\u00fd \u010dlovek.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "He is a bad person.",
-        "notes": "[\u02c8zli\u02d0]\n\nThe word 'zl\u00fd' is the nominative singular masculine form of the adjective 'zl\u00fd', meaning 'bad'. It agrees with the noun '\u010dlovek' in gender, number, and case."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 11.687482913582336,
-        "difficulty": 1.0,
-        "interval_days": 12,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "easy",
-        "last_reviewed_at": "2026-11-27T04:07:32.678000Z",
         "next_due_at": "2026-12-08T16:00:00Z"
       },
       "schedule_previews": {
