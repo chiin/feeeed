@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-15",
   "batch_date": "2026-12-15",
-  "compiled_at": "2026-12-15T09:28:36.171989Z",
-  "state_revision": 535,
+  "compiled_at": "2026-12-15T09:28:54.584303Z",
+  "state_revision": 537,
   "daily_progress": {
     "total": 53,
     "new": 1,
-    "review": 41,
-    "done": 11
+    "review": 39,
+    "done": 13
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -448,7 +448,9 @@
     "0311f4e1-3832-4d7e-a697-430a1b401085",
     "71f3f04f-21e4-40ff-bb1e-d1ae41a42f78",
     "ace06c4c-16e5-4c69-a8bc-3227d71ca670",
-    "6c9e2f2e-f7df-4de2-9bcb-032c9a291e57"
+    "6c9e2f2e-f7df-4de2-9bcb-032c9a291e57",
+    "b74b5ab0-9534-4716-bfae-6caceff4f7fd",
+    "0352860d-e6bd-43a1-ae39-ff49ed0208af"
   ],
   "cards": [
     {
@@ -1488,43 +1490,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-11-22-slovak-0099",
-      "front": {
-        "text": "Toto je mal\u00fd dar\u010dek.",
-        "speak": {
-          "text": "Toto je mal\u00fd dar\u010dek.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "This is a small gift.",
-        "notes": "[\u02c8mali\u02d0]\n\nmal\u00fd is an adjective meaning small; it is masculine nominative singular and agrees with dar\u010dek."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T08:22:30.788000Z",
-        "next_due_at": "2026-12-07T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "41d",
-        "good": "60d",
-        "easy": "103d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-11-24-slovak-0101",
       "front": {
         "text": "Pozn\u00e1te toho mlad\u00e9ho \u010dloveka?",
@@ -1848,43 +1813,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-11-28T09:10:02.731000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "39d",
-        "good": "58d",
-        "easy": "100d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-26-slovak-0105",
-      "front": {
-        "text": "To auto je \u0161kared\u00e9.",
-        "speak": {
-          "text": "To auto je \u0161kared\u00e9.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "That car is ugly.",
-        "notes": "[\u02c8\u0283kare\u02d0de\u02d0]\n\n\u0161kared\u00e9 is the neuter singular form of the adjective \u0161kared\u00fd, agreeing with the neuter noun auto; it means 'ugly'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-28T09:09:48.637000Z",
         "next_due_at": "2026-12-08T16:00:00Z"
       },
       "schedule_previews": {
