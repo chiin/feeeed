@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-15",
   "batch_date": "2026-12-15",
-  "compiled_at": "2026-12-15T06:18:23.557104Z",
-  "state_revision": 525,
+  "compiled_at": "2026-12-15T06:20:01.941126Z",
+  "state_revision": 528,
   "daily_progress": {
     "total": 53,
     "new": 1,
-    "review": 51,
-    "done": 1
+    "review": 48,
+    "done": 4
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -438,7 +438,10 @@
     "d8f2fa13-a7da-49c7-80b1-43d5b4c92502",
     "a8205209-3873-4a98-8b08-5fd2a6d5c8b4",
     "1cff0253-81cd-4a2d-8135-352eed597b87",
-    "f30f094e-f48f-4fd2-97a7-55a412453b91"
+    "f30f094e-f48f-4fd2-97a7-55a412453b91",
+    "594d3286-5799-4490-8009-4720e54dca76",
+    "e6a6ec09-62b4-4c75-8d2c-adeb52b8dc0e",
+    "585af808-4b8d-4158-a86c-73fce0b0a857"
   ],
   "cards": [
     {
@@ -735,43 +738,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "2d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-09-10-slovak-0033",
-      "front": {
-        "text": "V tiskom jsem zdie\u013eal kufor s kolegom, ale on ho posielil do nov\u00e9ho mesta.",
-        "speak": {
-          "text": "V tiskom jsem zdie\u013eal kufor s kolegom, ale on ho posielil do nov\u00e9ho mesta.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I shared my suitcase with a colleague, but he sent it to a new city.",
-        "notes": "v tskim jsem zdie\u013eal kufor s kolegom, ale on ho posielil do nov\u00e9ho mesta.\n\nkufor is the accusative form of 'kufor' (suitcase), serving as the direct object of the verb 'zdie\u013eal' (shared)."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.4567483902242406,
-        "difficulty": 9.95548497844914,
-        "interval_days": 2,
-        "reviews": 20,
-        "passing_reviews": 2,
-        "lapses": 9,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-11-29T05:00:24.587000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "4d",
-        "good": "6d",
-        "easy": "9d"
       }
     },
     {
@@ -1431,80 +1397,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-11-29T06:13:03.183000Z",
-        "next_due_at": "2026-12-05T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "32d",
-        "good": "49d",
-        "easy": "86d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-27-slovak-0107",
-      "front": {
-        "text": "Teraz \u010dak\u00e1m na teba pred hotelom.",
-        "speak": {
-          "text": "Teraz \u010dak\u00e1m na teba pred hotelom.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I am waiting for you in front of the hotel now.",
-        "notes": "[\u02c8t\u0361\u0283aka\u02d0m]\n\nFirst-person singular present of \u010daka\u0165, meaning 'I wait / I am waiting'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T06:13:13.138000Z",
-        "next_due_at": "2026-12-05T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "32d",
-        "good": "49d",
-        "easy": "86d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-27-slovak-0108",
-      "front": {
-        "text": "Ty \u010dak\u00e1\u0161 na ve\u010deru v re\u0161taur\u00e1cii.",
-        "speak": {
-          "text": "Ty \u010dak\u00e1\u0161 na ve\u010deru v re\u0161taur\u00e1cii.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "You are waiting for dinner at the restaurant.",
-        "notes": "[\u02c8t\u0361\u0283aka\u02d0\u0283]\n\nSecond-person singular present of \u010daka\u0165, meaning 'you wait / you are waiting'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T05:00:04.338000Z",
         "next_due_at": "2026-12-05T16:00:00Z"
       },
       "schedule_previews": {
