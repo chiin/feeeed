@@ -5,23 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-15",
   "batch_date": "2026-12-15",
-  "compiled_at": "2026-12-15T10:04:19.476187Z",
-  "state_revision": 1299,
+  "compiled_at": "2026-12-15T10:04:41.740708Z",
+  "state_revision": 1307,
   "daily_progress": {
     "total": 260,
-    "new": 13,
-    "review": 113,
-    "done": 134
+    "new": 12,
+    "review": 106,
+    "done": 142
   },
   "processed_event_ids": [
-    "f48a31ea-7de4-468b-9885-72db2058ca80",
-    "606888fc-75ea-4f37-829d-cbe3709a84ce",
-    "dfa206a1-59d0-4f46-8ad6-a11f1b9743a6",
-    "af6ad4ca-9962-4d65-bf87-57d58d86e1a6",
-    "8752bf60-0f95-41fa-8147-f0240547c34d",
-    "2589ec8b-7415-4091-8735-cf5fa30fda70",
-    "9e0db4de-f855-42b3-94c6-889e99c080c6",
-    "7919f4a0-33ff-4616-9eba-00ecd5840ed8",
     "233e4124-1d83-49a3-8e5e-99066bf9becb",
     "fe44f2f2-9575-417d-8716-de7b13084b64",
     "759cf95d-4e3b-4fa0-9813-e47fc625f7dd",
@@ -1013,7 +1005,15 @@
     "64f17da4-cbe8-49e4-aa71-a3a60c8cf908",
     "9b07021c-4910-457e-bab5-73c8617138a9",
     "d1a02e5f-f70c-4a8b-b5e0-1f19c69b1e35",
-    "5a89401f-0fe6-44a1-bf1d-453e271278db"
+    "5a89401f-0fe6-44a1-bf1d-453e271278db",
+    "bce5f9db-12af-48a5-8058-6d1a847c816c",
+    "715ce6de-0583-4fb4-b798-434a9472f0d6",
+    "a5578614-f865-41d7-b39a-35d4e8f63770",
+    "a99fe9fd-1d47-491f-b932-6f52c044bab2",
+    "7cfde2b8-148c-437c-859f-659c23dcc3c0",
+    "940b39f1-e2e7-4fd6-a45b-eb34f2159314",
+    "58205821-10b8-4c68-b1b2-edd5ee73d398",
+    "279601b9-0947-49b3-807f-a432402ea9bd"
   ],
   "cards": [
     {
@@ -1587,43 +1587,6 @@
         "hard": "20d",
         "good": "31d",
         "easy": "56d"
-      }
-    },
-    {
-      "id": "slovak-0139",
-      "entry_type": "term",
-      "front": {
-        "text": "chlap",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "chlap",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "bloke; guy; man",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 14.902961679076261,
-        "difficulty": 6.379778751497693,
-        "interval_days": 15,
-        "reviews": 4,
-        "passing_reviews": 3,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-16T04:32:53.033000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "37d",
-        "good": "52d",
-        "easy": "84d"
       }
     },
     {
@@ -2394,43 +2357,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-11-26T03:06:17.439000Z",
-        "next_due_at": "2026-12-02T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "35d",
-        "good": "53d",
-        "easy": "93d"
-      }
-    },
-    {
-      "id": "slovak-0274",
-      "entry_type": "term",
-      "front": {
-        "text": "preto\u017ee to chcem vediet'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "preto\u017ee to chcem vediet'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "because I want to know",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-26T02:59:47.185000Z",
         "next_due_at": "2026-12-02T16:00:00Z"
       },
       "schedule_previews": {
@@ -3577,43 +3503,6 @@
       }
     },
     {
-      "id": "slovak-0340",
-      "entry_type": "term",
-      "front": {
-        "text": "d\u00e1vat'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "d\u00e1vat'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to give",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T04:02:05.962000Z",
-        "next_due_at": "2026-12-05T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "32d",
-        "good": "49d",
-        "easy": "86d"
-      }
-    },
-    {
       "id": "slovak-0343",
       "entry_type": "sentence",
       "front": {
@@ -3678,43 +3567,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-11-29T06:12:14.282000Z",
-        "next_due_at": "2026-12-05T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "32d",
-        "good": "49d",
-        "easy": "86d"
-      }
-    },
-    {
-      "id": "slovak-0350",
-      "entry_type": "term",
-      "front": {
-        "text": "u\u010dit'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "u\u010dit'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to teach",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T04:02:08.226000Z",
         "next_due_at": "2026-12-05T16:00:00Z"
       },
       "schedule_previews": {
@@ -4659,43 +4511,6 @@
       }
     },
     {
-      "id": "slovak-0322",
-      "entry_type": "term",
-      "front": {
-        "text": "koho",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "koho",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "whom?",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-28T09:10:12.215000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "39d",
-        "good": "58d",
-        "easy": "100d"
-      }
-    },
-    {
       "id": "slovak-0323",
       "entry_type": "term",
       "front": {
@@ -4807,43 +4622,6 @@
       }
     },
     {
-      "id": "slovak-0328",
-      "entry_type": "term",
-      "front": {
-        "text": "v\u00fdslovnost'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "v\u00fdslovnost'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "pronunciation",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-28T08:07:38.260000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "39d",
-        "good": "58d",
-        "easy": "100d"
-      }
-    },
-    {
       "id": "slovak-0329",
       "entry_type": "sentence",
       "front": {
@@ -4871,43 +4649,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-11-28T08:07:45.103000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "39d",
-        "good": "58d",
-        "easy": "100d"
-      }
-    },
-    {
-      "id": "slovak-0330",
-      "entry_type": "sentence",
-      "front": {
-        "text": "m\u00e1me dobr\u00e9ho otca",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "m\u00e1me dobr\u00e9ho otca",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "we have a good father",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-28T08:07:47.735000Z",
         "next_due_at": "2026-12-08T16:00:00Z"
       },
       "schedule_previews": {
@@ -5503,31 +5244,6 @@
       },
       "back": {
         "text": "in",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0403",
-      "entry_type": "term",
-      "front": {
-        "text": "za + instrumental",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "za + instrumental",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "behind; beyond",
         "notes": null
       },
       "available_at": "2026-12-14T16:00:00Z",
