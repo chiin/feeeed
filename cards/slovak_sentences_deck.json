@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-15",
   "batch_date": "2026-12-15",
-  "compiled_at": "2026-12-15T10:17:48.745090Z",
-  "state_revision": 558,
+  "compiled_at": "2026-12-15T10:20:40.929448Z",
+  "state_revision": 565,
   "daily_progress": {
     "total": 53,
-    "new": 1,
-    "review": 18,
-    "done": 34
+    "new": 0,
+    "review": 12,
+    "done": 41
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -471,7 +471,14 @@
     "a115483b-cb2a-4e97-8423-64c92ce29e35",
     "c1593430-9198-4642-8a80-caf3cd121795",
     "3c686e64-bf5c-498f-be71-600aef9fc43e",
-    "374d489b-9f94-4fd6-8b68-b4dc7073c089"
+    "374d489b-9f94-4fd6-8b68-b4dc7073c089",
+    "386f888f-3a05-4191-8b86-795d09a9d765",
+    "b36e21bc-7dbb-4b70-ae57-fbab7f113aeb",
+    "165e3dc8-f958-4d2c-b39f-92d4f4588ec0",
+    "eafdb9d1-b46f-47ec-81e2-94fb38327d91",
+    "a8bb79f9-c74c-4e15-960c-f835f48e34e0",
+    "cd0938f2-f665-42df-a5cd-547ca5065857",
+    "8af664d1-3fa5-4d0d-960b-b1df982f461a"
   ],
   "cards": [
     {
@@ -623,117 +630,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-11-11-slovak-0060",
-      "front": {
-        "text": "Moji rodi\u010dia s\u00fa v kuchyni.",
-        "speak": {
-          "text": "Moji rodi\u010dia s\u00fa v kuchyni.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My parents are in the kitchen.",
-        "notes": "[su\u02d0]\n\ns\u00fa \u2013 third-person plural present of by\u0165 \u2018to be\u2019; here \u2018they are\u2019, agreeing with the plural subject rodi\u010dia."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 8.727746199213982,
-        "difficulty": 7.579470463972833,
-        "interval_days": 9,
-        "reviews": 4,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-23T06:42:06.612000Z",
-        "next_due_at": "2026-12-01T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "21d",
-        "good": "29d",
-        "easy": "47d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-20-slovak-0071",
-      "front": {
-        "text": "je to hrad?",
-        "speak": {
-          "text": "je to hrad?",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "is it a castle?",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-25T03:12:19.495000Z",
-        "next_due_at": "2026-12-01T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "36d",
-        "good": "55d",
-        "easy": "96d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-09-30-slovak-0057",
-      "front": {
-        "text": "T\u00e1to kniha je ve\u013emi dobr\u00e1.",
-        "speak": {
-          "text": "T\u00e1to kniha je ve\u013emi dobr\u00e1.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "This book is very good.",
-        "notes": "[je]\n\nThe target 'je' is the third-person singular present tense form of the verb 'by\u0165' (to be), meaning 'is'. It functions as a copula linking the subject 't\u00e1to kniha' (this book) to the adjective phrase 've\u013emi dobr\u00e1' (very good)."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 18.167850235070937,
-        "difficulty": 2.111214235785395,
-        "interval_days": 18,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-16T04:33:02.494000Z",
-        "next_due_at": "2026-12-03T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "62d",
-        "good": "92d",
-        "easy": "156d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-11-11-slovak-0066",
       "front": {
         "text": "ty si Jana?",
@@ -768,80 +664,6 @@
         "hard": "62d",
         "good": "92d",
         "easy": "156d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-23-slovak-0100",
-      "front": {
-        "text": "Chcem nov\u00fd bicykel.",
-        "speak": {
-          "text": "Chcem nov\u00fd bicykel.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want a new bicycle.",
-        "notes": "/\u02c8n\u0254\u028bi\u02d0/\n\nnov\u00fd means 'new'; it is a masculine nominative singular adjective agreeing with the masculine noun bicykel."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T03:59:55.544000Z",
-        "next_due_at": "2026-12-03T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "34d",
-        "good": "52d",
-        "easy": "91d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-21-slovak-0086",
-      "front": {
-        "text": "nie je",
-        "speak": {
-          "text": "nie je",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "it is not",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-25T07:05:43.783000Z",
-        "next_due_at": "2026-12-05T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "43d",
-        "good": "63d",
-        "easy": "109d"
       }
     },
     {
@@ -993,43 +815,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-11-19-slovak-0069",
-      "front": {
-        "text": "s\u00fa doma?",
-        "speak": {
-          "text": "s\u00fa doma?",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "are they at home?",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 16.17726320265468,
-        "difficulty": 2.111214235785395,
-        "interval_days": 16,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-23T05:30:48.512000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "52d",
-        "good": "76d",
-        "easy": "129d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-11-24-slovak-0102",
       "front": {
         "text": "Je to dobr\u00fd \u0161tudent.",
@@ -1138,31 +923,6 @@
         "hard": "57d",
         "good": "83d",
         "easy": "140d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-11-29-slovak-0178",
-      "front": {
-        "text": "Dnes rob\u00edme ve\u010deru spolu.",
-        "speak": {
-          "text": "Dnes rob\u00edme ve\u010deru spolu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Today we are making dinner together.",
-        "notes": "\u02c8r\u0254bi\u02d0m\u025b\n\nrob\u00edme is the first-person plural present form of robi\u0165 ('to do/make'); here it means 'we are making'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
       }
     }
   ]
