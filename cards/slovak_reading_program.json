@@ -4,26 +4,19 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-15",
   "batch_date": "2026-12-15",
-  "compiled_at": "2026-12-15T09:32:32.838859Z",
+  "compiled_at": "2026-12-15T09:32:58.950913Z",
   "state_revision": 435,
   "source_revisions": {
-    "slovak_vocab": 1234,
+    "slovak_vocab": 1241,
     "slovak_sentences": 541
   },
   "daily_progress": {
     "total": 313,
     "new": 18,
-    "review": 209,
-    "done": 86
+    "review": 202,
+    "done": 93
   },
   "processed_event_ids": [
-    "a5789d11-4bf6-43da-964e-58ec8b6e74fc",
-    "61e22b5d-f359-4221-97e0-3164fce38dc6",
-    "1d50eee7-3383-45fd-b5d4-0a5d20b8b30e",
-    "1b07577b-6c96-48a2-a39a-7828422dadfb",
-    "39854f14-13ce-417d-b36a-54f024f23440",
-    "34b28d55-9321-4392-bd0f-08b15fcf857c",
-    "cec03b94-2cb9-41e1-b473-17a4c5214bf3",
     "8e5103e9-253e-4d96-b7f9-2974590dd8fc",
     "99173a76-797a-4453-b75c-d5e00fef9c3e",
     "ceddbaf1-d2b6-4011-83ce-312f01d5fbcc",
@@ -1017,6 +1010,13 @@
     "ed3dc5e3-e77e-49c7-92ef-abaf94b1d706",
     "d27671fc-d5af-4e52-ba00-de0a32db81ed",
     "600cb2df-7394-4bff-8405-53d192ec8d5a",
+    "ad39bfe9-15bc-412e-9906-4ac97b27b822",
+    "9011ab95-1d38-4fd2-b7b2-00576ad09ee7",
+    "01326de4-50d1-4ee9-9cad-f35b3cc2fa28",
+    "a2479fb3-d435-460a-8ff9-e4c600fcd305",
+    "2de35272-be23-4b96-9418-1707b18a8c85",
+    "2416cd2f-2c66-47d5-9483-1b164eabd4ea",
+    "74c641cc-943f-4c37-9136-ed86a711a30d",
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
     "1b661cb7-1889-407a-b4e5-15aac3ffca55",
     "b1e73139-ac5d-4301-918a-0a135aec15d9",
@@ -1460,295 +1460,6 @@
     "b1344075-f45a-4253-9ebe-efb1ec809da6"
   ],
   "cards": [
-    {
-      "id": "slovak-0125",
-      "entry_type": "sentence",
-      "front": {
-        "text": "m\u00e1m sa dobre",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "m\u00e1m sa dobre",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I am feeling well",
-        "notes": null,
-        "example_sentence": {
-          "text": "m\u00e1m sa dobre",
-          "transliteration": null,
-          "translation": "I am feeling well",
-          "speak": {
-            "text": "m\u00e1m sa dobre",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 21.41139197998198,
-        "difficulty": 2.111214235785395,
-        "interval_days": 21,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-18T02:33:31.842000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "65d",
-        "good": "94d",
-        "easy": "157d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0215",
-      "entry_type": "term",
-      "front": {
-        "text": "vieme",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "vieme",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "we know",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 18.167850235070937,
-        "difficulty": 2.111214235785395,
-        "interval_days": 18,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-23T06:48:59.525000Z",
-        "next_due_at": "2026-12-10T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "55d",
-        "good": "80d",
-        "easy": "133d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0301",
-      "entry_type": "term",
-      "front": {
-        "text": "ve\u010dera je dobr\u00e1",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ve\u010dera je dobr\u00e1",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "the supper is good",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T08:21:35.081000Z",
-        "next_due_at": "2026-12-07T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "41d",
-        "good": "60d",
-        "easy": "103d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0361",
-      "entry_type": "term",
-      "front": {
-        "text": "kupojem",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "kupojem",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I buy",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.24668918777567272,
-        "difficulty": 7.5918339286046,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T07:25:40.309000Z",
-        "next_due_at": "2026-11-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "6d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0363",
-      "entry_type": "term",
-      "front": {
-        "text": "na ve\u010deru",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "na ve\u010deru",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "for dinner",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-28T09:01:52.166000Z",
-        "next_due_at": "2026-11-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "20d",
-        "good": "31d",
-        "easy": "56d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0297",
-      "entry_type": "term",
-      "front": {
-        "text": "otecko; ocko",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "otecko; ocko",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "dad",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T04:14:38.669000Z",
-        "next_due_at": "2026-12-03T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "34d",
-        "good": "52d",
-        "easy": "91d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0220",
-      "entry_type": "sentence",
-      "front": {
-        "text": "vieme; \u010do rob\u00edme",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "vieme; \u010do rob\u00edme",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "we know what we are doing",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 18.167850235070937,
-        "difficulty": 2.111214235785395,
-        "interval_days": 18,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-23T06:56:44.622000Z",
-        "next_due_at": "2026-12-10T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "55d",
-        "good": "80d",
-        "easy": "133d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
     {
       "id": "slovak_reading-2026-11-24-slovak-0101",
       "front": {
