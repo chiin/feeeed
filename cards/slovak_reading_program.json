@@ -4,26 +4,19 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-15",
   "batch_date": "2026-12-15",
-  "compiled_at": "2026-12-15T10:27:23.601557Z",
+  "compiled_at": "2026-12-15T10:27:47.456344Z",
   "state_revision": 461,
   "source_revisions": {
-    "slovak_vocab": 1374,
+    "slovak_vocab": 1381,
     "slovak_sentences": 567
   },
   "daily_progress": {
     "total": 313,
     "new": 5,
-    "review": 56,
-    "done": 252
+    "review": 49,
+    "done": 259
   },
   "processed_event_ids": [
-    "4ad04253-132f-4ef7-a392-7575498e6387",
-    "81cfb533-b179-4058-b20e-4b7a45d362c9",
-    "217882be-9c5a-44bc-b484-b8aeef6368f3",
-    "9c02ea8e-ce30-4daa-954d-ea97eac98e13",
-    "329b602a-57ed-4605-b3e3-053f1fd00d94",
-    "f5ce0206-ba18-4d5a-9416-d71e8f495e85",
-    "55dcf178-71b7-4c5f-b820-fa8156a228dd",
     "efa60f51-fd4d-4452-99ed-170b9174bf44",
     "5ca46002-355e-4fdb-9ccb-5b550c728a50",
     "a76a52c2-e31c-4b74-ab42-b07837d0db6d",
@@ -1017,6 +1010,13 @@
     "0d95b575-388f-4c3f-85c7-af14ff56d3bc",
     "2bd9b7bc-ea15-4d5c-8071-9fc7eeac4ed7",
     "23a58744-93f0-48fb-91e9-5f171ad3bae9",
+    "9654764c-4720-4587-85a1-ad93ac509834",
+    "3d06b047-77fb-4835-ac54-65c2d8ed5e04",
+    "96d0ff2d-3add-476b-8882-0f9a3a74316d",
+    "7c8c2587-32f3-4d7f-891e-9ee040fa313e",
+    "1260ac37-6a8e-4e0e-8a2f-2e9873db8a68",
+    "0c2cb7af-6695-410f-aa2c-32189d5098be",
+    "e55ad1f4-fa11-4398-930d-ee20795ace1d",
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
     "1b661cb7-1889-407a-b4e5-15aac3ffca55",
     "b1e73139-ac5d-4301-918a-0a135aec15d9",
@@ -1487,46 +1487,6 @@
   ],
   "cards": [
     {
-      "id": "slovak-0175",
-      "entry_type": "term",
-      "front": {
-        "text": "rob\u00edm",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "rob\u00edm",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I do",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 11.608961341879283,
-        "difficulty": 5.102286904192293,
-        "interval_days": 12,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-18T06:05:03.556000Z",
-        "next_due_at": "2026-11-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "37d",
-        "good": "54d",
-        "easy": "91d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "slovak_reading-2026-09-20-slovak-0045",
       "front": {
         "text": "Ony id\u00fa na zmrzlina.",
@@ -1565,46 +1525,6 @@
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
       "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0326",
-      "entry_type": "term",
-      "front": {
-        "text": "spr\u00e1vny",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "spr\u00e1vny",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "correct; right",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-28T08:17:13.001000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "39d",
-        "good": "58d",
-        "easy": "100d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
     },
     {
       "id": "slovak_reading-2026-11-21-slovak-0087",
@@ -1647,86 +1567,6 @@
       "front_text_scale": 1.2
     },
     {
-      "id": "slovak-0250",
-      "entry_type": "term",
-      "front": {
-        "text": "franc\u00faz\u0161tina",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "franc\u00faz\u0161tina",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "French language (noun)",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-25T07:05:49.281000Z",
-        "next_due_at": "2026-12-05T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "43d",
-        "good": "63d",
-        "easy": "109d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0181",
-      "entry_type": "sentence",
-      "front": {
-        "text": "u\u010d\u00edm sa sloven\u010dinu",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "u\u010d\u00edm sa sloven\u010dinu",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I am studying Slovak",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 16.17726320265468,
-        "difficulty": 2.111214235785395,
-        "interval_days": 16,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-16T04:00:53.490000Z",
-        "next_due_at": "2026-12-01T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "59d",
-        "good": "88d",
-        "easy": "151d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "slovak_reading-2026-09-29-slovak-0056",
       "front": {
         "text": "Ty si tu?",
@@ -1765,135 +1605,6 @@
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
       "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0160",
-      "entry_type": "term",
-      "front": {
-        "text": "brat",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "brat",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "brother",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 21.41139197998198,
-        "difficulty": 2.111214235785395,
-        "interval_days": 21,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-18T05:53:29.326000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "65d",
-        "good": "94d",
-        "easy": "157d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0279",
-      "entry_type": "term",
-      "front": {
-        "text": "matka",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "matka",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "mother",
-        "notes": null
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 7.31530074407728,
-        "difficulty": 2.111214235785395,
-        "interval_days": 7,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-26T03:19:23.393000Z",
-        "next_due_at": "2026-12-02T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "35d",
-        "good": "53d",
-        "easy": "93d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0077",
-      "entry_type": "term",
-      "front": {
-        "text": "aj",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "aj",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "also",
-        "notes": null,
-        "example_sentence": {
-          "text": "M\u00e1m r\u00e1d k\u00e1vu a aj \u010daj.",
-          "transliteration": "[aj]",
-          "translation": "I like coffee and also tea.",
-          "speak": {
-            "text": "M\u00e1m r\u00e1d k\u00e1vu a aj \u010daj.",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-14T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 23.765808639462087,
-        "difficulty": 8.237932708847264,
-        "interval_days": 24,
-        "reviews": 6,
-        "passing_reviews": 4,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-11-10T14:19:10.508000Z",
-        "next_due_at": "2026-12-03T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "40d",
-        "good": "50d",
-        "easy": "74d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
     },
     {
       "id": "slovak_reading-2026-11-27-slovak-0112",
