@@ -5,21 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T09:17:59.577749Z",
-  "state_revision": 1426,
+  "compiled_at": "2026-12-16T09:18:21.536893Z",
+  "state_revision": 1432,
   "daily_progress": {
     "total": 22,
-    "new": 20,
-    "review": 2,
-    "done": 0
+    "new": 15,
+    "review": 1,
+    "done": 6
   },
   "processed_event_ids": [
-    "e0f3f050-8dd5-49d9-abf3-5245e137c5a4",
-    "34ead83e-586b-4476-abb1-375bf329fa5b",
-    "e4466991-6b58-4830-9327-6550783f7ad6",
-    "613833ec-c09e-4fb1-bc83-7ee80f877efd",
-    "a399a08f-a241-4320-b5e7-cf8026eb0295",
-    "a588beb6-5a66-4ecd-a618-79fe7b530a52",
     "1de7bf45-a855-4ba2-88b9-0f7f39cc145b",
     "eff8762e-cfad-415d-b031-eef36cbfdae9",
     "110e8d56-9ac9-4f11-b932-170a28e79e21",
@@ -1013,46 +1007,15 @@
     "ab231957-37cb-4948-ad7d-85b19f1acc13",
     "b1f96496-d7a5-4d59-8da2-788e6a6de803",
     "09a629dd-4edb-42b7-8878-7e187150218e",
-    "1b910532-51ff-43c2-9143-4924c0ae2e47"
+    "1b910532-51ff-43c2-9143-4924c0ae2e47",
+    "f2a22c85-0d94-48ba-8cee-0ec74dfbaa8e",
+    "52daa58e-7d67-4303-91c8-e2cd9854db67",
+    "acec3b47-4c9c-498c-82a6-b2f93055c421",
+    "5b58061f-59e6-44a6-8796-f2b7355f8a05",
+    "f35e1146-696f-4abd-bf16-9cc210ac6092",
+    "3171dfb1-1784-4fa4-8557-cf93c1e74512"
   ],
   "cards": [
-    {
-      "id": "slovak-0296",
-      "entry_type": "term",
-      "front": {
-        "text": "mama/mami; mamka",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "mama/mami; mamka",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "mum",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 18.52175418175859,
-        "difficulty": 1.0,
-        "interval_days": 19,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "easy",
-        "last_reviewed_at": "2026-11-27T08:23:28.883000Z",
-        "next_due_at": "2026-12-15T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "56d",
-        "good": "81d",
-        "easy": "136d"
-      }
-    },
     {
       "id": "slovak-0305",
       "entry_type": "term",
@@ -1241,31 +1204,6 @@
       }
     },
     {
-      "id": "slovak-0417",
-      "entry_type": "term",
-      "front": {
-        "text": "zmrzlina",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "zmrzlina",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "ice cream",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak-0418",
       "entry_type": "term",
       "front": {
@@ -1441,31 +1379,6 @@
       }
     },
     {
-      "id": "slovak-0425",
-      "entry_type": "term",
-      "front": {
-        "text": "od",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "od",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "from",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak-0426",
       "entry_type": "term",
       "front": {
@@ -1491,31 +1404,6 @@
       }
     },
     {
-      "id": "slovak-0427",
-      "entry_type": "term",
-      "front": {
-        "text": "aha; pr\u00e1ve ide",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "aha; pr\u00e1ve ide",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "ah; here she comes",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak-0428",
       "entry_type": "term",
       "front": {
@@ -1529,56 +1417,6 @@
       },
       "back": {
         "text": "her (acc)",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0429",
-      "entry_type": "term",
-      "front": {
-        "text": "mil\u00fd",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "mil\u00fd",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "dear",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0430",
-      "entry_type": "term",
-      "front": {
-        "text": "nie\u010do",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "nie\u010do",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "something",
         "notes": null
       },
       "available_at": "2026-12-15T16:00:00Z",
