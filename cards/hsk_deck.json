@@ -5,24 +5,15 @@
   "front_text_scale": 2.0,
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T09:00:35.651810Z",
-  "state_revision": 4580,
+  "compiled_at": "2026-12-16T09:00:57.095381Z",
+  "state_revision": 4589,
   "daily_progress": {
     "total": 240,
     "new": 0,
-    "review": 106,
-    "done": 134
+    "review": 98,
+    "done": 142
   },
   "processed_event_ids": [
-    "c51e2f3a-56dc-4c24-b821-1c5d6915f3e1",
-    "f3c46856-ca58-4077-9817-756f5996e3a7",
-    "65feb6d7-a354-4d0c-9186-7a7f39e03bcc",
-    "a54471e3-f6c6-4c01-9890-1787d78aaa3e",
-    "66f8f8bb-3fa9-409f-8e4c-ef0ed7293bfe",
-    "37f4611e-c8bb-4f1e-986e-35ebe4763072",
-    "98e25fa2-f393-4e8f-867e-82a0242d2c52",
-    "89ccc241-bfd1-4c98-bf65-91e086e50506",
-    "f49c0e01-0a47-4985-8e9e-e8cfae45af36",
     "58e6eae0-7476-46a2-84b8-eae068a87e6a",
     "31264797-8e5e-445e-aa92-36a5a3aabfc2",
     "4c42a1fc-e746-497b-9295-5c78375e1100",
@@ -1013,7 +1004,16 @@
     "1e89721d-4d67-4392-a957-683fe90fa518",
     "be182219-92df-4e6b-b2ee-189a17052592",
     "c491c546-7e80-4518-bcd8-a09d1b148df6",
-    "093aacda-4b97-4b4d-b4f9-9f3d1ea3317d"
+    "093aacda-4b97-4b4d-b4f9-9f3d1ea3317d",
+    "5bcea8d6-d23d-43f4-b1f8-3907bd531397",
+    "1fde505f-d6fc-4178-92dd-4cd4df0242c1",
+    "3a329474-0ec8-416c-a086-d1f13dcc068b",
+    "59378208-9deb-41e2-94e5-a54daf3b32fa",
+    "afe61028-0f1e-4d14-8401-54c5d910f29c",
+    "95ba2b9a-05f6-49e8-9961-8ca220793621",
+    "23f9adf5-8152-45bb-9a1e-d9f05748153e",
+    "39ff68c2-faf7-4a3f-8275-df4772a3c198",
+    "90918960-dcba-418e-9bac-ea71f1583cd3"
   ],
   "cards": [
     {
@@ -1066,62 +1066,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "2d"
-      }
-    },
-    {
-      "id": "hsk-0077",
-      "entry_type": "term",
-      "front": {
-        "text": "\u8a8d\u8b58",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u8a8d\u8b58",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "r\u00e8nshi - recognize; know (a person)",
-        "notes": null,
-        "example_sentence": {
-          "text": "\u6211\u8a8d\u8b58\u90a3\u500b\u91ab\u751f\u3002",
-          "transliteration": "W\u01d2 r\u00e8nshi n\u00e0 ge y\u012bsh\u0113ng.",
-          "translation": "I know that doctor.",
-          "speak": {
-            "text": "\u6211\u8a8d\u8b58\u90a3\u500b\u91ab\u751f\u3002",
-            "lang": "zh-CN"
-          }
-        }
-      },
-      "character_links": [
-        {
-          "character": "\u8a8d",
-          "url": "https://www.dong-chinese.com/wiki/%E8%AA%8D"
-        },
-        {
-          "character": "\u8b58",
-          "url": "https://www.dong-chinese.com/wiki/%E8%AD%98"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 11.997829631907624,
-        "difficulty": 7.377814181523433,
-        "interval_days": 12,
-        "reviews": 5,
-        "passing_reviews": 3,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-18T08:34:21.955000Z",
-        "next_due_at": "2026-11-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "28d",
-        "good": "39d",
-        "easy": "62d"
       }
     },
     {
@@ -1866,58 +1810,6 @@
       }
     },
     {
-      "id": "hsk-0013",
-      "entry_type": "term",
-      "front": {
-        "text": "\u6703",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u6703",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "hu\u00ec - know how to",
-        "notes": null,
-        "example_sentence": {
-          "text": "\u5979\u6703\u8aaa\u6f22\u8a9e\u3002",
-          "transliteration": "t\u0101 hu\u00ec shu\u014d h\u00e0n y\u01d4",
-          "translation": "She can speak Chinese.",
-          "speak": {
-            "text": "\u5979\u6703\u8aaa\u6f22\u8a9e\u3002",
-            "lang": "zh-CN"
-          }
-        }
-      },
-      "character_links": [
-        {
-          "character": "\u6703",
-          "url": "https://www.dong-chinese.com/wiki/%E6%9C%83"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3533403539294673,
-        "difficulty": 9.901132091900221,
-        "interval_days": 2,
-        "reviews": 24,
-        "passing_reviews": 10,
-        "lapses": 5,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T05:19:38.531000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "6d",
-        "easy": "9d"
-      }
-    },
-    {
       "id": "hsk-0365",
       "entry_type": "term",
       "front": {
@@ -2243,53 +2135,6 @@
       }
     },
     {
-      "id": "hsk-0232",
-      "entry_type": "term",
-      "front": {
-        "text": "\u59bb\u5b50",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u59bb\u5b50",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "q\u012bzi - wife",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u59bb",
-          "url": "https://www.dong-chinese.com/wiki/%E5%A6%BB"
-        },
-        {
-          "character": "\u5b50",
-          "url": "https://www.dong-chinese.com/wiki/%E5%AD%90"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.514688169225051,
-        "difficulty": 9.895351496278787,
-        "interval_days": 3,
-        "reviews": 15,
-        "passing_reviews": 7,
-        "lapses": 3,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T05:19:54.201000Z",
-        "next_due_at": "2026-12-01T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "6d",
-        "easy": "9d"
-      }
-    },
-    {
       "id": "hsk-0578",
       "entry_type": "term",
       "front": {
@@ -2467,49 +2312,6 @@
         "hard": "7d",
         "good": "8d",
         "easy": "12d"
-      }
-    },
-    {
-      "id": "hsk-0478",
-      "entry_type": "term",
-      "front": {
-        "text": "\u9f4a",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u9f4a",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "q\u00ed - neat; together",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u9f4a",
-          "url": "https://www.dong-chinese.com/wiki/%E9%BD%8A"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 4.3012838001419516,
-        "difficulty": 9.846535581452995,
-        "interval_days": 4,
-        "reviews": 10,
-        "passing_reviews": 3,
-        "lapses": 2,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T05:06:18.413000Z",
-        "next_due_at": "2026-12-02T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "7d",
-        "good": "9d",
-        "easy": "13d"
       }
     },
     {
@@ -3990,58 +3792,6 @@
       }
     },
     {
-      "id": "hsk-0072",
-      "entry_type": "term",
-      "front": {
-        "text": "\u8cb7",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u8cb7",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "m\u01cei - to buy",
-        "notes": null,
-        "example_sentence": {
-          "text": "\u6211\u60f3\u8cb7\u4e9b\u6c34\u679c\u3002",
-          "transliteration": "W\u01d2 xi\u01ceng m\u01cei xi\u0113 shu\u01d0gu\u01d2.",
-          "translation": "I want to buy some fruit.",
-          "speak": {
-            "text": "\u6211\u60f3\u8cb7\u4e9b\u6c34\u679c\u3002",
-            "lang": "zh-CN"
-          }
-        }
-      },
-      "character_links": [
-        {
-          "character": "\u8cb7",
-          "url": "https://www.dong-chinese.com/wiki/%E8%B2%B7"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.216226877023857,
-        "difficulty": 9.092312877897667,
-        "interval_days": 10,
-        "reviews": 8,
-        "passing_reviews": 5,
-        "lapses": 2,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T05:21:46.435000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "16d",
-        "good": "20d",
-        "easy": "29d"
-      }
-    },
-    {
       "id": "hsk-0296",
       "entry_type": "term",
       "front": {
@@ -4266,53 +4016,6 @@
         "hard": "52d",
         "good": "76d",
         "easy": "129d"
-      }
-    },
-    {
-      "id": "hsk-0573",
-      "entry_type": "term",
-      "front": {
-        "text": "\u9047\u5230",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u9047\u5230",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "y\u00f9d\u00e0o - to encounter; meet",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u9047",
-          "url": "https://www.dong-chinese.com/wiki/%E9%81%87"
-        },
-        {
-          "character": "\u5230",
-          "url": "https://www.dong-chinese.com/wiki/%E5%88%B0"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.8734196012456354,
-        "difficulty": 9.912794866229909,
-        "interval_days": 2,
-        "reviews": 15,
-        "passing_reviews": 6,
-        "lapses": 6,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-07T02:00:04.229000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "6d"
       }
     },
     {
@@ -4651,49 +4354,6 @@
       }
     },
     {
-      "id": "hsk-0201",
-      "entry_type": "term",
-      "front": {
-        "text": "\u9032",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u9032",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "j\u00ecn - enter",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u9032",
-          "url": "https://www.dong-chinese.com/wiki/%E9%80%B2"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 3.7401677785568137,
-        "difficulty": 9.923552550360844,
-        "interval_days": 4,
-        "reviews": 17,
-        "passing_reviews": 9,
-        "lapses": 5,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-07T03:17:23.155000Z",
-        "next_due_at": "2026-12-10T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "6d",
-        "good": "7d",
-        "easy": "9d"
-      }
-    },
-    {
       "id": "hsk-0251",
       "entry_type": "term",
       "front": {
@@ -4824,53 +4484,6 @@
         "hard": "33d",
         "good": "44d",
         "easy": "66d"
-      }
-    },
-    {
-      "id": "hsk-0435",
-      "entry_type": "term",
-      "front": {
-        "text": "\u5ba2\u4eba",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u5ba2\u4eba",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "k\u00e8r\u00e9n - guest; visitor",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u5ba2",
-          "url": "https://www.dong-chinese.com/wiki/%E5%AE%A2"
-        },
-        {
-          "character": "\u4eba",
-          "url": "https://www.dong-chinese.com/wiki/%E4%BA%BA"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 52.85240653641336,
-        "difficulty": 4.748284761594571,
-        "interval_days": 53,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-10-19T07:49:32.361000Z",
-        "next_due_at": "2026-12-10T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "112d",
-        "good": "151d",
-        "easy": "237d"
       }
     },
     {
@@ -5443,53 +5056,6 @@
       }
     },
     {
-      "id": "hsk-0514",
-      "entry_type": "term",
-      "front": {
-        "text": "\u7279\u5225",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u7279\u5225",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "t\u00e8bi\u00e9 - special; especially",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u7279",
-          "url": "https://www.dong-chinese.com/wiki/%E7%89%B9"
-        },
-        {
-          "character": "\u5225",
-          "url": "https://www.dong-chinese.com/wiki/%E5%88%A5"
-        }
-      ],
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 34.946508581515886,
-        "difficulty": 6.728947420615708,
-        "interval_days": 35,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-08T10:14:00.903000Z",
-        "next_due_at": "2026-12-12T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "63d",
-        "good": "81d",
-        "easy": "122d"
-      }
-    },
-    {
       "id": "hsk-0187",
       "entry_type": "term",
       "front": {
@@ -5971,6 +5537,49 @@
         "hard": "11d",
         "good": "13d",
         "easy": "16d"
+      }
+    },
+    {
+      "id": "hsk-0478",
+      "entry_type": "term",
+      "front": {
+        "text": "\u9f4a",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "\u9f4a",
+          "lang": "zh-CN"
+        }
+      },
+      "back": {
+        "text": "q\u00ed - neat; together",
+        "notes": null
+      },
+      "character_links": [
+        {
+          "character": "\u9f4a",
+          "url": "https://www.dong-chinese.com/wiki/%E9%BD%8A"
+        }
+      ],
+      "available_at": "2026-12-16T09:10:05.361000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 1.014151024683218,
+        "difficulty": 9.934785658478482,
+        "interval_days": 0,
+        "reviews": 11,
+        "passing_reviews": 3,
+        "lapses": 3,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-16T09:00:05.361000Z",
+        "next_due_at": "2026-12-16T09:10:05.361000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "2d"
       }
     }
   ]
