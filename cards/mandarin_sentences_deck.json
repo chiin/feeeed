@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T08:17:01.533409Z",
-  "state_revision": 482,
+  "compiled_at": "2026-12-16T08:17:21.985875Z",
+  "state_revision": 484,
   "daily_progress": {
     "total": 48,
     "new": 5,
-    "review": 33,
-    "done": 10
+    "review": 31,
+    "done": 12
   },
   "processed_event_ids": [
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
@@ -392,7 +392,9 @@
     "ff1da2a5-6e61-4d81-aa41-97fbb6c7affa",
     "6737ba51-a4be-4dc5-b888-b8d604372529",
     "917ca35d-e3ce-494d-92e3-e7da18d5b427",
-    "ccfc40f5-905f-4ed2-b37e-99eed096859a"
+    "ccfc40f5-905f-4ed2-b37e-99eed096859a",
+    "7fcb87bd-25a1-4e07-b26b-bef38a50f368",
+    "79df2ce5-0106-4952-80a1-3f9bc26a6f0d"
   ],
   "cards": [
     {
@@ -578,43 +580,6 @@
         "hard": "23d",
         "good": "32d",
         "easy": "51d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-11-16-hsk-0079",
-      "front": {
-        "text": "\u6211\u559d\u6c34\u3002",
-        "speak": {
-          "text": "\u6211\u559d\u6c34\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I drink water.",
-        "notes": "W\u01d2 h\u0113 shu\u01d0.\n\n\u559d means \u201cto drink\u201d; here it is a transitive verb taking \u6c34 as its object."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-26T08:20:29.877000Z",
-        "next_due_at": "2026-12-06T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "42d",
-        "good": "62d",
-        "easy": "106d"
       }
     },
     {
@@ -1702,43 +1667,6 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-12-01-hsk-0138",
-      "front": {
-        "text": "\u8001\u5e2b\u5750\u5728\u6905\u5b50\u4e0a\u3002",
-        "speak": {
-          "text": "\u8001\u5e2b\u5750\u5728\u6905\u5b50\u4e0a\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The teacher is sitting on the chair.",
-        "notes": "l\u01ceo sh\u012b zu\u00f2 z\u00e0i y\u01d0 zi sh\u00e0ng.\n\n\u6905\u5b50 is a noun meaning \u201cchair\u201d; it functions as the object of the preposition \u5728, indicating where the teacher sits."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-16T07:20:01.953000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.5121733421134131,
-        "difficulty": 8.378632117467106,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-16T07:10:01.953000Z",
-        "next_due_at": "2026-12-16T07:20:01.953000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     }
   ]
