@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T09:22:43.487276Z",
-  "state_revision": 583,
+  "compiled_at": "2026-12-16T09:23:06.631047Z",
+  "state_revision": 585,
   "daily_progress": {
     "total": 12,
-    "new": 6,
-    "review": 1,
-    "done": 5
+    "new": 4,
+    "review": 2,
+    "done": 6
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -495,7 +495,9 @@
     "1498eab3-7c02-4a65-9937-9b6e624b33a7",
     "fde216dc-b147-41ef-8867-8357839f7d90",
     "494d0fd1-a79d-491a-a417-c7249ad6ac61",
-    "ee144807-e195-4764-b8b7-35f4b95485ea"
+    "ee144807-e195-4764-b8b7-35f4b95485ea",
+    "62484f9c-b2b2-44d5-ae27-2146fd6d0083",
+    "0a6c058a-bc2b-4691-b763-728a74898c01"
   ],
   "cards": [
     {
@@ -561,31 +563,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-16-slovak-0129",
-      "front": {
-        "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
-        "speak": {
-          "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I would like a return ticket, please.",
-        "notes": "/\u02c8pr\u0329.si\u02d0m s\u026a/\n\nPolite request phrase meaning please may I have; pros\u00edm is first-person singular present of pros\u00ed\u0165 (to ask), and si is the dative reflexive pronoun for oneself."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-16-slovak-0139",
       "front": {
         "text": "Ten chlap je m\u00f4j brat.",
@@ -636,31 +613,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-16-slovak-0152",
-      "front": {
-        "text": "Tu sa nesmie faj\u010di\u0165.",
-        "speak": {
-          "text": "Tu sa nesmie faj\u010di\u0165.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Smoking is not allowed here.",
-        "notes": "/\u02c8fa\u026a\u032f.t\u0283\u026ac/\n\nInfinitive verb meaning to smoke; used here after nesmie (must not) to indicate a prohibited action."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-16-slovak-0153",
       "front": {
         "text": "My sa chceme hra\u0165.",
@@ -683,6 +635,43 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0129",
+      "front": {
+        "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
+        "speak": {
+          "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I would like a return ticket, please.",
+        "notes": "/\u02c8pr\u0329.si\u02d0m s\u026a/\n\nPolite request phrase meaning please may I have; pros\u00edm is first-person singular present of pros\u00ed\u0165 (to ask), and si is the dative reflexive pronoun for oneself."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-16T09:32:23.593000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-16T09:22:23.593000Z",
+        "next_due_at": "2026-12-16T09:32:23.593000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       }
     }
   ]
