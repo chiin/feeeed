@@ -2575,17 +2575,17 @@
       "next_due_at": "2026-12-26T16:00:00Z"
     },
     "hsk-0169": {
-      "state": "relearning",
-      "step": 0,
+      "state": "review",
+      "step": null,
       "stability": 2.093843325887128,
-      "difficulty": 9.702696911033097,
-      "interval_days": 0,
-      "reviews": 10,
+      "difficulty": 9.787864724516663,
+      "interval_days": 2,
+      "reviews": 11,
       "passing_reviews": 6,
       "lapses": 2,
-      "last_rating": "again",
-      "last_reviewed_at": "2026-12-16T08:21:36.160000Z",
-      "next_due_at": "2026-12-16T08:31:36.160000Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-16T08:33:43.793000Z",
+      "next_due_at": "2026-12-17T16:00:00Z"
     },
     "hsk-0171": {
       "state": "review",
@@ -7846,12 +7846,8 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 4548,
+  "revision": 4549,
   "processed_events": {
-    "38b632b5-7efd-44c9-9205-cf724da9f336": {
-      "processed_at": "2026-11-23T09:17:32.412884Z",
-      "status": "applied"
-    },
     "bb584305-daef-4497-948c-79d2a9da712c": {
       "processed_at": "2026-11-23T09:17:32.412884Z",
       "status": "applied"
@@ -11847,6 +11843,10 @@
     "ab99f9a3-c154-48b1-82bb-5b09d1ceb3da": {
       "processed_at": "2026-12-16T08:29:36.327327Z",
       "status": "applied"
+    },
+    "ef948db1-b1fd-4bbd-b8fb-b99b24bdf197": {
+      "processed_at": "2026-12-16T08:34:24.436422Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -12631,10 +12631,6 @@
       {
         "card_id": "hsk-0493",
         "available_at": "2026-12-15T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0169",
-        "available_at": "2026-12-16T08:31:36.160000Z"
       },
       {
         "card_id": "hsk-0554",
