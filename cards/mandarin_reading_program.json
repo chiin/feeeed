@@ -4,17 +4,17 @@
   "title": "Mandarin Vocabulary and Sentences",
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T07:10:59.861901Z",
-  "state_revision": 430,
+  "compiled_at": "2026-12-16T07:11:22.742715Z",
+  "state_revision": 432,
   "source_revisions": {
     "hsk": 4485,
-    "mandarin_sentences": 478
+    "mandarin_sentences": 481
   },
   "daily_progress": {
     "total": 288,
     "new": 5,
-    "review": 227,
-    "done": 56
+    "review": 225,
+    "done": 58
   },
   "processed_event_ids": [
     "4190c820-123a-47b7-8eb3-a43967008f2b",
@@ -1391,7 +1391,10 @@
     "f2485196-915d-4092-af65-94379c611e21",
     "9ee3501b-6684-4f19-920a-39a4cda10e4a",
     "8b95fd50-0d38-471b-a36a-3467fb05f66b",
-    "1a26599e-4357-4530-9a67-4e6ceb939821"
+    "1a26599e-4357-4530-9a67-4e6ceb939821",
+    "ff1da2a5-6e61-4d81-aa41-97fbb6c7affa",
+    "6737ba51-a4be-4dc5-b888-b8d604372529",
+    "917ca35d-e3ce-494d-92e3-e7da18d5b427"
   ],
   "cards": [
     {
@@ -1565,105 +1568,25 @@
         "notes": "l\u01ceo sh\u012b zu\u00f2 z\u00e0i y\u01d0 zi sh\u00e0ng.\n\n\u6905\u5b50 is a noun meaning \u201cchair\u201d; it functions as the object of the preposition \u5728, indicating where the teacher sits."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
+      "available_at": "2026-12-16T07:20:01.953000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-07T03:12:44.358000Z",
-        "next_due_at": "2026-12-07T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "8d",
-        "good": "13d",
-        "easy": "23d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-09-21-hsk-0035",
-      "front": {
-        "text": "\u4eca\u5929\u4e0a\u5348\u4e5d\u9ede\u5b78\u751f\u4e0a\u8ab2\u5f88\u597d\u3002",
-        "speak": {
-          "text": "\u4eca\u5929\u4e0a\u5348\u4e5d\u9ede\u5b78\u751f\u4e0a\u8ab2\u5f88\u597d\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The students' class at nine o'clock this morning is very good.",
-        "notes": "j\u012bnti\u0101n sh\u00e0ngw\u01d4 ji\u01d4 di\u01cen xu\u00e9sh\u0113ng sh\u00e0ngk\u00e8 h\u011bn h\u01ceo\n\n\u9ede: noun meaning 'o'clock'; used after a numeral to indicate time; in this sentence it follows \u4e5d to form '\u4e5d\u9ede' (nine o'clock)."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 22.768180240175987,
-        "difficulty": 2.111214235785395,
-        "interval_days": 23,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.5121733421134131,
+        "difficulty": 8.378632117467106,
+        "interval_days": 0,
         "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-18T07:52:17.261000Z",
-        "next_due_at": "2026-12-10T16:00:00Z"
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-16T07:10:01.953000Z",
+        "next_due_at": "2026-12-16T07:20:01.953000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "67d",
-        "good": "96d",
-        "easy": "159d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-11-29-hsk-0099",
-      "front": {
-        "text": "\u9019\u4ef6\u8863\u670d\u975e\u5e38\u6f02\u4eae\u3002",
-        "speak": {
-          "text": "\u9019\u4ef6\u8863\u670d\u975e\u5e38\u6f02\u4eae\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "This item of clothing is very beautiful.",
-        "notes": "Zh\u00e8 ji\u00e0n y\u012bfu f\u0113ich\u00e1ng pi\u00e0oliang.\n\n\u300c\u8863\u670d\u300d\u662f\u540d\u8a5e\uff0c\u6307\u8863\u7269\uff1b\u5728\u53e5\u4e2d\u4f5c\u300c\u9019\u4ef6\u300d\u7684\u4e2d\u5fc3\u8a9e\uff0c\u53d7\u91cf\u8a5e\u300c\u4ef6\u300d\u4fee\u98fe\u3002"
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T05:11:48.788000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "20d",
-        "good": "31d",
-        "easy": "56d"
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "mandarin_sentences",
       "deck_title": "Mandarin Sentence Practice",
