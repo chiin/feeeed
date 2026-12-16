@@ -5,25 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T09:26:10.312836Z",
-  "state_revision": 1436,
+  "compiled_at": "2026-12-16T09:28:13.765008Z",
+  "state_revision": 1446,
   "daily_progress": {
     "total": 22,
-    "new": 11,
-    "review": 2,
-    "done": 9
+    "new": 1,
+    "review": 3,
+    "done": 18
   },
   "processed_event_ids": [
-    "02d5359f-a76f-4654-b5e8-a154d4e54def",
-    "feafa48d-3c00-473e-b4ee-1ee1fa03ded6",
-    "f3694c34-9055-4e90-9e8b-90a758853a6b",
-    "f4919b53-1b47-45f0-a816-1c6ab05bb97f",
-    "f30a23ea-4a5b-4fb0-b269-30ea9d2947d0",
-    "1b879cbb-9dfb-4816-813f-684e931c0e54",
-    "1e7dfe34-3e1a-4589-b899-2178acc98c30",
-    "4bc96d89-36cc-4f6d-a995-3be90a13ff79",
-    "5bda2115-d32f-42c3-bb4a-3fa8d86b57cc",
-    "7883c11c-3f23-4ea8-a5ed-04f4872f1982",
     "a2baff36-8de3-43ba-83cb-243302d5e95c",
     "9e85abe3-e29b-4848-b5bc-84b8f5c0de9b",
     "88afc4a8-8e0f-4693-b491-11f1e62d4e08",
@@ -1013,7 +1003,17 @@
     "ddb821b5-7bd3-4886-ac6a-1e721798c8b3",
     "ece8aa2c-ab2b-4c0c-8d7b-76ae12fd2f13",
     "341a67bd-10fd-4136-be14-f19d13ac6b57",
-    "dce435da-408a-45ee-a83f-39dabf918be4"
+    "dce435da-408a-45ee-a83f-39dabf918be4",
+    "e8de49c8-c8eb-49e8-abd6-44431898e749",
+    "29a8ab26-9808-4226-b790-c255f6311195",
+    "b7d3583f-7a8e-4b59-b02d-25fb9c3a334c",
+    "152ac7c1-9788-4865-8838-d47f38e76c5a",
+    "e33bc25c-3ba3-410b-866b-f7bf48dde939",
+    "471cb927-23cf-4456-a807-9df3563ec534",
+    "c0cf8c0f-a145-4036-9f6f-ac71c4d495d6",
+    "6a71c273-e334-4eaf-9ded-d99e940f1f43",
+    "e586ebd1-d0bd-4549-8e95-c7f748011dce",
+    "89329004-dcf6-419c-bc78-96aa4adb04f8"
   ],
   "cards": [
     {
@@ -1054,31 +1054,6 @@
       }
     },
     {
-      "id": "slovak-0411",
-      "entry_type": "term",
-      "front": {
-        "text": "k\u00e1va",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "k\u00e1va",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "coffee",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak-0412",
       "entry_type": "term",
       "front": {
@@ -1092,231 +1067,6 @@
       },
       "back": {
         "text": "milk",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0413",
-      "entry_type": "term",
-      "front": {
-        "text": "poh\u00e1r",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "poh\u00e1r",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a glass",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0416",
-      "entry_type": "term",
-      "front": {
-        "text": "v\u00edno",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "v\u00edno",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "wine",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0418",
-      "entry_type": "term",
-      "front": {
-        "text": "\u017eelat'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u017eelat'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to wish",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0419",
-      "entry_type": "sentence",
-      "front": {
-        "text": "\u010do si \u017eelate?",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u010do si \u017eelate?",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "what do you want?",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0420",
-      "entry_type": "sentence",
-      "front": {
-        "text": "biele alebo \u010derven\u00e9 v\u00edno?",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "biele alebo \u010derven\u00e9 v\u00edno?",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "white or red wine?",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0421",
-      "entry_type": "term",
-      "front": {
-        "text": "mlad\u00fd p\u00e1n",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "mlad\u00fd p\u00e1n",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a young man",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0423",
-      "entry_type": "term",
-      "front": {
-        "text": "mysliet'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "mysliet'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to think",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0426",
-      "entry_type": "term",
-      "front": {
-        "text": "odkaz",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "odkaz",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a message",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0428",
-      "entry_type": "term",
-      "front": {
-        "text": "ju",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ju",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "her (acc)",
         "notes": null
       },
       "available_at": "2026-12-15T16:00:00Z",
@@ -1357,6 +1107,43 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-16T09:18:46.769000Z",
         "next_due_at": "2026-12-16T09:28:46.769000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak-0418",
+      "entry_type": "term",
+      "front": {
+        "text": "\u017eelat'",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "\u017eelat'",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "to wish",
+        "notes": null
+      },
+      "available_at": "2026-12-16T09:35:31.607000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-16T09:25:31.607000Z",
+        "next_due_at": "2026-12-16T09:35:31.607000Z"
       },
       "schedule_previews": {
         "again": "10m",
