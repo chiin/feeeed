@@ -4,21 +4,19 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T09:18:44.574381Z",
+  "compiled_at": "2026-12-16T09:19:33.611996Z",
   "state_revision": 473,
   "source_revisions": {
-    "slovak_vocab": 1432,
+    "slovak_vocab": 1434,
     "slovak_sentences": 579
   },
   "daily_progress": {
     "total": 34,
-    "new": 24,
-    "review": 3,
-    "done": 7
+    "new": 22,
+    "review": 4,
+    "done": 8
   },
   "processed_event_ids": [
-    "1de7bf45-a855-4ba2-88b9-0f7f39cc145b",
-    "eff8762e-cfad-415d-b031-eef36cbfdae9",
     "110e8d56-9ac9-4f11-b932-170a28e79e21",
     "8a399b33-3207-4c8a-8c70-c03562feb5e4",
     "02d5359f-a76f-4654-b5e8-a154d4e54def",
@@ -1017,6 +1015,8 @@
     "5b58061f-59e6-44a6-8796-f2b7355f8a05",
     "f35e1146-696f-4abd-bf16-9cc210ac6092",
     "3171dfb1-1784-4fa4-8557-cf93c1e74512",
+    "ddb821b5-7bd3-4886-ac6a-1e721798c8b3",
+    "ece8aa2c-ab2b-4c0c-8d7b-76ae12fd2f13",
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
     "1b661cb7-1889-407a-b4e5-15aac3ffca55",
     "b1e73139-ac5d-4301-918a-0a135aec15d9",
@@ -1513,13 +1513,25 @@
         "text": "a cup",
         "notes": null
       },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-16T09:28:46.769000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-16T09:18:46.769000Z",
+        "next_due_at": "2026-12-16T09:28:46.769000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
@@ -1620,34 +1632,6 @@
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
       "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0422",
-      "entry_type": "term",
-      "front": {
-        "text": "domov",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "domov",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to home",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
     },
     {
       "id": "slovak_reading-2026-12-16-slovak-0148",
