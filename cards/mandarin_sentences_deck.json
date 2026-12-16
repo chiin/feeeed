@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T06:55:22.093553Z",
-  "state_revision": 476,
+  "compiled_at": "2026-12-16T06:55:46.631633Z",
+  "state_revision": 478,
   "daily_progress": {
     "total": 48,
-    "new": 6,
-    "review": 37,
-    "done": 5
+    "new": 5,
+    "review": 36,
+    "done": 7
   },
   "processed_event_ids": [
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
@@ -386,7 +386,9 @@
     "87b47bf5-2ce5-4402-b7f0-a710d4e205e1",
     "7b694c64-e36c-4af2-ac9e-e911c37faf18",
     "f2485196-915d-4092-af65-94379c611e21",
-    "9ee3501b-6684-4f19-920a-39a4cda10e4a"
+    "9ee3501b-6684-4f19-920a-39a4cda10e4a",
+    "8b95fd50-0d38-471b-a36a-3467fb05f66b",
+    "1a26599e-4357-4530-9a67-4e6ceb939821"
   ],
   "cards": [
     {
@@ -713,43 +715,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-11-26T08:17:17.145000Z",
-        "next_due_at": "2026-12-06T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "42d",
-        "good": "62d",
-        "easy": "106d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-11-18-hsk-0088",
-      "front": {
-        "text": "\u4ed6\u7684\u5152\u5b50\u5728\u5b78\u6821\u5b78\u7fd2\u3002",
-        "speak": {
-          "text": "\u4ed6\u7684\u5152\u5b50\u5728\u5b78\u6821\u5b78\u7fd2\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "His son studies at school.",
-        "notes": "T\u0101 de \u00e9rzi z\u00e0i xu\u00e9xi\u00e0o xu\u00e9x\u00ed.\n\n\u300c\u5152\u5b50\u300d\u662f\u540d\u8a5e\uff0c\u6307\u67d0\u4eba\u7684\u7537\u6027\u5b50\u5973\uff1b\u5728\u53e5\u4e2d\u4f5c\u300c\u5728\u5b78\u6821\u5b78\u7fd2\u300d\u7684\u4e3b\u8a9e\u3002"
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 10.964332335820698,
-        "difficulty": 2.111214235785395,
-        "interval_days": 11,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-26T08:46:20.887000Z",
         "next_due_at": "2026-12-06T16:00:00Z"
       },
       "schedule_previews": {
@@ -1872,31 +1837,6 @@
       "back": {
         "text": "I am extremely happy.",
         "notes": "w\u01d2 f\u0113i ch\u00e1ng g\u0101o x\u00ecng\n\n\u975e\u5e38 is an adverb meaning \u201cextremely\u201d; it modifies the adjective \u9ad8\u8208 to indicate a high degree."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-12-15-hsk-0144",
-      "front": {
-        "text": "\u6211\u5011\u4e0a\u5348\u5728\u5b78\u6821\u5b78\u7fd2\u3002",
-        "speak": {
-          "text": "\u6211\u5011\u4e0a\u5348\u5728\u5b78\u6821\u5b78\u7fd2\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We study at school in the late morning.",
-        "notes": "w\u01d2 men sh\u00e0ngw\u01d4 z\u00e0i xu\u00e9xi\u00e0o xu\u00e9x\u00ed\u3002\n\n\u4e0a\u5348 (sh\u00e0ngw\u01d4) is a noun meaning late morning, before noon. It functions as a time adverbial, placed at the beginning of the sentence to indicate when the studying occurs."
       },
       "presentation": "text_reading",
       "available_at": "2026-12-15T16:00:00Z",
