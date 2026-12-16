@@ -5,18 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-16",
   "batch_date": "2026-12-16",
-  "compiled_at": "2026-12-16T09:28:34.219723Z",
-  "state_revision": 1446,
+  "compiled_at": "2026-12-16T09:29:27.174900Z",
+  "state_revision": 1449,
   "daily_progress": {
     "total": 22,
-    "new": 1,
-    "review": 3,
-    "done": 18
+    "new": 0,
+    "review": 1,
+    "done": 21
   },
   "processed_event_ids": [
-    "a2baff36-8de3-43ba-83cb-243302d5e95c",
-    "9e85abe3-e29b-4848-b5bc-84b8f5c0de9b",
-    "88afc4a8-8e0f-4693-b491-11f1e62d4e08",
     "4c434e41-7654-4d57-9c3d-fd8b78de0759",
     "ad042184-4116-4017-b1ea-bb3dc3ed6ebf",
     "9a23d0a6-8c50-403c-92b0-c77aeb9c0dc0",
@@ -1013,108 +1010,12 @@
     "c0cf8c0f-a145-4036-9f6f-ac71c4d495d6",
     "6a71c273-e334-4eaf-9ded-d99e940f1f43",
     "e586ebd1-d0bd-4549-8e95-c7f748011dce",
-    "89329004-dcf6-419c-bc78-96aa4adb04f8"
+    "89329004-dcf6-419c-bc78-96aa4adb04f8",
+    "b69d2134-9226-42ad-8346-6b5912b59e53",
+    "9fe99fe6-d397-4ff7-aa4b-37e3a9e9a95d",
+    "2d09ec3e-0e8d-4ca6-84cd-b9677f51f3c8"
   ],
   "cards": [
-    {
-      "id": "slovak-0305",
-      "entry_type": "term",
-      "front": {
-        "text": "kolega",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "kolega",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a colleague (m)",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 18.52175418175859,
-        "difficulty": 1.0,
-        "interval_days": 19,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "easy",
-        "last_reviewed_at": "2026-11-27T08:21:37.240000Z",
-        "next_due_at": "2026-12-15T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "56d",
-        "good": "81d",
-        "easy": "136d"
-      }
-    },
-    {
-      "id": "slovak-0412",
-      "entry_type": "term",
-      "front": {
-        "text": "mlieko",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "mlieko",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "milk",
-        "notes": null
-      },
-      "available_at": "2026-12-15T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0415",
-      "entry_type": "term",
-      "front": {
-        "text": "\u0161\u00e1lka",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u0161\u00e1lka",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a cup",
-        "notes": null
-      },
-      "available_at": "2026-12-16T09:28:46.769000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-16T09:18:46.769000Z",
-        "next_due_at": "2026-12-16T09:28:46.769000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
     {
       "id": "slovak-0418",
       "entry_type": "term",
