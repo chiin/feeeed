@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-19",
   "batch_date": "2026-12-19",
-  "compiled_at": "2026-12-19T11:18:10.142315Z",
-  "state_revision": 524,
+  "compiled_at": "2026-12-19T11:18:31.229750Z",
+  "state_revision": 527,
   "daily_progress": {
     "total": 41,
-    "new": 13,
-    "review": 14,
-    "done": 14
+    "new": 12,
+    "review": 12,
+    "done": 17
   },
   "processed_event_ids": [
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
@@ -431,7 +431,10 @@
     "751f469e-0eb9-4f37-9439-843529718c4f",
     "a9d80a43-93ac-47b3-a6e1-c4613cd5a91c",
     "e32c3c7e-f4f3-4fdf-bbda-e4308511c85a",
-    "e6361f72-5432-4e20-a356-ea6f915181c5"
+    "e6361f72-5432-4e20-a356-ea6f915181c5",
+    "004f8e8a-2ed7-41a9-aefa-0957af4e656e",
+    "f2d9cfcd-b577-400a-abcb-894105b42a19",
+    "4a408738-a0f8-48fe-91bb-b0424df4806c"
   ],
   "cards": [
     {
@@ -805,43 +808,6 @@
       }
     },
     {
-      "id": "mandarin_reading-2026-12-15-hsk-0132",
-      "front": {
-        "text": "\u6211\u5011\u5728\u684c\u5b50\u4e0a\u5beb\u5b57\u3002",
-        "speak": {
-          "text": "\u6211\u5011\u5728\u684c\u5b50\u4e0a\u5beb\u5b57\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We write at the table.",
-        "notes": "w\u01d2 men z\u00e0i zhu\u014dzi sh\u00e0ng xi\u011b z\u00ec\u3002\n\n\u684c\u5b50 (zhu\u014dzi) is a noun meaning table or desk. In this sentence it functions as the object of the preposition \u5728, indicating the location where the writing takes place."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-16T04:00:57.848000Z",
-        "next_due_at": "2026-12-17T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      }
-    },
-    {
       "id": "mandarin_reading-2026-09-08-hsk-0014",
       "front": {
         "text": "\u4f60\u4eca\u5929\u6709\u5de5\u4f5c\u55ce\uff1f",
@@ -1116,31 +1082,6 @@
       }
     },
     {
-      "id": "mandarin_reading-2026-12-17-hsk-0284",
-      "front": {
-        "text": "\u5317\u4eac\u5f88\u9060\u3002",
-        "speak": {
-          "text": "\u5317\u4eac\u5f88\u9060\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Beijing is very far.",
-        "notes": "B\u011bij\u012bng h\u011bn yu\u01cen.\n\n\"\u9060\" is an adjective meaning \"far,\" describing the distance of Beijing."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "mandarin_reading-2026-12-17-hsk-0305",
       "front": {
         "text": "\u8acb\u628a\u66f8\u7d66\u6211\u3002",
@@ -1238,43 +1179,6 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0251",
-      "front": {
-        "text": "\u5c0f\u72d7\u5728\u5bb6\u88e1\uff0c\u7260\u5f88\u5c0f\u3002",
-        "speak": {
-          "text": "\u5c0f\u72d7\u5728\u5bb6\u88e1\uff0c\u7260\u5f88\u5c0f\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The puppy is at home; it is very small.",
-        "notes": "Xi\u01ceog\u01d2u z\u00e0i ji\u0101l\u01d0, t\u0101 h\u011bn xi\u01ceo.\n\n\"\u7260\" is a third-person singular pronoun for animals, referring back to \"\u5c0f\u72d7.\""
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T11:14:03.605000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T11:04:03.605000Z",
-        "next_due_at": "2026-12-19T11:14:03.605000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     }
   ]
