@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-19",
   "batch_date": "2026-12-19",
-  "compiled_at": "2026-12-19T12:13:36.468203Z",
-  "state_revision": 484,
+  "compiled_at": "2026-12-19T12:15:28.713688Z",
+  "state_revision": 486,
   "source_revisions": {
     "slovak_vocab": 1453,
-    "slovak_sentences": 594
+    "slovak_sentences": 598
   },
   "daily_progress": {
     "total": 88,
-    "new": 30,
-    "review": 58,
-    "done": 0
+    "new": 29,
+    "review": 55,
+    "done": 4
   },
   "processed_event_ids": [
     "ad042184-4116-4017-b1ea-bb3dc3ed6ebf",
@@ -1506,37 +1506,13 @@
     "1879e904-28b4-498d-9ca8-00d4fd8a4c79",
     "bccb090e-f777-4b59-b6ea-7129b8d79cbf",
     "7439a245-fb7b-448a-9f2f-acfd831716df",
-    "86ca5fc2-3964-4d37-8e42-d88d12c44d7a"
+    "86ca5fc2-3964-4d37-8e42-d88d12c44d7a",
+    "ae952fb6-0b08-449f-8658-d21d3ee3ab9b",
+    "ccfdb8df-686d-49cd-be6b-6a1ab93d0dfc",
+    "93ab54ae-4cac-4c95-ab2b-8ae8b364af6f",
+    "eea2ce04-be53-4d0f-85e7-c18705e1e64c"
   ],
   "cards": [
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0412",
-      "front": {
-        "text": "Chcem si k\u00fapi\u0165 mlieko.",
-        "speak": {
-          "text": "Chcem si k\u00fapi\u0165 mlieko.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want to buy milk.",
-        "notes": "/\u02c8ml\u026a\u025bk\u0254/\n\nmlieko: neuter noun, accusative singular (identical to nominative), meaning 'milk'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
     {
       "id": "slovak-0418",
       "entry_type": "term",
@@ -1704,46 +1680,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-12-16-slovak-0129",
-      "front": {
-        "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
-        "speak": {
-          "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I would like a return ticket, please.",
-        "notes": "/\u02c8pr\u0329.si\u02d0m s\u026a/\n\nPolite request phrase meaning please may I have; pros\u00edm is first-person singular present of pros\u00ed\u0165 (to ask), and si is the dative reflexive pronoun for oneself."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.24668918777567272,
-        "difficulty": 6.402115069296838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-16T09:43:31.744000Z",
-        "next_due_at": "2026-12-16T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "5d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak-0403",
       "entry_type": "term",
       "front": {
@@ -1791,46 +1727,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-15-slovak-0125",
-      "front": {
-        "text": "m\u00e1m sa dobre",
-        "speak": {
-          "text": "m\u00e1m sa dobre",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I am feeling well",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-16T09:29:02.504000Z",
-        "next_due_at": "2026-12-17T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0327",
@@ -1908,46 +1804,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0149",
-      "front": {
-        "text": "\u010dak\u00e1m na",
-        "speak": {
-          "text": "\u010dak\u00e1m na",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I am waiting for",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-16T09:25:26.516000Z",
-        "next_due_at": "2026-12-16T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "8d",
-        "easy": "14d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0425",
