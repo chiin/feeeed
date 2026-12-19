@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-19",
   "batch_date": "2026-12-19",
-  "compiled_at": "2026-12-19T12:21:41.204066Z",
-  "state_revision": 602,
+  "compiled_at": "2026-12-19T12:22:04.838171Z",
+  "state_revision": 605,
   "daily_progress": {
     "total": 24,
-    "new": 7,
-    "review": 10,
-    "done": 7
+    "new": 6,
+    "review": 9,
+    "done": 9
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -511,7 +511,10 @@
     "aeff2185-583a-4dfc-8ac1-b43b4b60a0d3",
     "8592bff2-7087-46f0-8399-b45883ace80e",
     "55a71ee7-c237-4a00-9c2f-ae574634c846",
-    "8994446f-e59b-4825-8ee8-847f57274858"
+    "8994446f-e59b-4825-8ee8-847f57274858",
+    "24c72e04-92fb-40f4-8692-abeb7af4946b",
+    "5dd250f1-1a4f-4ae5-a1eb-cf3241ff775f",
+    "04f31721-a4ff-4e39-8e68-a9489af1a5d3"
   ],
   "cards": [
     {
@@ -623,80 +626,6 @@
         "hard": "11d",
         "good": "16d",
         "easy": "28d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-15-slovak-0122",
-      "front": {
-        "text": "M\u00e1m sa dobre a idem do mesta.",
-        "speak": {
-          "text": "M\u00e1m sa dobre a idem do mesta.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I'm doing well and I'm going to town.",
-        "notes": "[ma\u02d0m sa]\n\n'M\u00e1m sa' is the 1st-person singular present form of 'ma\u0165 sa', meaning to be feeling or doing in health or mood; with 'dobre' it means 'I'm doing well'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-16T09:18:59.237000Z",
-        "next_due_at": "2026-12-16T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "8d",
-        "easy": "14d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0130",
-      "front": {
-        "text": "Daj mi \u010daj, pros\u00edm.",
-        "speak": {
-          "text": "Daj mi \u010daj, pros\u00edm.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Give me some tea, please.",
-        "notes": "/t\u0283a\u026a\u032f \u02c8pr\u0329.si\u02d0m/\n\n\u010caj is the noun tea; pros\u00edm is a polite particle used when requesting or offering something."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-16T09:19:01.071000Z",
-        "next_due_at": "2026-12-16T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "8d",
-        "easy": "14d"
       }
     },
     {
@@ -948,31 +877,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-17-slovak-0414",
-      "front": {
-        "text": "Na stole je poh\u00e1rik.",
-        "speak": {
-          "text": "Na stole je poh\u00e1rik.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "There is a small glass on the table.",
-        "notes": "/\u02c8p\u0254\u0266a\u02d0r\u026ak/\n\npoh\u00e1rik: masculine noun, nominative singular, diminutive of poh\u00e1r meaning 'small glass'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-17-slovak-0415",
       "front": {
         "text": "Daj mi \u0161\u00e1lku \u010daju.",
@@ -1051,6 +955,43 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-19T12:18:31.766000Z",
         "next_due_at": "2026-12-19T12:28:31.766000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0414",
+      "front": {
+        "text": "Na stole je poh\u00e1rik.",
+        "speak": {
+          "text": "Na stole je poh\u00e1rik.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "There is a small glass on the table.",
+        "notes": "/\u02c8p\u0254\u0266a\u02d0r\u026ak/\n\npoh\u00e1rik: masculine noun, nominative singular, diminutive of poh\u00e1r meaning 'small glass'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-19T12:30:40.214000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:20:40.214000Z",
+        "next_due_at": "2026-12-19T12:30:40.214000Z"
       },
       "schedule_previews": {
         "again": "10m",
