@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 598,
+  "revision": 602,
   "cards": {
     "slovak_reading-2026-09-06-slovak-0001": {
       "state": "review",
@@ -1503,17 +1503,17 @@
       "next_due_at": "2026-12-16T16:00:00Z"
     },
     "slovak_reading-2026-12-16-slovak-0145": {
-      "state": "review",
-      "step": null,
-      "stability": 2.3065,
-      "difficulty": 2.118103970459016,
-      "interval_days": 2,
-      "reviews": 1,
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.6368506992409603,
+      "difficulty": 7.394502741279718,
+      "interval_days": 0,
+      "reviews": 2,
       "passing_reviews": 1,
-      "lapses": 0,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-16T09:18:00.915000Z",
-      "next_due_at": "2026-12-17T16:00:00Z"
+      "lapses": 1,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-19T12:18:31.766000Z",
+      "next_due_at": "2026-12-19T12:28:31.766000Z"
     },
     "slovak_reading-2026-12-15-slovak-0122": {
       "state": "review",
@@ -1544,15 +1544,15 @@
     "slovak_reading-2026-12-16-slovak-0148": {
       "state": "review",
       "step": null,
-      "stability": 2.3065,
-      "difficulty": 2.118103970459016,
-      "interval_days": 2,
-      "reviews": 1,
-      "passing_reviews": 1,
+      "stability": 23.88306407915667,
+      "difficulty": 1.0,
+      "interval_days": 24,
+      "reviews": 2,
+      "passing_reviews": 2,
       "lapses": 0,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-16T09:20:01.149000Z",
-      "next_due_at": "2026-12-17T16:00:00Z"
+      "last_rating": "easy",
+      "last_reviewed_at": "2026-12-19T12:18:43.378000Z",
+      "next_due_at": "2027-01-11T16:00:00Z"
     },
     "slovak_reading-2026-12-16-slovak-0152": {
       "state": "review",
@@ -1643,6 +1643,32 @@
       "lapses": 0,
       "last_rating": "good",
       "last_reviewed_at": "2026-12-19T12:14:28.047000Z",
+      "next_due_at": "2026-12-20T16:00:00Z"
+    },
+    "slovak_reading-2026-12-16-slovak-0154": {
+      "state": "review",
+      "step": null,
+      "stability": 8.2956,
+      "difficulty": 1.0,
+      "interval_days": 8,
+      "reviews": 1,
+      "passing_reviews": 1,
+      "lapses": 0,
+      "last_rating": "easy",
+      "last_reviewed_at": "2026-12-19T12:18:24.282000Z",
+      "next_due_at": "2026-12-26T16:00:00Z"
+    },
+    "slovak_reading-2026-12-17-slovak-0411": {
+      "state": "review",
+      "step": null,
+      "stability": 2.3065,
+      "difficulty": 2.118103970459016,
+      "interval_days": 2,
+      "reviews": 1,
+      "passing_reviews": 1,
+      "lapses": 0,
+      "last_rating": "good",
+      "last_reviewed_at": "2026-12-19T12:18:36.753000Z",
       "next_due_at": "2026-12-20T16:00:00Z"
     }
   },
@@ -3622,6 +3648,22 @@
     "eea2ce04-be53-4d0f-85e7-c18705e1e64c": {
       "processed_at": "2026-12-19T12:15:28.713688Z",
       "status": "applied"
+    },
+    "aeff2185-583a-4dfc-8ac1-b43b4b60a0d3": {
+      "processed_at": "2026-12-19T12:19:11.972168Z",
+      "status": "applied"
+    },
+    "8592bff2-7087-46f0-8399-b45883ace80e": {
+      "processed_at": "2026-12-19T12:19:11.972168Z",
+      "status": "applied"
+    },
+    "55a71ee7-c237-4a00-9c2f-ae574634c846": {
+      "processed_at": "2026-12-19T12:19:11.972168Z",
+      "status": "applied"
+    },
+    "8994446f-e59b-4825-8ee8-847f57274858": {
+      "processed_at": "2026-12-19T12:19:11.972168Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -3680,14 +3722,6 @@
         "available_at": "2026-12-18T16:00:00Z"
       },
       {
-        "card_id": "slovak_reading-2026-12-16-slovak-0145",
-        "available_at": "2026-12-18T16:00:00Z"
-      },
-      {
-        "card_id": "slovak_reading-2026-12-16-slovak-0148",
-        "available_at": "2026-12-18T16:00:00Z"
-      },
-      {
         "card_id": "slovak_reading-2026-12-16-slovak-0152",
         "available_at": "2026-12-18T16:00:00Z"
       },
@@ -3700,10 +3734,6 @@
         "available_at": "2026-12-18T16:00:00Z"
       },
       {
-        "card_id": "slovak_reading-2026-12-16-slovak-0154",
-        "available_at": "2026-12-18T16:00:00Z"
-      },
-      {
         "card_id": "slovak_reading-2026-12-16-slovak-0155",
         "available_at": "2026-12-18T16:00:00Z"
       },
@@ -3713,10 +3743,6 @@
       },
       {
         "card_id": "slovak_reading-2026-12-17-slovak-0305",
-        "available_at": "2026-12-18T16:00:00Z"
-      },
-      {
-        "card_id": "slovak_reading-2026-12-17-slovak-0411",
         "available_at": "2026-12-18T16:00:00Z"
       },
       {
@@ -3734,6 +3760,10 @@
       {
         "card_id": "slovak_reading-2026-12-17-slovak-0416",
         "available_at": "2026-12-18T16:00:00Z"
+      },
+      {
+        "card_id": "slovak_reading-2026-12-16-slovak-0145",
+        "available_at": "2026-12-19T12:28:31.766000Z"
       }
     ]
   },

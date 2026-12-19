@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-19",
   "batch_date": "2026-12-19",
-  "compiled_at": "2026-12-19T12:18:47.494065Z",
-  "state_revision": 486,
+  "compiled_at": "2026-12-19T12:19:11.972168Z",
+  "state_revision": 489,
   "source_revisions": {
     "slovak_vocab": 1461,
-    "slovak_sentences": 598
+    "slovak_sentences": 602
   },
   "daily_progress": {
     "total": 88,
-    "new": 27,
-    "review": 53,
-    "done": 8
+    "new": 25,
+    "review": 52,
+    "done": 11
   },
   "processed_event_ids": [
     "7ddd8454-b020-4213-bd10-a3c9b0b17b00",
@@ -1510,7 +1510,11 @@
     "ae952fb6-0b08-449f-8658-d21d3ee3ab9b",
     "ccfdb8df-686d-49cd-be6b-6a1ab93d0dfc",
     "93ab54ae-4cac-4c95-ab2b-8ae8b364af6f",
-    "eea2ce04-be53-4d0f-85e7-c18705e1e64c"
+    "eea2ce04-be53-4d0f-85e7-c18705e1e64c",
+    "aeff2185-583a-4dfc-8ac1-b43b4b60a0d3",
+    "8592bff2-7087-46f0-8399-b45883ace80e",
+    "55a71ee7-c237-4a00-9c2f-ae574634c846",
+    "8994446f-e59b-4825-8ee8-847f57274858"
   ],
   "cards": [
     {
@@ -1751,34 +1755,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-12-16-slovak-0154",
-      "front": {
-        "text": "je tu pekne",
-        "speak": {
-          "text": "je tu pekne",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "it is nice here",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak-0406",
       "entry_type": "term",
       "front": {
@@ -1834,53 +1810,25 @@
         "notes": "/\u02c8t\u026a\u032f\u025b\u0292 n\u025b/\n\nTie\u017e means also/too; combined with negation ne it expresses not \u2026 either in a negative clause."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
+      "available_at": "2026-12-19T12:28:31.766000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.6368506992409603,
+        "difficulty": 7.394502741279718,
+        "interval_days": 0,
+        "reviews": 2,
         "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-16T09:18:00.915000Z",
-        "next_due_at": "2026-12-17T16:00:00Z"
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:18:31.766000Z",
+        "next_due_at": "2026-12-19T12:28:31.766000Z"
       },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0411",
-      "front": {
-        "text": "Chcem si da\u0165 k\u00e1vu.",
-        "speak": {
-          "text": "Chcem si da\u0165 k\u00e1vu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I would like to have a coffee.",
-        "notes": "/\u02c8ka\u02d0vu/\n\nk\u00e1vu: accusative singular of k\u00e1va, meaning 'coffee'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
@@ -1990,46 +1938,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0148",
-      "front": {
-        "text": "M\u00e1m brata a sestru.",
-        "speak": {
-          "text": "M\u00e1m brata a sestru.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I have a brother and a sister.",
-        "notes": "/a/\n\nCoordinating conjunction meaning and; connects two noun phrases."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-16T09:20:01.149000Z",
-        "next_due_at": "2026-12-17T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0421",
