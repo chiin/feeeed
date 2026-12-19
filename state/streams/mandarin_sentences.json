@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 542,
+  "revision": 545,
   "cards": {
     "mandarin_reading-2026-09-06-hsk-0158": {
       "state": "review",
@@ -1490,17 +1490,17 @@
       "next_due_at": "2027-01-01T16:00:00Z"
     },
     "mandarin_reading-2026-12-07-hsk-0165": {
-      "state": "review",
-      "step": null,
-      "stability": 2.3065,
-      "difficulty": 2.118103970459016,
-      "interval_days": 2,
-      "reviews": 1,
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.6368506992409603,
+      "difficulty": 7.394502741279718,
+      "interval_days": 0,
+      "reviews": 2,
       "passing_reviews": 1,
-      "lapses": 0,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-16T08:44:20.744000Z",
-      "next_due_at": "2026-12-17T16:00:00Z"
+      "lapses": 1,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-19T11:58:33.662000Z",
+      "next_due_at": "2026-12-19T12:08:33.662000Z"
     },
     "mandarin_reading-2026-12-07-hsk-0174": {
       "state": "review",
@@ -1696,6 +1696,32 @@
       "last_rating": "good",
       "last_reviewed_at": "2026-12-19T11:44:36.190000Z",
       "next_due_at": "2026-12-20T16:00:00Z"
+    },
+    "mandarin_reading-2026-12-17-hsk-0307": {
+      "state": "review",
+      "step": null,
+      "stability": 1.2931,
+      "difficulty": 5.112170705601056,
+      "interval_days": 1,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-19T11:58:27.644000Z",
+      "next_due_at": "2026-12-19T16:00:00Z"
+    },
+    "mandarin_reading-2026-12-17-hsk-0311": {
+      "state": "review",
+      "step": null,
+      "stability": 1.2931,
+      "difficulty": 5.112170705601056,
+      "interval_days": 1,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-19T11:58:42.264000Z",
+      "next_due_at": "2026-12-19T16:00:00Z"
     }
   },
   "processed_events": {
@@ -3442,6 +3468,18 @@
     "516b8237-5809-48bb-acd9-ec0c8bef3441": {
       "processed_at": "2026-12-19T11:58:34.088387Z",
       "status": "applied"
+    },
+    "09e44ca3-dc02-46b6-9619-becc10d2e9e3": {
+      "processed_at": "2026-12-19T12:02:46.893938Z",
+      "status": "applied"
+    },
+    "b1d85d38-6453-43ba-ad1b-ab555903eb3a": {
+      "processed_at": "2026-12-19T12:02:46.893938Z",
+      "status": "applied"
+    },
+    "bea2f3f1-bf90-415c-8fe9-4660aa44d2d6": {
+      "processed_at": "2026-12-19T12:02:46.893938Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -3501,10 +3539,6 @@
         "available_at": "2026-12-18T16:00:00Z"
       },
       {
-        "card_id": "mandarin_reading-2026-12-07-hsk-0165",
-        "available_at": "2026-12-18T16:00:00Z"
-      },
-      {
         "card_id": "mandarin_reading-2026-12-07-hsk-0175",
         "available_at": "2026-12-18T16:00:00Z"
       },
@@ -3521,16 +3555,12 @@
         "available_at": "2026-12-18T16:00:00Z"
       },
       {
-        "card_id": "mandarin_reading-2026-12-17-hsk-0307",
-        "available_at": "2026-12-18T16:00:00Z"
-      },
-      {
-        "card_id": "mandarin_reading-2026-12-17-hsk-0311",
-        "available_at": "2026-12-18T16:00:00Z"
-      },
-      {
         "card_id": "mandarin_reading-2026-12-17-hsk-0316",
         "available_at": "2026-12-18T16:00:00Z"
+      },
+      {
+        "card_id": "mandarin_reading-2026-12-07-hsk-0165",
+        "available_at": "2026-12-19T12:08:33.662000Z"
       }
     ]
   },
