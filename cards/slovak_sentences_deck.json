@@ -5,8 +5,8 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-19",
   "batch_date": "2026-12-19",
-  "compiled_at": "2026-12-19T12:25:07.531760Z",
-  "state_revision": 610,
+  "compiled_at": "2026-12-19T12:25:31.745320Z",
+  "state_revision": 611,
   "daily_progress": {
     "total": 24,
     "new": 5,
@@ -519,46 +519,10 @@
     "71f59fdb-457f-4698-87be-cc658f369208",
     "3e379299-f147-4755-a54b-7e02cd1313a1",
     "0eb72316-5015-435f-acc4-723072e55f70",
-    "8b0739b9-a630-4a80-a96b-67681c7bcf45"
+    "8b0739b9-a630-4a80-a96b-67681c7bcf45",
+    "527cf5ad-5245-4a3a-a5d6-0bbece4f3fe9"
   ],
   "cards": [
-    {
-      "id": "slovak_reading-2026-11-29-slovak-0178",
-      "front": {
-        "text": "Dnes rob\u00edme ve\u010deru spolu.",
-        "speak": {
-          "text": "Dnes rob\u00edme ve\u010deru spolu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Today we are making dinner together.",
-        "notes": "\u02c8r\u0254bi\u02d0m\u025b\n\nrob\u00edme is the first-person plural present form of robi\u0165 ('to do/make'); here it means 'we are making'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-15T10:17:11.436000Z",
-        "next_due_at": "2026-12-16T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "16d",
-        "easy": "28d"
-      }
-    },
     {
       "id": "slovak_reading-2026-12-16-slovak-0139",
       "front": {
@@ -898,6 +862,43 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-19T12:22:48.638000Z",
         "next_due_at": "2026-12-19T12:32:48.638000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-11-29-slovak-0178",
+      "front": {
+        "text": "Dnes rob\u00edme ve\u010deru spolu.",
+        "speak": {
+          "text": "Dnes rob\u00edme ve\u010deru spolu.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Today we are making dinner together.",
+        "notes": "\u02c8r\u0254bi\u02d0m\u025b\n\nrob\u00edme is the first-person plural present form of robi\u0165 ('to do/make'); here it means 'we are making'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-19T12:34:33.868000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.6614165256503188,
+        "difficulty": 7.394502741279718,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:24:33.868000Z",
+        "next_due_at": "2026-12-19T12:34:33.868000Z"
       },
       "schedule_previews": {
         "again": "10m",
