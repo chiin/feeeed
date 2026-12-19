@@ -4,17 +4,17 @@
   "title": "Mandarin Vocabulary and Sentences",
   "batch_id": "2026-12-19",
   "batch_date": "2026-12-19",
-  "compiled_at": "2026-12-19T11:00:07.945170Z",
-  "state_revision": 462,
+  "compiled_at": "2026-12-19T11:07:31.173955Z",
+  "state_revision": 473,
   "source_revisions": {
     "hsk": 4656,
-    "mandarin_sentences": 511
+    "mandarin_sentences": 522
   },
   "daily_progress": {
     "total": 156,
-    "new": 19,
-    "review": 126,
-    "done": 11
+    "new": 13,
+    "review": 122,
+    "done": 21
   },
   "processed_event_ids": [
     "a0a9f046-8ef0-491e-b7ea-d3968cb9ad94",
@@ -1421,7 +1421,18 @@
     "8da2b8ac-b84a-4801-b422-46660cbf6a33",
     "3c9ad9bd-06cd-45b9-9c75-11eddcdc9848",
     "1be6d4a6-3a04-4e6b-94ea-af7ab49cf6a0",
-    "6a69b79a-6e5e-4c6a-aa24-309e791d5155"
+    "6a69b79a-6e5e-4c6a-aa24-309e791d5155",
+    "c2dff0ea-6f32-4a26-9e5b-5b8092d128ea",
+    "e1970c3a-9adb-438b-92c1-6ca27b38419e",
+    "51b465e5-ea57-4848-91a2-b39da128bebd",
+    "4e9dcf0b-6997-4c5a-a0fb-e2c44932c855",
+    "ad80e25c-d574-43e6-af5f-af19ac497c4e",
+    "4f656111-2d04-4231-8a9f-795c7de93327",
+    "bbeccb19-c5dc-4d62-8c28-befa9b5e4d39",
+    "f4feacd1-58e2-43bd-a6b7-58446e9647c1",
+    "6e24d504-1357-4a0a-9d34-94f81202a14e",
+    "751f469e-0eb9-4f37-9439-843529718c4f",
+    "a9d80a43-93ac-47b3-a6e1-c4613cd5a91c"
   ],
   "cards": [
     {
@@ -1534,74 +1545,6 @@
       "front_text_scale": 2.0
     },
     {
-      "id": "mandarin_reading-2026-09-29-hsk-0041",
-      "front": {
-        "text": "\u4eca\u5929\u6709\u5f88\u591a\u4eba\u4f86\u3002",
-        "speak": {
-          "text": "\u4eca\u5929\u6709\u5f88\u591a\u4eba\u4f86\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Today, many people came.",
-        "notes": "j\u012bn ti\u0101n y\u01d2u h\u011bn du\u014d r\u00e9n l\u00e1i.\n\n\u591a is an adjective meaning 'many' or 'much'. In this sentence, it is modified by the adverb '\u5f88' (very) to form '\u5f88\u591a' (many), modifying the noun '\u4eba' (people) to indicate a large quantity."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 32.78537806272411,
-        "difficulty": 2.111214235785395,
-        "interval_days": 33,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-08T10:11:40.235000Z",
-        "next_due_at": "2026-12-10T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "94d",
-        "good": "135d",
-        "easy": "225d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0296",
-      "front": {
-        "text": "\u6211\u5f9e\u5bb6\u8d70\u5230\u5b78\u6821\u3002",
-        "speak": {
-          "text": "\u6211\u5f9e\u5bb6\u8d70\u5230\u5b78\u6821\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I walk from home to school.",
-        "notes": "W\u01d2 c\u00f3ng ji\u0101 z\u01d2u d\u00e0o xu\u00e9xi\u00e0o.\n\n\"\u8d70\" is a verb meaning \"to walk,\" describing the mode of travel from home to school."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "hsk-0587",
       "entry_type": "term",
       "front": {
@@ -1646,114 +1589,6 @@
       "deck_id": "hsk",
       "deck_title": "HSK Vocabulary",
       "front_text_scale": 2.0
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0320",
-      "front": {
-        "text": "\u4f60\u5fc5\u9808\u53bb\u5b78\u6821\u3002",
-        "speak": {
-          "text": "\u4f60\u5fc5\u9808\u53bb\u5b78\u6821\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "You must go to school.",
-        "notes": "N\u01d0 b\u00ecx\u016b q\u00f9 xu\u00e9xi\u00e0o.\n\n\"\u5fc5\u9808\" is a modal verb meaning \"must\" or \"have to,\" expressing obligation to go to school."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-15-hsk-0144",
-      "front": {
-        "text": "\u6211\u5011\u4e0a\u5348\u5728\u5b78\u6821\u5b78\u7fd2\u3002",
-        "speak": {
-          "text": "\u6211\u5011\u4e0a\u5348\u5728\u5b78\u6821\u5b78\u7fd2\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We study at school in the late morning.",
-        "notes": "w\u01d2 men sh\u00e0ngw\u01d4 z\u00e0i xu\u00e9xi\u00e0o xu\u00e9x\u00ed\u3002\n\n\u4e0a\u5348 (sh\u00e0ngw\u01d4) is a noun meaning late morning, before noon. It functions as a time adverbial, placed at the beginning of the sentence to indicate when the studying occurs."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-16T06:55:01.370000Z",
-        "next_due_at": "2026-12-17T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-01-hsk-0111",
-      "front": {
-        "text": "\u6211\u5011\u73fe\u5728\u5728\u5b78\u6821\u8b80\u66f8\u3002",
-        "speak": {
-          "text": "\u6211\u5011\u73fe\u5728\u5728\u5b78\u6821\u8b80\u66f8\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We are reading books at school now.",
-        "notes": "w\u01d2 men xi\u00e0n z\u00e0i z\u00e0i xu\u00e9 xi\u00e0o d\u00fa sh\u016b.\n\n\u8b80 is a verb meaning \u201cto read\u201d or \u201cto study\u201d; here it takes \u66f8 as its object and describes the activity of reading."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-07T00:10:33.441000Z",
-        "next_due_at": "2026-12-08T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "17d",
-        "good": "27d",
-        "easy": "49d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
     },
     {
       "id": "hsk-0239",
@@ -2062,34 +1897,6 @@
       "front_text_scale": 2.0
     },
     {
-      "id": "mandarin_reading-2026-12-17-hsk-0288",
-      "front": {
-        "text": "\u9019\u5f35\u5831\u7d19\u5728\u684c\u5b50\u4e0a\u3002",
-        "speak": {
-          "text": "\u9019\u5f35\u5831\u7d19\u5728\u684c\u5b50\u4e0a\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "This newspaper is on the table.",
-        "notes": "Zh\u00e8 zh\u0101ng b\u00e0ozh\u01d0 z\u00e0i zhu\u014dzi sh\u00e0ng.\n\n\"\u5f35\" is a measure word for flat objects such as newspapers, used with \"\u9019\" to quantify \"\u5831\u7d19.\""
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "hsk-0529",
       "entry_type": "term",
       "front": {
@@ -2232,46 +2039,6 @@
       "front_text_scale": 2.0
     },
     {
-      "id": "mandarin_reading-2026-12-07-hsk-0162",
-      "front": {
-        "text": "\u6211\u5011\u5728\u623f\u9593\u88e1\u7a7f\u8863\u670d\u3002",
-        "speak": {
-          "text": "\u6211\u5011\u5728\u623f\u9593\u88e1\u7a7f\u8863\u670d\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We wear clothes in the room.",
-        "notes": "w\u01d2 men z\u00e0i f\u00e1ng ji\u0101n l\u01d0 chu\u0101n y\u012bfu\n\n\u7a7f is a verb meaning \u201cto wear\u201d; here it takes the direct object \u8863\u670d."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-16T04:00:43.436000Z",
-        "next_due_at": "2026-12-17T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "hsk-0169",
       "entry_type": "term",
       "front": {
@@ -2325,46 +2092,6 @@
       "deck_id": "hsk",
       "deck_title": "HSK Vocabulary",
       "front_text_scale": 2.0
-    },
-    {
-      "id": "mandarin_reading-2026-11-15-hsk-0061",
-      "front": {
-        "text": "\u6211\u7684\u670b\u53cb\u662f\u91ab\u751f\u3002",
-        "speak": {
-          "text": "\u6211\u7684\u670b\u53cb\u662f\u91ab\u751f\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My friend is a doctor.",
-        "notes": "W\u01d2 de p\u00e9ngyou sh\u00ec y\u012bsh\u0113ng.\n\n\u6b64\u53e5\u4e2d\u7684\u300c\u670b\u53cb\u300d\u662f\u540d\u8a5e\uff0c\u8868\u793a\u670b\u53cb\u3002"
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 18.167850235070937,
-        "difficulty": 2.111214235785395,
-        "interval_days": 18,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-23T09:34:31.302000Z",
-        "next_due_at": "2026-12-10T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "59d",
-        "good": "87d",
-        "easy": "147d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
     },
     {
       "id": "hsk-0256",
@@ -2496,13 +2223,25 @@
         "notes": "Xi\u01ceog\u01d2u z\u00e0i ji\u0101l\u01d0, t\u0101 h\u011bn xi\u01ceo.\n\n\"\u7260\" is a third-person singular pronoun for animals, referring back to \"\u5c0f\u72d7.\""
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-19T11:14:03.605000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T11:04:03.605000Z",
+        "next_due_at": "2026-12-19T11:14:03.605000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "mandarin_sentences",
       "deck_title": "Mandarin Sentence Practice",
@@ -2621,62 +2360,6 @@
       "deck_id": "hsk",
       "deck_title": "HSK Vocabulary",
       "front_text_scale": 2.0
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0237",
-      "front": {
-        "text": "\u8001\u5e2b\u8b93\u5b78\u751f\u770b\u66f8\u3002",
-        "speak": {
-          "text": "\u8001\u5e2b\u8b93\u5b78\u751f\u770b\u66f8\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The teacher lets the students read books.",
-        "notes": "L\u01ceosh\u012b r\u00e0ng xu\u00e9sh\u0113ng k\u00e0n sh\u016b.\n\n\"\u8b93\" is a verb meaning \"let\" or \"allow,\" introducing the person permitted to perform the following action."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0214",
-      "front": {
-        "text": "\u5b78\u6821\u96e2\u6211\u5bb6\u4e0d\u9060\u3002",
-        "speak": {
-          "text": "\u5b78\u6821\u96e2\u6211\u5bb6\u4e0d\u9060\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The school is not far from my home.",
-        "notes": "Xu\u00e9xi\u00e0o l\u00ed w\u01d2 ji\u0101 b\u00f9 yu\u01cen.\n\n\"\u96e2\" is a preposition meaning \"away from,\" indicating spatial separation between the school and the speaker's home."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-18T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
     },
     {
       "id": "hsk-0325",
@@ -6499,7 +6182,16 @@
       },
       "back": {
         "text": "gu\u00ec - expensive",
-        "notes": null
+        "notes": null,
+        "example_sentence": {
+          "text": "\u9019\u5bb6\u98ef\u5e97\u7684\u623f\u9593\u975e\u5e38\u8cb4\uff0c\u6211\u5011\u6c92\u6709\u9322\u4f4f\u3002",
+          "transliteration": "Zh\u00e8 ji\u0101 f\u00e0ndi\u00e0n de f\u00e1ngji\u0101n f\u0113ich\u00e1ng gu\u00ec, w\u01d2men m\u00e9iy\u01d2u qi\u00e1n zh\u00f9.",
+          "translation": "The rooms at this hotel are very expensive, and we don't have the money to stay there.",
+          "speak": {
+            "text": "\u9019\u5bb6\u98ef\u5e97\u7684\u623f\u9593\u975e\u5e38\u8cb4\uff0c\u6211\u5011\u6c92\u6709\u9322\u4f4f\u3002",
+            "lang": "zh-CN"
+          }
+        }
       },
       "character_links": [
         {
