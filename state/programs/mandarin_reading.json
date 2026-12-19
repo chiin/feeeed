@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 460,
+  "revision": 462,
   "vocabulary": {
     "hsk-0151": {
       "status": "mastered",
@@ -411,11 +411,12 @@
       "last_sentence_pass_at": "2026-12-16T08:18:36.273000Z"
     },
     "hsk-0043": {
-      "status": "sentence_reinforcement",
-      "sentence_pass_count": 2,
+      "status": "sentence_complete",
+      "sentence_pass_count": 3,
       "introduced_at": "2026-10-03T20:44:37.773285Z",
       "introduction_strategy": "vocabulary_first",
-      "last_sentence_pass_at": "2026-11-18T08:12:34.581000Z"
+      "last_sentence_pass_at": "2026-12-19T10:57:02.744000Z",
+      "completed_at": "2026-12-19T10:57:02.744000Z"
     },
     "hsk-0044": {
       "status": "sentence_complete",
@@ -956,9 +957,10 @@
     },
     "hsk-0256": {
       "status": "sentence_reinforcement",
-      "sentence_pass_count": 0,
+      "sentence_pass_count": 1,
       "introduced_at": "2026-12-17T00:46:26.291523Z",
-      "introduction_strategy": "vocabulary_first"
+      "introduction_strategy": "vocabulary_first",
+      "last_sentence_pass_at": "2026-12-19T10:57:21.562000Z"
     },
     "hsk-0259": {
       "status": "sentence_reinforcement",
@@ -2656,6 +2658,14 @@
     },
     "3c9ad9bd-06cd-45b9-9c75-11eddcdc9848": {
       "processed_at": "2026-12-16T09:39:33.227536Z",
+      "status": "applied"
+    },
+    "1be6d4a6-3a04-4e6b-94ea-af7ab49cf6a0": {
+      "processed_at": "2026-12-19T10:58:14.718499Z",
+      "status": "applied"
+    },
+    "6a69b79a-6e5e-4c6a-aa24-309e791d5155": {
+      "processed_at": "2026-12-19T10:58:14.718499Z",
       "status": "applied"
     }
   },
