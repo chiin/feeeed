@@ -2,18 +2,18 @@
   "schema_version": 1,
   "program_id": "slovak_reading",
   "title": "Slovak Vocabulary and Sentences",
-  "batch_id": "2026-12-20",
-  "batch_date": "2026-12-20",
-  "compiled_at": "2026-12-20T15:58:33.399238Z",
-  "state_revision": 496,
+  "batch_id": "2026-12-21",
+  "batch_date": "2026-12-21",
+  "compiled_at": "2026-12-20T19:55:50.160026Z",
+  "state_revision": 497,
   "source_revisions": {
-    "slovak_vocab": 1527,
-    "slovak_sentences": 614
+    "slovak_vocab": 1528,
+    "slovak_sentences": 615
   },
   "daily_progress": {
-    "total": 50,
+    "total": 68,
     "new": 30,
-    "review": 20,
+    "review": 38,
     "done": 0
   },
   "processed_event_ids": [
@@ -1529,1213 +1529,6 @@
   ],
   "cards": [
     {
-      "id": "slovak-0418",
-      "entry_type": "term",
-      "front": {
-        "text": "\u017eelat'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u017eelat'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to wish",
-        "notes": null,
-        "example_sentence": {
-          "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
-          "transliteration": "/\u02c8\u0292\u025bla\u02d0c/",
-          "translation": "I want to wish you lots of luck.",
-          "speak": {
-            "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.8079303424924559,
-        "difficulty": 8.792726533684817,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:14:29.560000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "3d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0418",
-      "front": {
-        "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
-        "speak": {
-          "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want to wish you lots of luck.",
-        "notes": "/\u02c8\u0292\u025bla\u02d0c/\n\n\u017eelat': infinitive verb meaning 'to wish'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0454",
-      "entry_type": "term",
-      "front": {
-        "text": "chlieb",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "chlieb",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "bread",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0377",
-      "entry_type": "term",
-      "front": {
-        "text": "nejde\u0161",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "nejde\u0161",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "you don't go",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 4.516414408620561,
-        "difficulty": 6.3909413235243795,
-        "interval_days": 5,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-15T06:42:29.192000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "10d",
-        "good": "14d",
-        "easy": "22d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0466",
-      "entry_type": "term",
-      "front": {
-        "text": "hned'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "hned'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "at once; immediately",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0452",
-      "entry_type": "term",
-      "front": {
-        "text": "kus chleba",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "kus chleba",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a piece of bread",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0393",
-      "front": {
-        "text": "nejde domov",
-        "speak": {
-          "text": "nejde domov",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "he isn't going home",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0463",
-      "entry_type": "term",
-      "front": {
-        "text": "dost'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "dost'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "enough; rather",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0467",
-      "entry_type": "term",
-      "front": {
-        "text": "ner\u00e1d",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ner\u00e1d",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "he doesn't like",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0404",
-      "entry_type": "term",
-      "front": {
-        "text": "do mesta",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "do mesta",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "into the town",
-        "notes": null,
-        "example_sentence": {
-          "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
-          "transliteration": "/d\u0254 \u02c8m\u025bsta/",
-          "translation": "I want to go into town for shopping.",
-          "speak": {
-            "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.7141261520890895,
-        "difficulty": 7.382336607835277,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:43:42.163000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "4d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-11-29-slovak-0178",
-      "front": {
-        "text": "Dnes rob\u00edme ve\u010deru spolu.",
-        "speak": {
-          "text": "Dnes rob\u00edme ve\u010deru spolu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Today we are making dinner together.",
-        "notes": "\u02c8r\u0254bi\u02d0m\u025b\n\nrob\u00edme is the first-person plural present form of robi\u0165 ('to do/make'); here it means 'we are making'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.6614165256503188,
-        "difficulty": 7.394502741279718,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:24:33.868000Z",
-        "next_due_at": "2026-12-19T12:34:33.868000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0168",
-      "entry_type": "term",
-      "front": {
-        "text": "sestra",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "sestra",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "sister",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 23.06993178425009,
-        "difficulty": 6.717446842491931,
-        "interval_days": 23,
-        "reviews": 4,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T08:22:25.521000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "42d",
-        "good": "55d",
-        "easy": "82d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0464",
-      "entry_type": "term",
-      "front": {
-        "text": "d'aleko",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "d'aleko",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "far; far away",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0417",
-      "front": {
-        "text": "Deti maj\u00fa radi zmrzlinu.",
-        "speak": {
-          "text": "Deti maj\u00fa radi zmrzlinu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Children like ice cream.",
-        "notes": "/\u02c8zmr\u0329zl\u026anu/\n\nzmrzlinu: accusative singular of zmrzlina, meaning 'ice cream'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0461",
-      "entry_type": "term",
-      "front": {
-        "text": "cesta",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "cesta",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "road; journey",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0460",
-      "entry_type": "term",
-      "front": {
-        "text": "bl\u00edzko",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "bl\u00edzko",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "near; nearby",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0458",
-      "entry_type": "sentence",
-      "front": {
-        "text": "id\u00fa od rieky",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "id\u00fa od rieky",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "they are coming from the river",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0459",
-      "entry_type": "term",
-      "front": {
-        "text": "autobus",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "autobus",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "bus",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0327",
-      "front": {
-        "text": "Kto je ten \u0161tudent?",
-        "speak": {
-          "text": "Kto je ten \u0161tudent?",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Who is that student?",
-        "notes": "[\u02c8\u0283tud\u025bnt]\n\n'\u0161tudent' is a masculine animate noun meaning 'student' (a male student), used here in the nominative singular as the predicate noun after the demonstrative 'ten', naming the person the question asks about."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0155",
-      "front": {
-        "text": "M\u00e1me obed o dvan\u00e1stej.",
-        "speak": {
-          "text": "M\u00e1me obed o dvan\u00e1stej.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We have lunch at twelve o'clock.",
-        "notes": "/\u02c8\u0254.b\u025bd/\n\nMasculine noun meaning lunch; here in the accusative singular as the direct object of m\u00e1me."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:22:48.638000Z",
-        "next_due_at": "2026-12-19T12:32:48.638000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "3d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0457",
-      "entry_type": "term",
-      "front": {
-        "text": "list od u\u010ditel'ky",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "list od u\u010ditel'ky",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a letter from a (female) teacher",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0428",
-      "entry_type": "term",
-      "front": {
-        "text": "ju",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ju",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "her (acc)",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.6893171880585672,
-        "difficulty": 7.382336607835277,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:43:30.491000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "4d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0462",
-      "entry_type": "term",
-      "front": {
-        "text": "diplomov\u00e1 pr\u00e1ca",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "diplomov\u00e1 pr\u00e1ca",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "diploma work; thesis",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0305",
-      "front": {
-        "text": "M\u00f4j kolega je novin\u00e1r.",
-        "speak": {
-          "text": "M\u00f4j kolega je novin\u00e1r.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My colleague is a journalist.",
-        "notes": "/\u02c8k\u0254l\u025b\u0261a/\n\nkolega: masculine noun, nominative singular, meaning 'colleague'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0456",
-      "entry_type": "term",
-      "front": {
-        "text": "zo \u0161koly",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "zo \u0161koly",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "out of school",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0139",
-      "front": {
-        "text": "Ten chlap je m\u00f4j brat.",
-        "speak": {
-          "text": "Ten chlap je m\u00f4j brat.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "That guy is my brother.",
-        "notes": "/xlap/\n\nMasculine noun meaning man or guy; here in the nominative singular as the subject."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-16T09:25:42.592000Z",
-        "next_due_at": "2026-12-16T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "6d",
-        "good": "9d",
-        "easy": "16d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0296",
-      "front": {
-        "text": "Moja mamka var\u00ed obed.",
-        "speak": {
-          "text": "Moja mamka var\u00ed obed.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My mum is cooking lunch.",
-        "notes": "/\u02c8mamka/\n\nmamka: feminine noun, nominative singular, informal/diminutive form of mama meaning 'mum'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0145",
-      "front": {
-        "text": "Anja tam nepojde, Peter tie\u017e ne.",
-        "speak": {
-          "text": "Anja tam nepojde, Peter tie\u017e ne.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Anja won't go there, and Peter won't either.",
-        "notes": "/\u02c8t\u026a\u032f\u025b\u0292 n\u025b/\n\nTie\u017e means also/too; combined with negation ne it expresses not \u2026 either in a negative clause."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.6368506992409603,
-        "difficulty": 7.394502741279718,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:18:31.766000Z",
-        "next_due_at": "2026-12-19T12:28:31.766000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0468",
-      "entry_type": "term",
-      "front": {
-        "text": "nerada",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "nerada",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "she doesn't like",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0402",
-      "entry_type": "term",
-      "front": {
-        "text": "v + locative",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "v + locative",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "in",
-        "notes": null,
-        "example_sentence": {
-          "text": "Sed\u00edme v kaviarni a rozpr\u00e1vame.",
-          "transliteration": "/v \u02c8kaviar\u0272i/",
-          "translation": "We are sitting in a caf\u00e9 and chatting.",
-          "speak": {
-            "text": "Sed\u00edme v kaviarni a rozpr\u00e1vame.",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.7141261520890895,
-        "difficulty": 7.382336607835277,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:43:39.658000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "4d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0392",
-      "front": {
-        "text": "Dnes nejdem do mesta, preto\u017ee pr\u0161\u00ed.",
-        "speak": {
-          "text": "Dnes nejdem do mesta, preto\u017ee pr\u0161\u00ed.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I'm not going into town today because it's raining.",
-        "notes": "[\u02c8n\u025bjd\u025bm]\n\n'nejdem' is the first-person singular present of 'nejs\u0165' ('not to go'), the negative counterpart of '\u00eds\u0165'; the prefix 'ne-' negates 'idem' ('I am going'), so it means 'I am not going', and it takes the same destination phrase as the positive verb ('do mesta')."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0394",
-      "front": {
-        "text": "ide tam",
-        "speak": {
-          "text": "ide tam",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "he is going there",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0413",
-      "front": {
-        "text": "Daj mi poh\u00e1r vody.",
-        "speak": {
-          "text": "Daj mi poh\u00e1r vody.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Give me a glass of water.",
-        "notes": "/\u02c8p\u0254\u0266a\u02d0r/\n\npoh\u00e1r: masculine noun, accusative singular, meaning 'glass'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0441",
-      "entry_type": "term",
-      "front": {
-        "text": "smutn\u00fd",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "smutn\u00fd",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "sad",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-19T12:25:25.147000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "3d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0470",
-      "entry_type": "term",
-      "front": {
-        "text": "nov\u00fd",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "nov\u00fd",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "new",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0469",
-      "entry_type": "term",
-      "front": {
-        "text": "niekde",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "niekde",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "somewhere",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0352",
-      "entry_type": "term",
-      "front": {
-        "text": "\u017eenat\u00fd",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u017eenat\u00fd",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "married",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 5.413445166687171,
-        "difficulty": 6.368627342043034,
-        "interval_days": 5,
-        "reviews": 5,
-        "passing_reviews": 4,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-15T10:01:21.740000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "15d",
-        "easy": "23d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "slovak-0429",
       "entry_type": "term",
       "front": {
@@ -2751,7 +1544,7 @@
         "text": "dear",
         "notes": null
       },
-      "available_at": "2026-12-19T16:00:00Z",
+      "available_at": "2026-12-20T16:00:00Z",
       "scheduler_state": {
         "state": "review",
         "step": null,
@@ -2770,367 +1563,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "1d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0414",
-      "front": {
-        "text": "Na stole je poh\u00e1rik.",
-        "speak": {
-          "text": "Na stole je poh\u00e1rik.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "There is a small glass on the table.",
-        "notes": "/\u02c8p\u0254\u0266a\u02d0r\u026ak/\n\npoh\u00e1rik: masculine noun, nominative singular, diminutive of poh\u00e1r meaning 'small glass'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:20:40.214000Z",
-        "next_due_at": "2026-12-19T12:30:40.214000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "3d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0399",
-      "entry_type": "term",
-      "front": {
-        "text": "za Bratislavou",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "za Bratislavou",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "beyond Bratislava",
-        "notes": null,
-        "example_sentence": {
-          "text": "\u017dijeme v malej dedine za Bratislavou.",
-          "transliteration": "[za \u02c8bracisla\u028bou\u032f]",
-          "translation": "We live in a small village beyond Bratislava.",
-          "speak": {
-            "text": "\u017dijeme v malej dedine za Bratislavou.",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.6614165256503188,
-        "difficulty": 8.25557787278606,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-19T12:43:25.064000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "3d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0465",
-      "entry_type": "term",
-      "front": {
-        "text": "elektri\u010dka",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "elektri\u010dka",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "tram",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0443",
-      "entry_type": "term",
-      "front": {
-        "text": "toti\u017e",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "toti\u017e",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "that is to say; you see",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:44:00.611000Z",
-        "next_due_at": "2026-12-19T12:54:00.611000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "3d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0152",
-      "front": {
-        "text": "Tu sa nesmie faj\u010di\u0165.",
-        "speak": {
-          "text": "Tu sa nesmie faj\u010di\u0165.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Smoking is not allowed here.",
-        "notes": "/\u02c8fa\u026a\u032f.t\u0283\u026ac/\n\nInfinitive verb meaning to smoke; used here after nesmie (must not) to indicate a prohibited action."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.6368506992409603,
-        "difficulty": 7.394502741279718,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:22:35.404000Z",
-        "next_due_at": "2026-12-19T12:32:35.404000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0448",
-      "entry_type": "term",
-      "front": {
-        "text": "si",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "si",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "for / to oneself",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:44:23.165000Z",
-        "next_due_at": "2026-12-19T12:54:23.165000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "3d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0451",
-      "entry_type": "term",
-      "front": {
-        "text": "poh\u00e1r vody",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "poh\u00e1r vody",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a glass of water",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0455",
-      "entry_type": "term",
-      "front": {
-        "text": "z auta",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "z auta",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "out of the car",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0416",
-      "front": {
-        "text": "Chcem \u010derven\u00e9 v\u00edno.",
-        "speak": {
-          "text": "Chcem \u010derven\u00e9 v\u00edno.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want red wine.",
-        "notes": "/\u02c8vi\u02d0n\u0254/\n\nv\u00edno: neuter noun, accusative singular (identical to nominative), meaning 'wine'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0439",
-      "entry_type": "term",
-      "front": {
-        "text": "p\u00ed\u0161em",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "p\u00ed\u0161em",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I write",
-        "notes": null
-      },
-      "available_at": "2026-12-19T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.24668918777567272,
-        "difficulty": 6.402115069296838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:24:37.828000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "4d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
@@ -3161,7 +1593,7 @@
           }
         }
       },
-      "available_at": "2026-12-19T16:00:00Z",
+      "available_at": "2026-12-20T16:00:00Z",
       "scheduler_state": {
         "state": "review",
         "step": null,
@@ -3186,6 +1618,731 @@
       "front_text_scale": 1.5
     },
     {
+      "id": "slovak-0435",
+      "entry_type": "term",
+      "front": {
+        "text": "pero",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "pero",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "a pen",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:20:36.822000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0456",
+      "entry_type": "term",
+      "front": {
+        "text": "zo \u0161koly",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "zo \u0161koly",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "out of school",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0444",
+      "entry_type": "term",
+      "front": {
+        "text": "v\u00e1s; va\u0161a",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "v\u00e1s; va\u0161a",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "your",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:23:02.590000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0437",
+      "entry_type": "term",
+      "front": {
+        "text": "potrebujem",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "potrebujem",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "I need",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:24:15.324000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0152",
+      "front": {
+        "text": "Tu sa nesmie faj\u010di\u0165.",
+        "speak": {
+          "text": "Tu sa nesmie faj\u010di\u0165.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Smoking is not allowed here.",
+        "notes": "/\u02c8fa\u026a\u032f.t\u0283\u026ac/\n\nInfinitive verb meaning to smoke; used here after nesmie (must not) to indicate a prohibited action."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.6368506992409603,
+        "difficulty": 7.394502741279718,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:22:35.404000Z",
+        "next_due_at": "2026-12-19T12:32:35.404000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "2d",
+        "good": "2d",
+        "easy": "4d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0466",
+      "entry_type": "term",
+      "front": {
+        "text": "hned'",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "hned'",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "at once; immediately",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0129",
+      "front": {
+        "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
+        "speak": {
+          "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I would like a return ticket, please.",
+        "notes": "/\u02c8pr\u0329.si\u02d0m s\u026a/\n\nPolite request phrase meaning please may I have; pros\u00edm is first-person singular present of pros\u00ed\u0165 (to ask), and si is the dative reflexive pronoun for oneself."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 1.9062252133082107,
+        "difficulty": 7.596784690858309,
+        "interval_days": 2,
+        "reviews": 3,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "hard",
+        "last_reviewed_at": "2026-12-19T12:14:37.945000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "3d",
+        "good": "4d",
+        "easy": "5d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0441",
+      "entry_type": "term",
+      "front": {
+        "text": "smutn\u00fd",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "smutn\u00fd",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "sad",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.212,
+        "difficulty": 7.604209769076838,
+        "interval_days": 1,
+        "reviews": 2,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "hard",
+        "last_reviewed_at": "2026-12-19T12:25:25.147000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "3d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0072",
+      "entry_type": "sentence",
+      "front": {
+        "text": "\u010do je to?",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "\u010do je to?",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "what is that?",
+        "notes": null,
+        "example_sentence": {
+          "text": "\u010do je to?",
+          "transliteration": null,
+          "translation": "what is that?",
+          "speak": {
+            "text": "\u010do je to?",
+            "lang": "sk-SK"
+          }
+        }
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 41.03088388117708,
+        "difficulty": 7.581956802230827,
+        "interval_days": 41,
+        "reviews": 5,
+        "passing_reviews": 3,
+        "lapses": 0,
+        "last_rating": "hard",
+        "last_reviewed_at": "2026-11-10T14:19:40.124000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "65d",
+        "good": "81d",
+        "easy": "116d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0433",
+      "entry_type": "term",
+      "front": {
+        "text": "p\u00e1r slov",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "p\u00e1r slov",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "a couple of words",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:25:30.303000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0296",
+      "front": {
+        "text": "Moja mamka var\u00ed obed.",
+        "speak": {
+          "text": "Moja mamka var\u00ed obed.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "My mum is cooking lunch.",
+        "notes": "/\u02c8mamka/\n\nmamka: feminine noun, nominative singular, informal/diminutive form of mama meaning 'mum'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0436",
+      "entry_type": "term",
+      "front": {
+        "text": "potrebovat'",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "potrebovat'",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "to need",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:22:38.613000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0443",
+      "entry_type": "term",
+      "front": {
+        "text": "toti\u017e",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "toti\u017e",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "that is to say; you see",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:44:00.611000Z",
+        "next_due_at": "2026-12-19T12:54:00.611000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "3d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0469",
+      "entry_type": "term",
+      "front": {
+        "text": "niekde",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "niekde",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "somewhere",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-18-slovak-0393",
+      "front": {
+        "text": "nejde domov",
+        "speak": {
+          "text": "nejde domov",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "he isn't going home",
+        "notes": null
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0308",
+      "entry_type": "term",
+      "front": {
+        "text": "na + acc",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "na + acc",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "onto; for a purpose",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 5.559348053610387,
+        "difficulty": 8.216535315656733,
+        "interval_days": 6,
+        "reviews": 6,
+        "passing_reviews": 4,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-15T09:30:13.605000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "9d",
+        "good": "11d",
+        "easy": "16d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0431",
+      "entry_type": "term",
+      "front": {
+        "text": "odo m\u0148a",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "odo m\u0148a",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "from me",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:20:45.340000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0413",
+      "front": {
+        "text": "Daj mi poh\u00e1r vody.",
+        "speak": {
+          "text": "Daj mi poh\u00e1r vody.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Give me a glass of water.",
+        "notes": "/\u02c8p\u0254\u0266a\u02d0r/\n\npoh\u00e1r: masculine noun, accusative singular, meaning 'glass'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0460",
+      "entry_type": "term",
+      "front": {
+        "text": "bl\u00edzko",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "bl\u00edzko",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "near; nearby",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0440",
+      "entry_type": "term",
+      "front": {
+        "text": "priatel'ka",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "priatel'ka",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "female friend",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:20:51.175000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
       "id": "slovak-0453",
       "entry_type": "term",
       "front": {
@@ -3201,13 +2358,1585 @@
         "text": "a glass of milk",
         "notes": null
       },
-      "available_at": "2026-12-19T16:00:00Z",
+      "available_at": "2026-12-20T16:00:00Z",
       "scheduler_state": null,
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-11-29-slovak-0178",
+      "front": {
+        "text": "Dnes rob\u00edme ve\u010deru spolu.",
+        "speak": {
+          "text": "Dnes rob\u00edme ve\u010deru spolu.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Today we are making dinner together.",
+        "notes": "\u02c8r\u0254bi\u02d0m\u025b\n\nrob\u00edme is the first-person plural present form of robi\u0165 ('to do/make'); here it means 'we are making'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.6614165256503188,
+        "difficulty": 7.394502741279718,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:24:33.868000Z",
+        "next_due_at": "2026-12-19T12:34:33.868000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "2d",
+        "good": "2d",
+        "easy": "4d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0415",
+      "front": {
+        "text": "Daj mi \u0161\u00e1lku \u010daju.",
+        "speak": {
+          "text": "Daj mi \u0161\u00e1lku \u010daju.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Give me a cup of tea.",
+        "notes": "/\u02c8\u0283a\u02d0lku/\n\n\u0161\u00e1lku: accusative singular of \u0161\u00e1lka, meaning 'cup'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:25:33.131000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0305",
+      "front": {
+        "text": "M\u00f4j kolega je novin\u00e1r.",
+        "speak": {
+          "text": "M\u00f4j kolega je novin\u00e1r.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "My colleague is a journalist.",
+        "notes": "/\u02c8k\u0254l\u025b\u0261a/\n\nkolega: masculine noun, nominative singular, meaning 'colleague'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0442",
+      "entry_type": "term",
+      "front": {
+        "text": "s\u00farne",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "s\u00farne",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "urgently",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:20:59.362000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0411",
+      "front": {
+        "text": "Chcem si da\u0165 k\u00e1vu.",
+        "speak": {
+          "text": "Chcem si da\u0165 k\u00e1vu.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I would like to have a coffee.",
+        "notes": "/\u02c8ka\u02d0vu/\n\nk\u00e1vu: accusative singular of k\u00e1va, meaning 'coffee'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:18:36.753000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0399",
+      "entry_type": "term",
+      "front": {
+        "text": "za Bratislavou",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "za Bratislavou",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "beyond Bratislava",
+        "notes": null,
+        "example_sentence": {
+          "text": "\u017dijeme v malej dedine za Bratislavou.",
+          "transliteration": "[za \u02c8bracisla\u028bou\u032f]",
+          "translation": "We live in a small village beyond Bratislava.",
+          "speak": {
+            "text": "\u017dijeme v malej dedine za Bratislavou.",
+            "lang": "sk-SK"
+          }
+        }
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.6614165256503188,
+        "difficulty": 8.25557787278606,
+        "interval_days": 1,
+        "reviews": 3,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "hard",
+        "last_reviewed_at": "2026-12-19T12:43:25.064000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "3d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0439",
+      "entry_type": "term",
+      "front": {
+        "text": "p\u00ed\u0161em",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "p\u00ed\u0161em",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "I write",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.24668918777567272,
+        "difficulty": 6.402115069296838,
+        "interval_days": 1,
+        "reviews": 2,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:24:37.828000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "4d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0468",
+      "entry_type": "term",
+      "front": {
+        "text": "nerada",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "nerada",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "she doesn't like",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0352",
+      "entry_type": "term",
+      "front": {
+        "text": "\u017eenat\u00fd",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "\u017eenat\u00fd",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "married",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 5.413445166687171,
+        "difficulty": 6.368627342043034,
+        "interval_days": 5,
+        "reviews": 5,
+        "passing_reviews": 4,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-15T10:01:21.740000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "11d",
+        "good": "15d",
+        "easy": "23d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0470",
+      "entry_type": "term",
+      "front": {
+        "text": "nov\u00fd",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "nov\u00fd",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "new",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0145",
+      "front": {
+        "text": "Anja tam nepojde, Peter tie\u017e ne.",
+        "speak": {
+          "text": "Anja tam nepojde, Peter tie\u017e ne.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Anja won't go there, and Peter won't either.",
+        "notes": "/\u02c8t\u026a\u032f\u025b\u0292 n\u025b/\n\nTie\u017e means also/too; combined with negation ne it expresses not \u2026 either in a negative clause."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.6368506992409603,
+        "difficulty": 7.394502741279718,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:18:31.766000Z",
+        "next_due_at": "2026-12-19T12:28:31.766000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "2d",
+        "good": "2d",
+        "easy": "4d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0428",
+      "entry_type": "term",
+      "front": {
+        "text": "ju",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "ju",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "her (acc)",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.6893171880585672,
+        "difficulty": 7.382336607835277,
+        "interval_days": 1,
+        "reviews": 3,
+        "passing_reviews": 2,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:43:30.491000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "2d",
+        "good": "3d",
+        "easy": "4d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0139",
+      "front": {
+        "text": "Ten chlap je m\u00f4j brat.",
+        "speak": {
+          "text": "Ten chlap je m\u00f4j brat.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "That guy is my brother.",
+        "notes": "/xlap/\n\nMasculine noun meaning man or guy; here in the nominative singular as the subject."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 1.2931,
+        "difficulty": 5.112170705601056,
+        "interval_days": 1,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "hard",
+        "last_reviewed_at": "2026-12-16T09:25:42.592000Z",
+        "next_due_at": "2026-12-16T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "6d",
+        "good": "9d",
+        "easy": "16d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0449",
+      "entry_type": "sentence",
+      "front": {
+        "text": "kupujem si sveter",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "kupujem si sveter",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "I buy myself a sweater",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:18:20.558000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0414",
+      "front": {
+        "text": "Na stole je poh\u00e1rik.",
+        "speak": {
+          "text": "Na stole je poh\u00e1rik.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "There is a small glass on the table.",
+        "notes": "/\u02c8p\u0254\u0266a\u02d0r\u026ak/\n\npoh\u00e1rik: masculine noun, nominative singular, diminutive of poh\u00e1r meaning 'small glass'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:20:40.214000Z",
+        "next_due_at": "2026-12-19T12:30:40.214000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "3d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0454",
+      "entry_type": "term",
+      "front": {
+        "text": "chlieb",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "chlieb",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "bread",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0465",
+      "entry_type": "term",
+      "front": {
+        "text": "elektri\u010dka",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "elektri\u010dka",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "tram",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0458",
+      "entry_type": "sentence",
+      "front": {
+        "text": "id\u00fa od rieky",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "id\u00fa od rieky",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "they are coming from the river",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-18-slovak-0327",
+      "front": {
+        "text": "Kto je ten \u0161tudent?",
+        "speak": {
+          "text": "Kto je ten \u0161tudent?",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Who is that student?",
+        "notes": "[\u02c8\u0283tud\u025bnt]\n\n'\u0161tudent' is a masculine animate noun meaning 'student' (a male student), used here in the nominative singular as the predicate noun after the demonstrative 'ten', naming the person the question asks about."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0377",
+      "entry_type": "term",
+      "front": {
+        "text": "nejde\u0161",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "nejde\u0161",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "you don't go",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 4.516414408620561,
+        "difficulty": 6.3909413235243795,
+        "interval_days": 5,
+        "reviews": 3,
+        "passing_reviews": 2,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-15T06:42:29.192000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "10d",
+        "good": "14d",
+        "easy": "22d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0462",
+      "entry_type": "term",
+      "front": {
+        "text": "diplomov\u00e1 pr\u00e1ca",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "diplomov\u00e1 pr\u00e1ca",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "diploma work; thesis",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0412",
+      "front": {
+        "text": "Chcem si k\u00fapi\u0165 mlieko.",
+        "speak": {
+          "text": "Chcem si k\u00fapi\u0165 mlieko.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I want to buy milk.",
+        "notes": "/\u02c8ml\u026a\u025bk\u0254/\n\nmlieko: neuter noun, accusative singular (identical to nominative), meaning 'milk'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:14:28.047000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0168",
+      "entry_type": "term",
+      "front": {
+        "text": "sestra",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "sestra",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "sister",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 23.06993178425009,
+        "difficulty": 6.717446842491931,
+        "interval_days": 23,
+        "reviews": 4,
+        "passing_reviews": 2,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-11-27T08:22:25.521000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "42d",
+        "good": "55d",
+        "easy": "82d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0402",
+      "entry_type": "term",
+      "front": {
+        "text": "v + locative",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "v + locative",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "in",
+        "notes": null,
+        "example_sentence": {
+          "text": "Sed\u00edme v kaviarni a rozpr\u00e1vame.",
+          "transliteration": "/v \u02c8kaviar\u0272i/",
+          "translation": "We are sitting in a caf\u00e9 and chatting.",
+          "speak": {
+            "text": "Sed\u00edme v kaviarni a rozpr\u00e1vame.",
+            "lang": "sk-SK"
+          }
+        }
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.7141261520890895,
+        "difficulty": 7.382336607835277,
+        "interval_days": 1,
+        "reviews": 3,
+        "passing_reviews": 2,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:43:39.658000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "2d",
+        "good": "3d",
+        "easy": "4d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0404",
+      "entry_type": "term",
+      "front": {
+        "text": "do mesta",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "do mesta",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "into the town",
+        "notes": null,
+        "example_sentence": {
+          "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
+          "transliteration": "/d\u0254 \u02c8m\u025bsta/",
+          "translation": "I want to go into town for shopping.",
+          "speak": {
+            "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
+            "lang": "sk-SK"
+          }
+        }
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.7141261520890895,
+        "difficulty": 7.382336607835277,
+        "interval_days": 1,
+        "reviews": 3,
+        "passing_reviews": 2,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:43:42.163000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "2d",
+        "good": "3d",
+        "easy": "4d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0445",
+      "entry_type": "term",
+      "front": {
+        "text": "vidiet'",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "vidiet'",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "to see (impf)",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:24:21.633000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0457",
+      "entry_type": "term",
+      "front": {
+        "text": "list od u\u010ditel'ky",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "list od u\u010ditel'ky",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "a letter from a (female) teacher",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0451",
+      "entry_type": "term",
+      "front": {
+        "text": "poh\u00e1r vody",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "poh\u00e1r vody",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "a glass of water",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0155",
+      "front": {
+        "text": "M\u00e1me obed o dvan\u00e1stej.",
+        "speak": {
+          "text": "M\u00e1me obed o dvan\u00e1stej.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "We have lunch at twelve o'clock.",
+        "notes": "/\u02c8\u0254.b\u025bd/\n\nMasculine noun meaning lunch; here in the accusative singular as the direct object of m\u00e1me."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:22:48.638000Z",
+        "next_due_at": "2026-12-19T12:32:48.638000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "3d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0467",
+      "entry_type": "term",
+      "front": {
+        "text": "ner\u00e1d",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "ner\u00e1d",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "he doesn't like",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-18-slovak-0392",
+      "front": {
+        "text": "Dnes nejdem do mesta, preto\u017ee pr\u0161\u00ed.",
+        "speak": {
+          "text": "Dnes nejdem do mesta, preto\u017ee pr\u0161\u00ed.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I'm not going into town today because it's raining.",
+        "notes": "[\u02c8n\u025bjd\u025bm]\n\n'nejdem' is the first-person singular present of 'nejs\u0165' ('not to go'), the negative counterpart of '\u00eds\u0165'; the prefix 'ne-' negates 'idem' ('I am going'), so it means 'I am not going', and it takes the same destination phrase as the positive verb ('do mesta')."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0463",
+      "entry_type": "term",
+      "front": {
+        "text": "dost'",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "dost'",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "enough; rather",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0461",
+      "entry_type": "term",
+      "front": {
+        "text": "cesta",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "cesta",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "road; journey",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-18-slovak-0394",
+      "front": {
+        "text": "ide tam",
+        "speak": {
+          "text": "ide tam",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "he is going there",
+        "notes": null
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0452",
+      "entry_type": "term",
+      "front": {
+        "text": "kus chleba",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "kus chleba",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "a piece of bread",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0464",
+      "entry_type": "term",
+      "front": {
+        "text": "d'aleko",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "d'aleko",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "far; far away",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0459",
+      "entry_type": "term",
+      "front": {
+        "text": "autobus",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "autobus",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "bus",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0438",
+      "entry_type": "term",
+      "front": {
+        "text": "p\u00edsat'",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "p\u00edsat'",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "to write",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:43:55.186000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0448",
+      "entry_type": "term",
+      "front": {
+        "text": "si",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "si",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "for / to oneself",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-19T12:44:23.165000Z",
+        "next_due_at": "2026-12-19T12:54:23.165000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "3d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0447",
+      "entry_type": "term",
+      "front": {
+        "text": "\u017ee",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "\u017ee",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "that \u2026",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 2.3065,
+        "difficulty": 2.118103970459016,
+        "interval_days": 2,
+        "reviews": 1,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:44:16.622000Z",
+        "next_due_at": "2026-12-20T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "5d",
+        "good": "7d",
+        "easy": "12d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0416",
+      "front": {
+        "text": "Chcem \u010derven\u00e9 v\u00edno.",
+        "speak": {
+          "text": "Chcem \u010derven\u00e9 v\u00edno.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I want red wine.",
+        "notes": "/\u02c8vi\u02d0n\u0254/\n\nv\u00edno: neuter noun, accusative singular (identical to nominative), meaning 'wine'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0417",
+      "front": {
+        "text": "Deti maj\u00fa radi zmrzlinu.",
+        "speak": {
+          "text": "Deti maj\u00fa radi zmrzlinu.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Children like ice cream.",
+        "notes": "/\u02c8zmr\u0329zl\u026anu/\n\nzmrzlinu: accusative singular of zmrzlina, meaning 'ice cream'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak_reading-2026-12-17-slovak-0418",
+      "front": {
+        "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
+        "speak": {
+          "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I want to wish you lots of luck.",
+        "notes": "/\u02c8\u0292\u025bla\u02d0c/\n\n\u017eelat': infinitive verb meaning 'to wish'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_sentences",
+      "deck_title": "Slovak Sentence Practice",
+      "front_text_scale": 1.2
+    },
+    {
+      "id": "slovak-0455",
+      "entry_type": "term",
+      "front": {
+        "text": "z auta",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "z auta",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "out of the car",
+        "notes": null
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      },
+      "deck_id": "slovak_vocab",
+      "deck_title": "Slovak Vocabulary",
+      "front_text_scale": 1.5
+    },
+    {
+      "id": "slovak-0418",
+      "entry_type": "term",
+      "front": {
+        "text": "\u017eelat'",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "\u017eelat'",
+          "lang": "sk-SK"
+        }
+      },
+      "back": {
+        "text": "to wish",
+        "notes": null,
+        "example_sentence": {
+          "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
+          "transliteration": "/\u02c8\u0292\u025bla\u02d0c/",
+          "translation": "I want to wish you lots of luck.",
+          "speak": {
+            "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
+            "lang": "sk-SK"
+          }
+        }
+      },
+      "available_at": "2026-12-20T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.8079303424924559,
+        "difficulty": 8.792726533684817,
+        "interval_days": 1,
+        "reviews": 3,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:14:29.560000Z",
+        "next_due_at": "2026-12-19T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "2d",
+        "good": "2d",
+        "easy": "3d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
