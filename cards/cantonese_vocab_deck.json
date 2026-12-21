@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T07:24:58.790836Z",
-  "state_revision": 118,
+  "compiled_at": "2026-12-21T07:28:28.304257Z",
+  "state_revision": 120,
   "daily_progress": {
     "total": 55,
     "new": 1,
-    "review": 5,
-    "done": 49
+    "review": 4,
+    "done": 50
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -105,55 +105,11 @@
     "8f672601-9561-4db5-ae9a-2351d3edaf9d",
     "b419d329-3237-441e-a523-c0e932c7c99b",
     "bc3a1b52-6d30-45b1-8b01-29b72a7c99c5",
-    "79f0f021-987e-4b25-967e-918b31a55428"
+    "79f0f021-987e-4b25-967e-918b31a55428",
+    "24d4352b-4bc3-4a7a-8458-6eddb5f34279",
+    "e19960b7-6379-4751-8f2d-1d46d53d62ac"
   ],
   "cards": [
-    {
-      "id": "yue-0027",
-      "entry_type": "term",
-      "front": {
-        "text": "an answer",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "daap on",
-        "notes": "\u7b54\u6848",
-        "speak": {
-          "text": "\u7b54\u6848",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
-          "transliteration": "n\u00e9ih j\u012b m\u0300h j\u012b n\u00e9i t\u00e0ih ge h\u01cep?",
-          "translation": "Do you know the answer to this question?",
-          "speak": {
-            "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-11-29T06:07:10.029000Z",
-        "next_due_at": "2026-11-29T06:17:10.029000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "8d"
-      }
-    },
     {
       "id": "yue-0010",
       "entry_type": "term",
@@ -198,52 +154,6 @@
         "hard": "11d",
         "good": "17d",
         "easy": "30d"
-      }
-    },
-    {
-      "id": "yue-0052",
-      "entry_type": "term",
-      "front": {
-        "text": "to help",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "b\u014dng",
-        "notes": "\u5e6b",
-        "speak": {
-          "text": "\u5e6b",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4f60\u53ef\u5514\u53ef\u4ee5\u5e6b\u6211\u62ce\u500b\u888b\uff1f",
-          "transliteration": "N\u00e9ih h\u00f3 m\u0300h h\u00f3 y\u00edh b\u014dng ng\u00f3h l\u012bng go d\u00f3i?",
-          "translation": "Can you help me carry the bag?",
-          "speak": {
-            "text": "\u4f60\u53ef\u5514\u53ef\u4ee5\u5e6b\u6211\u62ce\u500b\u888b\uff1f",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T06:06:25.007000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "21d",
-        "good": "34d",
-        "easy": "61d"
       }
     },
     {
@@ -364,6 +274,52 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-21T07:23:10.248000Z",
         "next_due_at": "2026-12-21T07:33:10.248000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0027",
+      "entry_type": "term",
+      "front": {
+        "text": "an answer",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "daap on",
+        "notes": "\u7b54\u6848",
+        "speak": {
+          "text": "\u7b54\u6848",
+          "lang": "yue-HK"
+        },
+        "example_sentence": {
+          "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
+          "transliteration": "n\u00e9ih j\u012b m\u0300h j\u012b n\u00e9i t\u00e0ih ge h\u01cep?",
+          "translation": "Do you know the answer to this question?",
+          "speak": {
+            "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
+            "lang": "yue-HK"
+          }
+        }
+      },
+      "available_at": "2026-12-21T07:33:35.456000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.15917283321220752,
+        "difficulty": 8.806304468856837,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T07:23:35.456000Z",
+        "next_due_at": "2026-12-21T07:33:35.456000Z"
       },
       "schedule_previews": {
         "again": "10m",
