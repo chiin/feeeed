@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 46,
+  "revision": 47,
   "vocabulary": {
     "yue-0001": {
       "status": "sentence_reinforcement",
@@ -397,6 +397,12 @@
       "sentence_pass_count": 0,
       "introduced_at": "2026-12-01T04:32:14.874112Z",
       "introduction_strategy": "vocabulary_first"
+    },
+    "cantonese_listening-discovered-53a0272e13f0db9e": {
+      "status": "sentence_complete",
+      "sentence_pass_count": 0,
+      "introduced_at": "2026-12-01T04:32:14.874112Z",
+      "introduction_strategy": "sentence_discovery"
     }
   },
   "processed_events": {
@@ -523,8 +529,9 @@
       "pronunciation": "s\u014dfa",
       "source_sentence_id": "cantonese_listening-2026-12-01-yue-0064",
       "source_sentence_text": "\u96bb\u8c93\u55ba\u68b3\u5316\u4e0a\u9762\u7793\u89ba\u3002",
-      "status": "pending",
-      "created_at": "2026-12-01T04:32:14.874112Z"
+      "status": "approved",
+      "created_at": "2026-12-01T04:32:14.874112Z",
+      "decided_at": "2026-12-21T03:16:35.601000Z"
     }
   },
   "processed_candidate_events": {
@@ -563,6 +570,10 @@
     "8ca71d94-e6d1-44bf-9739-c88d49f763cb": {
       "processed_at": "2026-11-29T06:11:12.159414Z",
       "status": "stale"
+    },
+    "3a2495ba-0fa0-4be5-b62d-57e65e94fb17": {
+      "processed_at": "2026-12-21T03:16:55.845855Z",
+      "status": "applied"
     }
   },
   "grandfathered_word_ids": [],
