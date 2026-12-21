@@ -5,21 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T11:02:22.100093Z",
-  "state_revision": 1543,
+  "compiled_at": "2026-12-21T11:03:04.461814Z",
+  "state_revision": 1549,
   "daily_progress": {
     "total": 48,
-    "new": 17,
-    "review": 17,
-    "done": 14
+    "new": 15,
+    "review": 13,
+    "done": 20
   },
   "processed_event_ids": [
-    "60d56b20-ec4a-49ac-9dac-77d90a0a1a93",
-    "8e248c51-f7ae-482d-bfa6-db332f93954f",
-    "8c72e7cd-a229-40b9-840a-8cea0b38e0ec",
-    "19c9600a-638c-403a-9cb7-d0fdd0ff9039",
-    "ae766a8f-3d66-4722-b480-bfc13a625a32",
-    "474d74ff-c863-489e-93a4-bc71e9361e7f",
     "43fe1ff1-9edd-4c48-be8c-0dca513ed5f3",
     "7de47005-e71d-4b21-afdb-d003ffa6fe67",
     "2d8c5912-eedc-4817-a219-cda9a1f73caf",
@@ -1013,7 +1007,13 @@
     "578ca0f4-b9f8-485c-bb32-5fcebd1be516",
     "af3e4306-f701-43f9-b234-1ffca4246121",
     "39317ab9-b898-4893-9fba-1bacac154c5c",
-    "15c9eb02-a5fb-45f5-8b05-d0dda0475da0"
+    "15c9eb02-a5fb-45f5-8b05-d0dda0475da0",
+    "238c7d2b-49ac-4aad-986e-c4288bf1c404",
+    "d491ff47-336c-4225-af09-823aeb777342",
+    "ba2b500d-2279-4cf9-9062-5f052a492a11",
+    "93b3bb61-e0da-431f-9fd6-5bbf490b08c3",
+    "062c6eca-9ee5-4a0e-a957-9c974e9bb798",
+    "b017d186-7875-4adc-ad2e-07cf5c673933"
   ],
   "cards": [
     {
@@ -1162,52 +1162,6 @@
         "hard": "11d",
         "good": "15d",
         "easy": "24d"
-      }
-    },
-    {
-      "id": "slovak-0399",
-      "entry_type": "term",
-      "front": {
-        "text": "za Bratislavou",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "za Bratislavou",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "beyond Bratislava",
-        "notes": null,
-        "example_sentence": {
-          "text": "\u017dijeme v malej dedine za Bratislavou.",
-          "transliteration": "[za \u02c8bracisla\u028bou\u032f]",
-          "translation": "We live in a small village beyond Bratislava.",
-          "speak": {
-            "text": "\u017dijeme v malej dedine za Bratislavou.",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.6614165256503188,
-        "difficulty": 8.25557787278606,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-19T12:43:25.064000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "3d"
       }
     },
     {
@@ -1386,43 +1340,6 @@
       }
     },
     {
-      "id": "slovak-0439",
-      "entry_type": "term",
-      "front": {
-        "text": "p\u00ed\u0161em",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "p\u00ed\u0161em",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I write",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.24668918777567272,
-        "difficulty": 6.402115069296838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:24:37.828000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "4d"
-      }
-    },
-    {
       "id": "slovak-0438",
       "entry_type": "term",
       "front": {
@@ -1450,80 +1367,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-12-19T12:43:55.186000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      }
-    },
-    {
-      "id": "slovak-0440",
-      "entry_type": "term",
-      "front": {
-        "text": "priatel'ka",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "priatel'ka",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "female friend",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:20:51.175000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      }
-    },
-    {
-      "id": "slovak-0442",
-      "entry_type": "term",
-      "front": {
-        "text": "s\u00farne",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "s\u00farne",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "urgently",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:20:59.362000Z",
         "next_due_at": "2026-12-20T16:00:00Z"
       },
       "schedule_previews": {
@@ -1695,31 +1538,6 @@
       }
     },
     {
-      "id": "slovak-0453",
-      "entry_type": "term",
-      "front": {
-        "text": "poh\u00e1r mlieka",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "poh\u00e1r mlieka",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a glass of milk",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak-0454",
       "entry_type": "term",
       "front": {
@@ -1833,31 +1651,6 @@
       },
       "back": {
         "text": "bus",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0460",
-      "entry_type": "term",
-      "front": {
-        "text": "bl\u00edzko",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "bl\u00edzko",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "near; nearby",
         "notes": null
       },
       "available_at": "2026-12-20T16:00:00Z",
