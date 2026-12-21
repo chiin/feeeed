@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 89,
+  "revision": 91,
   "cards": {
     "yue-0001": {
       "state": "review",
@@ -99,17 +99,17 @@
       "next_due_at": "2027-01-10T16:00:00Z"
     },
     "yue-0024": {
-      "state": "relearning",
-      "step": 0,
-      "stability": 0.212,
-      "difficulty": 6.4133,
-      "interval_days": 0,
-      "reviews": 1,
+      "state": "review",
+      "step": null,
+      "stability": 2.680327230608243,
+      "difficulty": 7.604209769076838,
+      "interval_days": 3,
+      "reviews": 2,
       "passing_reviews": 0,
       "lapses": 0,
-      "last_rating": "again",
-      "last_reviewed_at": "2026-11-28T05:23:30.119000Z",
-      "next_due_at": "2026-11-28T05:33:30.119000Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T05:11:42.533000Z",
+      "next_due_at": "2026-12-23T16:00:00Z"
     },
     "yue-0010": {
       "state": "review",
@@ -578,6 +578,19 @@
       "last_rating": "good",
       "last_reviewed_at": "2026-12-21T05:11:24.736000Z",
       "next_due_at": "2026-12-22T16:00:00Z"
+    },
+    "cantonese_listening-discovered-585ab31153939476": {
+      "state": "review",
+      "step": null,
+      "stability": 1.2931,
+      "difficulty": 5.112170705601056,
+      "interval_days": 1,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T05:11:31.682000Z",
+      "next_due_at": "2026-12-21T16:00:00Z"
     }
   },
   "processed_events": {
@@ -832,6 +845,14 @@
     "9999ec82-2324-419c-8c99-2f8eb04dbb68": {
       "processed_at": "2026-12-21T05:11:52.460282Z",
       "status": "applied"
+    },
+    "eeb9585e-bbc0-40ba-8a18-304a87535f01": {
+      "processed_at": "2026-12-21T05:27:47.171530Z",
+      "status": "applied"
+    },
+    "41cb427d-3713-43af-8010-07fa0a5b6c4b": {
+      "processed_at": "2026-12-21T05:27:47.171530Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -901,10 +922,6 @@
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
-        "card_id": "yue-0024",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
         "card_id": "yue-0011",
         "available_at": "2026-12-20T16:00:00Z"
       },
@@ -954,10 +971,6 @@
       },
       {
         "card_id": "yue-0052",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
-        "card_id": "cantonese_listening-discovered-585ab31153939476",
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
