@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T03:16:55.845855Z",
-  "state_revision": 54,
+  "compiled_at": "2026-12-21T03:18:11.189037Z",
+  "state_revision": 58,
   "daily_progress": {
     "total": 55,
-    "new": 30,
-    "review": 25,
-    "done": 0
+    "new": 27,
+    "review": 27,
+    "done": 1
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -41,7 +41,11 @@
     "293d2e11-4832-4221-a529-f94805b946b1",
     "80e1493c-94b1-496f-903a-aa6357c5cee6",
     "59fc1dd7-55cb-4f38-a7b5-d81b176f6f53",
-    "0a9753e1-4f6d-4fc8-9c09-7367c7226b3a"
+    "0a9753e1-4f6d-4fc8-9c09-7367c7226b3a",
+    "f6aa6a1d-409d-409e-957b-611e70ffb27f",
+    "ee72c487-a42a-4bb3-ad92-a3257ba27c75",
+    "3f7e6249-1bf0-4c66-b435-65a633f7f190",
+    "cad6635d-863e-460e-8501-4ce1c30326aa"
   ],
   "cards": [
     {
@@ -357,52 +361,6 @@
         "lapses": 0,
         "last_rating": "hard",
         "last_reviewed_at": "2026-11-28T05:24:20.578000Z",
-        "next_due_at": "2026-11-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "17d",
-        "easy": "31d"
-      }
-    },
-    {
-      "id": "yue-0013",
-      "entry_type": "term",
-      "front": {
-        "text": "this year",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "g\u0101m l\u00edn",
-        "notes": "\u4eca\u5e74",
-        "speak": {
-          "text": "\u4eca\u5e74",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4eca\u5e74\u6211\u54cb\u53bb\u6b50\u6d32\u65c5\u884c\u3002",
-          "transliteration": "G\u0101m n\u00echn ng\u00f3h deih heui \u0101u j\u0101u l\u00e9uih h\u00e0hng.",
-          "translation": "This year we are going to Europe for a trip.",
-          "speak": {
-            "text": "\u4eca\u5e74\u6211\u54cb\u53bb\u6b50\u6d32\u65c5\u884c\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-11-28T05:24:26.345000Z",
         "next_due_at": "2026-11-28T16:00:00Z"
       },
       "schedule_previews": {
@@ -1719,74 +1677,6 @@
       }
     },
     {
-      "id": "yue-0041",
-      "entry_type": "term",
-      "front": {
-        "text": "handsome",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "lengj\u00e1i",
-        "notes": "\u975a\u4ed4",
-        "speak": {
-          "text": "\u975a\u4ed4",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4f62\u500b\u4ed4\u597d\u975a\u4ed4\u3002",
-          "transliteration": "K\u00e9uih go j\u00e1i h\u00f3u leng j\u00e1i.",
-          "translation": "Her son is very handsome.",
-          "speak": {
-            "text": "\u4f62\u500b\u4ed4\u597d\u975a\u4ed4\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0042",
-      "entry_type": "term",
-      "front": {
-        "text": "to cure",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "y\u012bh\u00f3u",
-        "notes": "\u91ab\u597d",
-        "speak": {
-          "text": "\u91ab\u597d",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u91ab\u751f\u8a71\u53ef\u4ee5\u91ab\u597d\u6211\u5605\u75c5\u3002",
-          "transliteration": "Y\u012b s\u0101ng wah h\u00f3 y\u00edh y\u012b h\u00f3u ng\u00f3h ge behng.",
-          "translation": "The doctor said my illness can be cured.",
-          "speak": {
-            "text": "\u91ab\u751f\u8a71\u53ef\u4ee5\u91ab\u597d\u6211\u5605\u75c5\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0043",
       "entry_type": "term",
       "front": {
@@ -2127,6 +2017,52 @@
       }
     },
     {
+      "id": "yue-0041",
+      "entry_type": "term",
+      "front": {
+        "text": "handsome",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "lengj\u00e1i",
+        "notes": "\u975a\u4ed4",
+        "speak": {
+          "text": "\u975a\u4ed4",
+          "lang": "yue-HK"
+        },
+        "example_sentence": {
+          "text": "\u4f62\u500b\u4ed4\u597d\u975a\u4ed4\u3002",
+          "transliteration": "K\u00e9uih go j\u00e1i h\u00f3u leng j\u00e1i.",
+          "translation": "Her son is very handsome.",
+          "speak": {
+            "text": "\u4f62\u500b\u4ed4\u597d\u975a\u4ed4\u3002",
+            "lang": "yue-HK"
+          }
+        }
+      },
+      "available_at": "2026-12-21T03:26:41.970000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T03:16:41.970000Z",
+        "next_due_at": "2026-12-21T03:26:41.970000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
       "id": "yue-0056",
       "entry_type": "term",
       "front": {
@@ -2151,13 +2087,71 @@
           }
         }
       },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-21T03:26:57.568000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T03:16:57.568000Z",
+        "next_due_at": "2026-12-21T03:26:57.568000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0042",
+      "entry_type": "term",
+      "front": {
+        "text": "to cure",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "y\u012bh\u00f3u",
+        "notes": "\u91ab\u597d",
+        "speak": {
+          "text": "\u91ab\u597d",
+          "lang": "yue-HK"
+        },
+        "example_sentence": {
+          "text": "\u91ab\u751f\u8a71\u53ef\u4ee5\u91ab\u597d\u6211\u5605\u75c5\u3002",
+          "transliteration": "Y\u012b s\u0101ng wah h\u00f3 y\u00edh y\u012b h\u00f3u ng\u00f3h ge behng.",
+          "translation": "The doctor said my illness can be cured.",
+          "speak": {
+            "text": "\u91ab\u751f\u8a71\u53ef\u4ee5\u91ab\u597d\u6211\u5605\u75c5\u3002",
+            "lang": "yue-HK"
+          }
+        }
+      },
+      "available_at": "2026-12-21T03:27:20.341000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T03:17:20.341000Z",
+        "next_due_at": "2026-12-21T03:27:20.341000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       }
     }
   ]
