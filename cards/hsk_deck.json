@@ -5,19 +5,15 @@
   "front_text_scale": 2.0,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T11:37:22.160376Z",
-  "state_revision": 4811,
+  "compiled_at": "2026-12-21T11:38:07.104644Z",
+  "state_revision": 4815,
   "daily_progress": {
     "total": 69,
     "new": 0,
-    "review": 45,
-    "done": 24
+    "review": 42,
+    "done": 27
   },
   "processed_event_ids": [
-    "ee973498-f6f3-4545-bee2-53c328642549",
-    "cab9f33c-720a-4b77-9b10-f087a97d7ccb",
-    "e630658e-9dc5-4f2f-998a-1f5a0c963e99",
-    "518c4121-fc72-4c5c-9aea-a84cab3738ab",
     "3374b4ee-5d79-4a5b-a638-0dbbcb9af700",
     "00d55df8-9e8b-444a-addd-67a3eb14009f",
     "b5956c10-b248-42c4-bfe5-a3c68808ca60",
@@ -1013,7 +1009,11 @@
     "8876090e-2687-4be4-8b98-e41570ef12e3",
     "4c316a16-b6ed-4e2e-a24f-522a68d030a2",
     "4b051ffe-d47d-4d96-b523-346d7b0e9572",
-    "96e9598c-c079-4f82-a689-f4bae2285a51"
+    "96e9598c-c079-4f82-a689-f4bae2285a51",
+    "65e6b012-64c0-4043-b812-75d52341ccd8",
+    "5091440b-57b2-40fc-a367-772815c48eb3",
+    "33aeb766-e5e8-400c-af1e-d2814f31de30",
+    "1c1fc135-b143-43af-af83-8b64b48a96ae"
   ],
   "cards": [
     {
@@ -1064,49 +1064,6 @@
       }
     },
     {
-      "id": "hsk-0221",
-      "entry_type": "term",
-      "front": {
-        "text": "\u6bcf",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u6bcf",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "m\u011bi - every",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u6bcf",
-          "url": "https://www.dong-chinese.com/wiki/%E6%AF%8F"
-        }
-      ],
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 4.2136691122636085,
-        "difficulty": 8.811283328101457,
-        "interval_days": 4,
-        "reviews": 7,
-        "passing_reviews": 5,
-        "lapses": 2,
-        "last_rating": "easy",
-        "last_reviewed_at": "2026-12-16T08:38:46.900000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "7d",
-        "good": "9d",
-        "easy": "12d"
-      }
-    },
-    {
       "id": "hsk-0261",
       "entry_type": "term",
       "front": {
@@ -1147,62 +1104,6 @@
         "hard": "33d",
         "good": "40d",
         "easy": "57d"
-      }
-    },
-    {
-      "id": "hsk-0281",
-      "entry_type": "term",
-      "front": {
-        "text": "\u6e38\u6cf3",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u6e38\u6cf3",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "y\u00f3uy\u01d2ng - to swim",
-        "notes": null,
-        "example_sentence": {
-          "text": "\u6211\u5011\u559c\u6b61\u6e38\u6cf3\u3002",
-          "transliteration": "W\u01d2men x\u01d0hu\u0101n y\u00f3uy\u01d2ng.",
-          "translation": "We like swimming.",
-          "speak": {
-            "text": "\u6211\u5011\u559c\u6b61\u6e38\u6cf3\u3002",
-            "lang": "zh-CN"
-          }
-        }
-      },
-      "character_links": [
-        {
-          "character": "\u6e38",
-          "url": "https://www.dong-chinese.com/wiki/%E6%B8%B8"
-        },
-        {
-          "character": "\u6cf3",
-          "url": "https://www.dong-chinese.com/wiki/%E6%B3%B3"
-        }
-      ],
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.6031385415471548,
-        "difficulty": 9.904550999919643,
-        "interval_days": 1,
-        "reviews": 11,
-        "passing_reviews": 5,
-        "lapses": 3,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T11:22:03.842000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
       }
     },
     {
@@ -1714,49 +1615,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "1d"
-      }
-    },
-    {
-      "id": "hsk-0433",
-      "entry_type": "term",
-      "front": {
-        "text": "\u6e34",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u6e34",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "k\u011b - thirsty",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u6e34",
-          "url": "https://www.dong-chinese.com/wiki/%E6%B8%B4"
-        }
-      ],
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.4745821661761447,
-        "difficulty": 9.789626219359764,
-        "interval_days": 1,
-        "reviews": 9,
-        "passing_reviews": 4,
-        "lapses": 2,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-19T12:44:44.715000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "3d"
       }
     },
     {
@@ -2321,49 +2179,6 @@
         "hard": "2d",
         "good": "2d",
         "easy": "3d"
-      }
-    },
-    {
-      "id": "hsk-0587",
-      "entry_type": "term",
-      "front": {
-        "text": "\u96bb",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u96bb",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "zh\u012b - measure word for certain animals/birds",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u96bb",
-          "url": "https://www.dong-chinese.com/wiki/%E9%9A%BB"
-        }
-      ],
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.559075011370493,
-        "difficulty": 9.942864845950146,
-        "interval_days": 1,
-        "reviews": 14,
-        "passing_reviews": 5,
-        "lapses": 5,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T11:12:02.311000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
       }
     },
     {
@@ -3122,6 +2937,49 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-21T11:31:21.598000Z",
         "next_due_at": "2026-12-21T11:41:21.598000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "hsk-0587",
+      "entry_type": "term",
+      "front": {
+        "text": "\u96bb",
+        "audio": null,
+        "image": null,
+        "speak": {
+          "text": "\u96bb",
+          "lang": "zh-CN"
+        }
+      },
+      "back": {
+        "text": "zh\u012b - measure word for certain animals/birds",
+        "notes": null
+      },
+      "character_links": [
+        {
+          "character": "\u96bb",
+          "url": "https://www.dong-chinese.com/wiki/%E9%9A%BB"
+        }
+      ],
+      "available_at": "2026-12-21T11:47:09.536000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.22450125088575845,
+        "difficulty": 9.966448432679698,
+        "interval_days": 0,
+        "reviews": 15,
+        "passing_reviews": 5,
+        "lapses": 6,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T11:37:09.536000Z",
+        "next_due_at": "2026-12-21T11:47:09.536000Z"
       },
       "schedule_previews": {
         "again": "10m",
