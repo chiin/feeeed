@@ -5,12 +5,12 @@
   "front_text_scale": 1.0,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T07:24:31.526102Z",
-  "state_revision": 64,
+  "compiled_at": "2026-12-21T07:24:58.790836Z",
+  "state_revision": 66,
   "daily_progress": {
     "total": 19,
-    "new": 1,
-    "review": 4,
+    "new": 0,
+    "review": 5,
     "done": 14
   },
   "processed_event_ids": [
@@ -51,71 +51,11 @@
     "79b19ece-e4b8-45d1-b241-c96f553e3650",
     "7cc35ec4-ca4a-4f7c-80d3-c735def0fd7d",
     "76687bfa-6970-42cf-b533-5958c1da1587",
-    "710866ad-5c07-4843-8885-f7a85713931b"
+    "710866ad-5c07-4843-8885-f7a85713931b",
+    "7e9d7873-65a5-448c-8412-8937e6a4db7a",
+    "94679753-b7e7-476e-a0e7-8bf78bcdd8b2"
   ],
   "cards": [
-    {
-      "id": "cantonese_listening-2026-11-26-yue-0008",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "He works at night and sleeps in the afternoon.",
-        "notes": "K\u00e9uih jeh m\u00e1ahn juhk g\u016bng, ngaam jauh fan gaau.\n\n\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002\n\n\u505a\u5de5 is a verb phrase meaning \u201cto work/do a job\u201d and is the main predicate."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-11-29T06:11:43.170000Z",
-        "next_due_at": "2026-11-29T06:21:43.170000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-27-yue-0023",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "It\u2019s not your fault; don\u2019t blame yourself.",
-        "notes": "n\u012b gin sih m\u0300h haih n\u00e9ih ch\u014d, m\u0300h h\u00f3u gw\u0101i ji g\u00e9i.\n\n\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002\n\n\u602a means \u201cto blame\u201d and is used as a verb here, taking \u201c\u81ea\u5df1\u201d as its object."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
     {
       "id": "cantonese_listening-2026-11-27-yue-0021",
       "front": {
@@ -219,6 +159,80 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-21T07:22:36.155000Z",
         "next_due_at": "2026-12-21T07:32:36.155000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "cantonese_listening-2026-11-26-yue-0008",
+      "front": {
+        "text": "",
+        "speak": {
+          "text": "\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002",
+          "lang": "yue-HK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "He works at night and sleeps in the afternoon.",
+        "notes": "K\u00e9uih jeh m\u00e1ahn juhk g\u016bng, ngaam jauh fan gaau.\n\n\u4f62\u591c\u665a\u505a\u5de5\uff0c\u664f\u665d\u7793\u89ba\u3002\n\n\u505a\u5de5 is a verb phrase meaning \u201cto work/do a job\u201d and is the main predicate."
+      },
+      "presentation": "audio_only",
+      "available_at": "2026-12-21T07:33:28.156000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.15917283321220752,
+        "difficulty": 8.806304468856837,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T07:23:28.156000Z",
+        "next_due_at": "2026-12-21T07:33:28.156000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "cantonese_listening-2026-11-27-yue-0023",
+      "front": {
+        "text": "",
+        "speak": {
+          "text": "\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002",
+          "lang": "yue-HK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "It\u2019s not your fault; don\u2019t blame yourself.",
+        "notes": "n\u012b gin sih m\u0300h haih n\u00e9ih ch\u014d, m\u0300h h\u00f3u gw\u0101i ji g\u00e9i.\n\n\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002\n\n\u602a means \u201cto blame\u201d and is used as a verb here, taking \u201c\u81ea\u5df1\u201d as its object."
+      },
+      "presentation": "audio_only",
+      "available_at": "2026-12-21T07:33:52.955000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T07:23:52.955000Z",
+        "next_due_at": "2026-12-21T07:33:52.955000Z"
       },
       "schedule_previews": {
         "again": "10m",
