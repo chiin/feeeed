@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T11:01:17.849198Z",
-  "state_revision": 499,
+  "compiled_at": "2026-12-21T11:02:22.100093Z",
+  "state_revision": 503,
   "source_revisions": {
     "slovak_vocab": 1543,
-    "slovak_sentences": 617
+    "slovak_sentences": 624
   },
   "daily_progress": {
     "total": 68,
-    "new": 27,
-    "review": 25,
-    "done": 16
+    "new": 23,
+    "review": 23,
+    "done": 22
   },
   "processed_event_ids": [
     "60d56b20-ec4a-49ac-9dac-77d90a0a1a93",
@@ -1537,7 +1537,14 @@
     "44f8a49e-487c-42f5-a7d0-0464b50f57cf",
     "bec2e1e2-7496-4040-8845-43aa34d560fe",
     "7574b270-6f53-4a9f-9842-9cc72578bbb9",
-    "49a67f64-6634-47fc-8db1-2eb0518b5781"
+    "49a67f64-6634-47fc-8db1-2eb0518b5781",
+    "71caeeee-b6b9-45ed-8938-60314349c3eb",
+    "27df4b2c-4f7d-4256-b90a-868822baffd6",
+    "53516ae5-b3c2-481f-9e7e-0cbc48169958",
+    "39df5c29-8112-4bf4-9a68-a7178402ecce",
+    "da3c3848-89cc-4194-bf30-488dc596780e",
+    "24608fdf-d0b1-4349-acea-4d478a1818d9",
+    "b7932a3d-82f4-42cf-b4a5-05c45a4f3eae"
   ],
   "cards": [
     {
@@ -1579,90 +1586,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0296",
-      "front": {
-        "text": "Moja mamka var\u00ed obed.",
-        "speak": {
-          "text": "Moja mamka var\u00ed obed.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My mum is cooking lunch.",
-        "notes": "/\u02c8mamka/\n\nmamka: feminine noun, nominative singular, informal/diminutive form of mama meaning 'mum'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0393",
-      "front": {
-        "text": "nejde domov",
-        "speak": {
-          "text": "nejde domov",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "he isn't going home",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0413",
-      "front": {
-        "text": "Daj mi poh\u00e1r vody.",
-        "speak": {
-          "text": "Daj mi poh\u00e1r vody.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Give me a glass of water.",
-        "notes": "/\u02c8p\u0254\u0266a\u02d0r/\n\npoh\u00e1r: masculine noun, accusative singular, meaning 'glass'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0460",
@@ -1761,86 +1684,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-11-29-slovak-0178",
-      "front": {
-        "text": "Dnes rob\u00edme ve\u010deru spolu.",
-        "speak": {
-          "text": "Dnes rob\u00edme ve\u010deru spolu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Today we are making dinner together.",
-        "notes": "\u02c8r\u0254bi\u02d0m\u025b\n\nrob\u00edme is the first-person plural present form of robi\u0165 ('to do/make'); here it means 'we are making'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.6614165256503188,
-        "difficulty": 7.394502741279718,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:24:33.868000Z",
-        "next_due_at": "2026-12-19T12:34:33.868000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0415",
-      "front": {
-        "text": "Daj mi \u0161\u00e1lku \u010daju.",
-        "speak": {
-          "text": "Daj mi \u0161\u00e1lku \u010daju.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Give me a cup of tea.",
-        "notes": "/\u02c8\u0283a\u02d0lku/\n\n\u0161\u00e1lku: accusative singular of \u0161\u00e1lka, meaning 'cup'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:25:33.131000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak_reading-2026-12-17-slovak-0305",
       "front": {
         "text": "M\u00f4j kolega je novin\u00e1r.",
@@ -1856,13 +1699,25 @@
         "notes": "/\u02c8k\u0254l\u025b\u0261a/\n\nkolega: masculine noun, nominative singular, meaning 'colleague'."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-21T11:11:49.692000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T11:01:49.692000Z",
+        "next_due_at": "2026-12-21T11:11:49.692000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
@@ -1907,46 +1762,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-17-slovak-0411",
-      "front": {
-        "text": "Chcem si da\u0165 k\u00e1vu.",
-        "speak": {
-          "text": "Chcem si da\u0165 k\u00e1vu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I would like to have a coffee.",
-        "notes": "/\u02c8ka\u02d0vu/\n\nk\u00e1vu: accusative singular of k\u00e1va, meaning 'coffee'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:18:36.753000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0399",
