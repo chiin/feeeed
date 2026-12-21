@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T11:29:01.427385Z",
-  "state_revision": 558,
+  "compiled_at": "2026-12-21T11:29:22.767393Z",
+  "state_revision": 561,
   "daily_progress": {
     "total": 37,
-    "new": 14,
-    "review": 16,
-    "done": 7
+    "new": 12,
+    "review": 15,
+    "done": 10
   },
   "processed_event_ids": [
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
@@ -468,7 +468,10 @@
     "aec34940-6f17-4f92-bab0-755a17f690d9",
     "904a661a-98bb-47c6-8a05-2f2c1463eb9c",
     "f1de4bc7-9ab0-497b-828c-a53d2e8a2284",
-    "6010d9fb-e154-4684-9704-1d300e1ae3dc"
+    "6010d9fb-e154-4684-9704-1d300e1ae3dc",
+    "5cf785e9-716f-48f4-baaf-ad730912a311",
+    "e7e4234e-c3fd-478d-9905-c8393005c10d",
+    "a729bdab-6c5e-451c-bc3a-5def3c1444ad"
   ],
   "cards": [
     {
@@ -990,43 +993,6 @@
       }
     },
     {
-      "id": "mandarin_reading-2026-12-17-hsk-0316",
-      "front": {
-        "text": "\u4ed6\u7684\u9f3b\u5b50\u5f88\u9ad8\u3002",
-        "speak": {
-          "text": "\u4ed6\u7684\u9f3b\u5b50\u5f88\u9ad8\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "His nose is very high.",
-        "notes": "T\u0101 de b\u00edzi h\u011bn g\u0101o.\n\n\"\u9f3b\u5b50\" is a noun meaning \"nose,\" referring to the body part of \"he\" described as high."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:02:47.380000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      }
-    },
-    {
       "id": "mandarin_reading-2026-12-17-hsk-0320",
       "front": {
         "text": "\u4f60\u5fc5\u9808\u53bb\u5b78\u6821\u3002",
@@ -1189,31 +1155,6 @@
       }
     },
     {
-      "id": "mandarin_reading-2026-12-19-hsk-0185",
-      "front": {
-        "text": "\u9019\u5bb6\u98ef\u5e97\u7684\u623f\u9593\u975e\u5e38\u8cb4\uff0c\u6211\u5011\u6c92\u6709\u9322\u4f4f\u3002",
-        "speak": {
-          "text": "\u9019\u5bb6\u98ef\u5e97\u7684\u623f\u9593\u975e\u5e38\u8cb4\uff0c\u6211\u5011\u6c92\u6709\u9322\u4f4f\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The rooms at this hotel are very expensive, and we don't have the money to stay there.",
-        "notes": "Zh\u00e8 ji\u0101 f\u00e0ndi\u00e0n de f\u00e1ngji\u0101n f\u0113ich\u00e1ng gu\u00ec, w\u01d2men m\u00e9iy\u01d2u qi\u00e1n zh\u00f9.\n\n\u8cb4 (gu\u00ec) is a stative adjective meaning 'expensive' or 'costly'. In this sentence it functions as the predicate describing \u623f\u9593 (rooms), preceded by the degree adverb \u975e\u5e38 (very). Mandarin stative adjectives like \u8cb4 directly follow degree adverbs without a copula such as \u662f, so \u975e\u5e38\u8cb4 literally reads 'very expensive' and asserts the high price of the rooms."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "mandarin_reading-2026-12-20-hsk-0193",
       "front": {
         "text": "\u5979\u56de\u7b54\u4e86\u6211\u3002",
@@ -1227,31 +1168,6 @@
       "back": {
         "text": "She answered me.",
         "notes": "T\u0101 hu\u00edd\u00e1 le w\u01d2.\n\n\u56de\u7b54 is a verb meaning \u201cto answer.\u201d It functions as the predicate, taking \u6211 as its object; \u4e86 marks the action as completed."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-12-20-hsk-0197",
-      "front": {
-        "text": "\u6211\u8cb7\u4e86\u4e00\u4ef6\u8863\u670d\u3002",
-        "speak": {
-          "text": "\u6211\u8cb7\u4e86\u4e00\u4ef6\u8863\u670d\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I bought a piece of clothing.",
-        "notes": "W\u01d2 m\u01cei le y\u012b ji\u00e0n y\u012bfu.\n\n\u4ef6 is a measure word used for clothing. It occurs between the numeral \u4e00 and the noun \u8863\u670d to indicate a single item of clothing."
       },
       "presentation": "text_reading",
       "available_at": "2026-12-20T16:00:00Z",
