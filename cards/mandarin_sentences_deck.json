@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T15:51:42.280485Z",
-  "state_revision": 565,
+  "compiled_at": "2026-12-21T15:52:14.248982Z",
+  "state_revision": 569,
   "daily_progress": {
     "total": 37,
-    "new": 9,
-    "review": 14,
-    "done": 14
+    "new": 7,
+    "review": 12,
+    "done": 18
   },
   "processed_event_ids": [
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
@@ -475,7 +475,11 @@
     "8b4a6506-a1c2-46fa-af7d-18d7d262fca8",
     "b94f47de-5a8c-4237-a05f-be6d843e92ca",
     "c6f9f6ac-a290-42d2-90e2-f51e84c157ed",
-    "2ac1e8ab-5a15-4dc5-b57d-1b22659d1d7d"
+    "2ac1e8ab-5a15-4dc5-b57d-1b22659d1d7d",
+    "528ae5ab-58c2-4920-9120-15262ac26d9d",
+    "cce389a7-d5bd-4053-b116-b3086f93c507",
+    "a987ed4f-3548-4860-84aa-d0b41f43914a",
+    "886c9751-a2bc-490e-9735-8bd596328d4e"
   ],
   "cards": [
     {
@@ -587,43 +591,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "1d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0251",
-      "front": {
-        "text": "\u5c0f\u72d7\u5728\u5bb6\u88e1\uff0c\u7260\u5f88\u5c0f\u3002",
-        "speak": {
-          "text": "\u5c0f\u72d7\u5728\u5bb6\u88e1\uff0c\u7260\u5f88\u5c0f\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The puppy is at home; it is very small.",
-        "notes": "Xi\u01ceog\u01d2u z\u00e0i ji\u0101l\u01d0, t\u0101 h\u011bn xi\u01ceo.\n\n\"\u7260\" is a third-person singular pronoun for animals, referring back to \"\u5c0f\u72d7.\""
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.24668918777567272,
-        "difficulty": 6.402115069296838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T11:17:29.701000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "5d"
       }
     },
     {
@@ -923,43 +890,6 @@
       }
     },
     {
-      "id": "mandarin_reading-2026-12-17-hsk-0305",
-      "front": {
-        "text": "\u8acb\u628a\u66f8\u7d66\u6211\u3002",
-        "speak": {
-          "text": "\u8acb\u628a\u66f8\u7d66\u6211\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Please give me the book.",
-        "notes": "Q\u01d0ng b\u01ce sh\u016b g\u011bi w\u01d2.\n\n\"\u628a\" is a disposal particle marking the object \"\u66f8\" in a construction involving transfer or handling."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T11:38:08.493000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "8d",
-        "good": "11d",
-        "easy": "19d"
-      }
-    },
-    {
       "id": "mandarin_reading-2026-12-17-hsk-0320",
       "front": {
         "text": "\u4f60\u5fc5\u9808\u53bb\u5b78\u6821\u3002",
@@ -1022,31 +952,6 @@
       }
     },
     {
-      "id": "mandarin_reading-2026-12-17-hsk-0326",
-      "front": {
-        "text": "\u8acb\u770b\u83dc\u55ae\u3002",
-        "speak": {
-          "text": "\u8acb\u770b\u83dc\u55ae\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Please look at the menu.",
-        "notes": "Q\u01d0ng k\u00e0n c\u00e0id\u0101n.\n\n\"\u83dc\u55ae\" is a noun meaning \"menu,\" functioning as the object of \"look at.\""
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "mandarin_reading-2026-12-17-hsk-0343",
       "front": {
         "text": "\u6211\u6253\u7b97\u53bb\u4e2d\u570b\u3002",
@@ -1060,31 +965,6 @@
       "back": {
         "text": "I plan to go to China.",
         "notes": "W\u01d2 d\u01cesu\u00e0n q\u00f9 Zh\u014dnggu\u00f3.\n\n\"\u6253\u7b97\" is a verb meaning \"to plan,\" expressing the speaker's intention to go to China."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0372",
-      "front": {
-        "text": "\u623f\u9593\u5f88\u5e79\u6de8\u3002",
-        "speak": {
-          "text": "\u623f\u9593\u5f88\u5e79\u6de8\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The room is very clean.",
-        "notes": "F\u00e1ngji\u0101n h\u011bn g\u0101nj\u00ecng.\n\n\"\u5e79\u6de8\" is an adjective meaning \"clean,\" describing the condition of the room."
       },
       "presentation": "text_reading",
       "available_at": "2026-12-20T16:00:00Z",
