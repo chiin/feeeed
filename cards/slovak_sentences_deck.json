@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T10:59:03.191117Z",
-  "state_revision": 615,
+  "compiled_at": "2026-12-21T11:00:28.864313Z",
+  "state_revision": 617,
   "daily_progress": {
     "total": 20,
     "new": 10,
-    "review": 10,
-    "done": 0
+    "review": 8,
+    "done": 2
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -532,7 +532,9 @@
     "5e19ae96-491a-471d-ad49-30a9e25ae28a",
     "8b2a6525-b35d-4063-8bc7-5fe30b5f6825",
     "44f8a49e-487c-42f5-a7d0-0464b50f57cf",
-    "bec2e1e2-7496-4040-8845-43aa34d560fe"
+    "bec2e1e2-7496-4040-8845-43aa34d560fe",
+    "7574b270-6f53-4a9f-9842-9cc72578bbb9",
+    "49a67f64-6634-47fc-8db1-2eb0518b5781"
   ],
   "cards": [
     {
@@ -647,43 +649,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-16-slovak-0152",
-      "front": {
-        "text": "Tu sa nesmie faj\u010di\u0165.",
-        "speak": {
-          "text": "Tu sa nesmie faj\u010di\u0165.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Smoking is not allowed here.",
-        "notes": "/\u02c8fa\u026a\u032f.t\u0283\u026ac/\n\nInfinitive verb meaning to smoke; used here after nesmie (must not) to indicate a prohibited action."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.6368506992409603,
-        "difficulty": 7.394502741279718,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-19T12:22:35.404000Z",
-        "next_due_at": "2026-12-19T12:32:35.404000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-16-slovak-0155",
       "front": {
         "text": "M\u00e1me obed o dvan\u00e1stej.",
@@ -755,43 +720,6 @@
         "hard": "2d",
         "good": "2d",
         "easy": "4d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0129",
-      "front": {
-        "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
-        "speak": {
-          "text": "Pros\u00edm si spiato\u010dn\u00fd l\u00edstok.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I would like a return ticket, please.",
-        "notes": "/\u02c8pr\u0329.si\u02d0m s\u026a/\n\nPolite request phrase meaning please may I have; pros\u00edm is first-person singular present of pros\u00ed\u0165 (to ask), and si is the dative reflexive pronoun for oneself."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.9062252133082107,
-        "difficulty": 7.596784690858309,
-        "interval_days": 2,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-19T12:14:37.945000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "5d"
       }
     },
     {
