@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 62,
+  "revision": 64,
   "cards": {
     "cantonese_listening-2026-11-26-yue-0013": {
       "state": "review",
@@ -60,17 +60,17 @@
       "next_due_at": "2026-12-24T16:00:00Z"
     },
     "cantonese_listening-2026-11-26-yue-0011": {
-      "state": "relearning",
-      "step": 0,
-      "stability": 0.212,
-      "difficulty": 6.4133,
-      "interval_days": 0,
-      "reviews": 1,
+      "state": "review",
+      "step": null,
+      "stability": 2.6998438729565,
+      "difficulty": 7.604209769076838,
+      "interval_days": 3,
+      "reviews": 2,
       "passing_reviews": 0,
       "lapses": 0,
-      "last_rating": "again",
-      "last_reviewed_at": "2026-11-28T05:26:56.653000Z",
-      "next_due_at": "2026-11-28T05:36:56.653000Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T07:22:47.798000Z",
+      "next_due_at": "2026-12-23T16:00:00Z"
     },
     "cantonese_listening-2026-11-26-yue-0009": {
       "state": "review",
@@ -227,6 +227,19 @@
       "last_rating": "hard",
       "last_reviewed_at": "2026-12-21T07:22:08.864000Z",
       "next_due_at": "2026-12-21T16:00:00Z"
+    },
+    "cantonese_listening-2026-11-27-yue-0017": {
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.212,
+      "difficulty": 6.4133,
+      "interval_days": 0,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-21T07:22:36.155000Z",
+      "next_due_at": "2026-12-21T07:32:36.155000Z"
     }
   },
   "processed_events": {
@@ -373,6 +386,14 @@
     "7cc35ec4-ca4a-4f7c-80d3-c735def0fd7d": {
       "processed_at": "2026-12-21T07:23:09.343774Z",
       "status": "applied"
+    },
+    "76687bfa-6970-42cf-b533-5958c1da1587": {
+      "processed_at": "2026-12-21T07:24:31.526102Z",
+      "status": "applied"
+    },
+    "710866ad-5c07-4843-8885-f7a85713931b": {
+      "processed_at": "2026-12-21T07:24:31.526102Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -402,15 +423,7 @@
     ],
     "active": [
       {
-        "card_id": "cantonese_listening-2026-11-26-yue-0011",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
         "card_id": "cantonese_listening-2026-11-26-yue-0008",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
-        "card_id": "cantonese_listening-2026-11-27-yue-0017",
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
@@ -424,6 +437,10 @@
       {
         "card_id": "cantonese_listening-2026-11-27-yue-0016",
         "available_at": "2026-12-21T07:31:25.330000Z"
+      },
+      {
+        "card_id": "cantonese_listening-2026-11-27-yue-0017",
+        "available_at": "2026-12-21T07:32:36.155000Z"
       }
     ]
   },
