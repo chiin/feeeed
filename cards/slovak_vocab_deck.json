@@ -5,22 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T11:09:16.914808Z",
-  "state_revision": 1565,
+  "compiled_at": "2026-12-21T11:09:41.409935Z",
+  "state_revision": 1572,
   "daily_progress": {
     "total": 48,
-    "new": 7,
-    "review": 6,
-    "done": 35
+    "new": 1,
+    "review": 5,
+    "done": 42
   },
   "processed_event_ids": [
-    "2b8e1012-c269-473f-8234-7d9a5031e769",
-    "5e0fc608-095d-4b91-a9bc-354e6979182c",
-    "4f7bf0e6-aba3-495f-9c93-02e43c4ee309",
-    "ccb82ef9-017c-4b1a-964a-dca24a95c160",
-    "f3b6c573-5341-436f-867d-b39de25e8633",
-    "98bf2b03-eec3-4a50-83de-7c6be1590ad8",
-    "c2e50e5b-91e6-48cf-9e46-311ebed6b2a3",
     "1e307b68-d2de-460f-a19b-22f41d5aa961",
     "56acd21f-2c0e-4127-b684-487d509bbd56",
     "b2220b01-351f-47f6-8cdb-3cfa7cd3f945",
@@ -1013,7 +1006,14 @@
     "e7e5b9ed-e5e3-4a64-b90d-5f560e17b483",
     "9e2390e8-9dbb-46ab-814c-d62a6e0bfc30",
     "115b1b2d-70db-4cf9-a16f-47b264a7f2fe",
-    "dbad552f-7448-485e-9fec-b0a4a8bcb1ff"
+    "dbad552f-7448-485e-9fec-b0a4a8bcb1ff",
+    "2c1e4b9e-8ee8-422f-a3d6-a81cc62e96fd",
+    "1bcc3a72-004f-452d-ab65-9b4fb3dbebba",
+    "b7fe77bf-779d-4298-b111-bdbf69b7ec16",
+    "e755d504-fe0e-464b-a08f-50debf7877c6",
+    "ca5c514a-0395-42ed-8fc7-c0db30bad3d9",
+    "e5ea44ad-dc74-47c8-9d4c-2674857a2d57",
+    "90a5e52b-0e36-43fd-ae5c-fdc767f31b6e"
   ],
   "cards": [
     {
@@ -1174,31 +1174,6 @@
       }
     },
     {
-      "id": "slovak-0452",
-      "entry_type": "term",
-      "front": {
-        "text": "kus chleba",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "kus chleba",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "a piece of bread",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak-0455",
       "entry_type": "term",
       "front": {
@@ -1221,168 +1196,6 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0459",
-      "entry_type": "term",
-      "front": {
-        "text": "autobus",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "autobus",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "bus",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0461",
-      "entry_type": "term",
-      "front": {
-        "text": "cesta",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "cesta",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "road; journey",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0463",
-      "entry_type": "term",
-      "front": {
-        "text": "dost'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "dost'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "enough; rather",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0464",
-      "entry_type": "term",
-      "front": {
-        "text": "d'aleko",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "d'aleko",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "far; far away",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0467",
-      "entry_type": "term",
-      "front": {
-        "text": "ner\u00e1d",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ner\u00e1d",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "he doesn't like",
-        "notes": null
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0466",
-      "entry_type": "term",
-      "front": {
-        "text": "hned'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "hned'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "at once; immediately",
-        "notes": null
-      },
-      "available_at": "2026-12-21T11:08:28.651000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-21T10:58:28.651000Z",
-        "next_due_at": "2026-12-21T11:08:28.651000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     },
     {
