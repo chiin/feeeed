@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T04:33:59.633670Z",
-  "state_revision": 77,
+  "compiled_at": "2026-12-21T04:34:27.390702Z",
+  "state_revision": 80,
   "daily_progress": {
     "total": 55,
-    "new": 18,
+    "new": 16,
     "review": 19,
-    "done": 18
+    "done": 20
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -64,7 +64,10 @@
     "ddc70078-bdca-4a00-8d44-d80a15c0d0f3",
     "be5f1c92-a9b2-446d-92a7-04b93633edc5",
     "b14e18f7-d716-49a0-aecf-df50a28390d5",
-    "315048b4-9d3d-4adb-a105-04a3e5c819f9"
+    "315048b4-9d3d-4adb-a105-04a3e5c819f9",
+    "5392f813-f1cd-4f8c-a5e4-904c6f1d7ce3",
+    "1ec0911b-aaa2-4dc1-b5e5-1333d14b4d3d",
+    "f180394d-8546-40b6-81c7-1fa657c2ce77"
   ],
   "cards": [
     {
@@ -341,52 +344,6 @@
         "hard": "3d",
         "good": "4d",
         "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0006",
-      "entry_type": "term",
-      "front": {
-        "text": "tourist",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "y\u00e0uhhaak",
-        "notes": "\u904a\u5ba2",
-        "speak": {
-          "text": "\u904a\u5ba2",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u5462\u5ea6\u904a\u5ba2\u597d\u591a\uff0c\u884c\u5f97\u597d\u6162\u3002",
-          "transliteration": "N\u012b douh y\u00e0uh haak h\u00f3u d\u014d, h\u00e0hng d\u0101k h\u00f3u maahn.",
-          "translation": "There are lots of tourists here, and they walk very slowly.",
-          "speak": {
-            "text": "\u5462\u5ea6\u904a\u5ba2\u597d\u591a\uff0c\u884c\u5f97\u597d\u6162\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-11-28T05:24:20.578000Z",
-        "next_due_at": "2026-11-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "17d",
-        "easy": "31d"
       }
     },
     {
@@ -946,31 +903,6 @@
       }
     },
     {
-      "id": "cantonese_listening-discovered-743bcc90a4bc81c9",
-      "entry_type": "term",
-      "front": {
-        "text": "old friend",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "l\u00f3uh y\u00e1uh",
-        "notes": "\u8001\u53cb\n\nDiscovered in: \u898b\u5230\u8001\u53cb\u6211\u597d\u958b\u5fc3\u3002",
-        "speak": {
-          "text": "\u8001\u53cb",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "cantonese_listening-discovered-859edd837439f48a",
       "entry_type": "term",
       "front": {
@@ -984,40 +916,6 @@
         "speak": {
           "text": "\u8981",
           "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0016",
-      "entry_type": "term",
-      "front": {
-        "text": "new",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "s\u0101n",
-        "notes": "\u65b0",
-        "speak": {
-          "text": "\u65b0",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u6211\u8cb7\u5497\u65b0\u886b\uff0c\u597d\u975a\u558e\u3002",
-          "transliteration": "ng\u00f3h j\u00e1uh jo s\u0101n s\u0101m, h\u00f3u leng wo.",
-          "translation": "I bought a new shirt; it\u2019s really pretty.",
-          "speak": {
-            "text": "\u6211\u8cb7\u5497\u65b0\u886b\uff0c\u597d\u975a\u558e\u3002",
-            "lang": "yue-HK"
-          }
         }
       },
       "available_at": "2026-12-20T16:00:00Z",
@@ -1509,6 +1407,43 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-21T04:32:44.706000Z",
         "next_due_at": "2026-12-21T04:42:44.706000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "cantonese_listening-discovered-743bcc90a4bc81c9",
+      "entry_type": "term",
+      "front": {
+        "text": "old friend",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "l\u00f3uh y\u00e1uh",
+        "notes": "\u8001\u53cb\n\nDiscovered in: \u898b\u5230\u8001\u53cb\u6211\u597d\u958b\u5fc3\u3002",
+        "speak": {
+          "text": "\u8001\u53cb",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-21T04:42:54.397000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T04:32:54.397000Z",
+        "next_due_at": "2026-12-21T04:42:54.397000Z"
       },
       "schedule_previews": {
         "again": "10m",
