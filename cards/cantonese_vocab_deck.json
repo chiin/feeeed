@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T04:32:36.503866Z",
-  "state_revision": 72,
+  "compiled_at": "2026-12-21T04:33:20.740986Z",
+  "state_revision": 77,
   "daily_progress": {
     "total": 55,
-    "new": 21,
-    "review": 20,
-    "done": 14
+    "new": 18,
+    "review": 19,
+    "done": 18
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -59,7 +59,12 @@
     "8c37566f-756a-4cdd-bc88-ca912c7547a0",
     "e59b3702-2039-41f9-9411-4a7f0bd3a220",
     "c9389f93-0cd4-4aca-b2c1-4ccb208ba73e",
-    "0793ce27-d7df-48d1-8ee2-8bc3771db41a"
+    "0793ce27-d7df-48d1-8ee2-8bc3771db41a",
+    "aca98bce-5d2a-4d59-93c5-52b9bc37f746",
+    "ddc70078-bdca-4a00-8d44-d80a15c0d0f3",
+    "be5f1c92-a9b2-446d-92a7-04b93633edc5",
+    "b14e18f7-d716-49a0-aecf-df50a28390d5",
+    "315048b4-9d3d-4adb-a105-04a3e5c819f9"
   ],
   "cards": [
     {
@@ -615,52 +620,6 @@
       }
     },
     {
-      "id": "yue-0031",
-      "entry_type": "term",
-      "front": {
-        "text": "clearly",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "ch\u012bngch\u00f3",
-        "notes": "\u6e05\u695a",
-        "speak": {
-          "text": "\u6e05\u695a",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u6211\u5514\u6e05\u695a\u4f62\u8b1b\u5605\u4e5c\u5622\u3002",
-          "transliteration": "ng\u00f3h m\u0300h ch\u012bng ch\u00f3u k\u00e9uih g\u00f3ng ge m\u00e1t yeh.",
-          "translation": "I don\u2019t clearly understand what he is saying.",
-          "speak": {
-            "text": "\u6211\u5514\u6e05\u695a\u4f62\u8b1b\u5605\u4e5c\u5622\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-28T05:23:25.500000Z",
-        "next_due_at": "2026-11-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "21d",
-        "good": "34d",
-        "easy": "61d"
-      }
-    },
-    {
       "id": "yue-0032",
       "entry_type": "term",
       "front": {
@@ -891,52 +850,6 @@
       }
     },
     {
-      "id": "yue-0051",
-      "entry_type": "term",
-      "front": {
-        "text": "can, to be able",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "h\u00f3y\u00edh",
-        "notes": "\u53ef\u4ee5",
-        "speak": {
-          "text": "\u53ef\u4ee5",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4f60\u4eca\u65e5\u53ef\u4ee5\u5e6b\u6211\u8cb7\u65e9\u9910\u5440\uff1f",
-          "transliteration": "N\u00e9ih g\u0101m yaht h\u00f3 y\u00edh b\u014dng ng\u00f3h m\u00e1aih j\u00f3u ch\u0101an a?",
-          "translation": "Can you help me buy breakfast today?",
-          "speak": {
-            "text": "\u4f60\u4eca\u65e5\u53ef\u4ee5\u5e6b\u6211\u8cb7\u65e9\u9910\u5440\uff1f",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T06:07:46.972000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "21d",
-        "good": "33d",
-        "easy": "60d"
-      }
-    },
-    {
       "id": "yue-0052",
       "entry_type": "term",
       "front": {
@@ -1020,31 +933,6 @@
         "notes": "\u65e9\n\nDiscovered in: \u4f60\u61c9\u8a72\u65e9\u5572\u7747\u91ab\u751f\u3002",
         "speak": {
           "text": "\u65e9",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "cantonese_listening-discovered-bb1ba8d2a950daa6",
-      "entry_type": "term",
-      "front": {
-        "text": "what / anything",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "m\u00e1t yeh",
-        "notes": "\u4e5c\u5622\n\nDiscovered in: \u6211\u5514\u6e05\u695a\u4f62\u8b1b\u5605\u4e5c\u5622\u3002",
-        "speak": {
-          "text": "\u4e5c\u5622",
           "lang": "yue-HK"
         }
       },
@@ -1244,40 +1132,6 @@
       }
     },
     {
-      "id": "yue-0023",
-      "entry_type": "term",
-      "front": {
-        "text": "to blame",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "gwaai",
-        "notes": "\u602a",
-        "speak": {
-          "text": "\u602a",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002",
-          "transliteration": "n\u012b gin sih m\u0300h haih n\u00e9ih ch\u014d, m\u0300h h\u00f3u gw\u0101i ji g\u00e9i.",
-          "translation": "It\u2019s not your fault; don\u2019t blame yourself.",
-          "speak": {
-            "text": "\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0034",
       "entry_type": "term",
       "front": {
@@ -1434,40 +1288,6 @@
           "translation": "We plan to get married next year.",
           "speak": {
             "text": "\u6211\u54cb\u6253\u7b97\u660e\u5e74\u7d50\u5a5a\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0045",
-      "entry_type": "term",
-      "front": {
-        "text": "secretary",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "beisy\u016b",
-        "notes": "\u79d8\u66f8",
-        "speak": {
-          "text": "\u79d8\u66f8",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u65b0\u569f\u5605\u79d8\u66f8\u597d\u6709\u79ae\u8c8c\u3002",
-          "transliteration": "S\u0101n l\u00e0ih ge bei sy\u016b h\u00f3u y\u00e1uh l\u00e1ih maauh.",
-          "translation": "The new secretary is very polite.",
-          "speak": {
-            "text": "\u65b0\u569f\u5605\u79d8\u66f8\u597d\u6709\u79ae\u8c8c\u3002",
             "lang": "yue-HK"
           }
         }
@@ -1649,6 +1469,52 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
+      }
+    },
+    {
+      "id": "yue-0023",
+      "entry_type": "term",
+      "front": {
+        "text": "to blame",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "gwaai",
+        "notes": "\u602a",
+        "speak": {
+          "text": "\u602a",
+          "lang": "yue-HK"
+        },
+        "example_sentence": {
+          "text": "\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002",
+          "transliteration": "n\u012b gin sih m\u0300h haih n\u00e9ih ch\u014d, m\u0300h h\u00f3u gw\u0101i ji g\u00e9i.",
+          "translation": "It\u2019s not your fault; don\u2019t blame yourself.",
+          "speak": {
+            "text": "\u5462\u4ef6\u4e8b\u5514\u4fc2\u4f60\u932f\uff0c\u5514\u597d\u602a\u81ea\u5df1\u3002",
+            "lang": "yue-HK"
+          }
+        }
+      },
+      "available_at": "2026-12-21T04:42:44.706000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T04:32:44.706000Z",
+        "next_due_at": "2026-12-21T04:42:44.706000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       }
     }
   ]
