@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 47,
+  "revision": 48,
   "vocabulary": {
     "yue-0001": {
       "status": "sentence_reinforcement",
@@ -22,9 +22,10 @@
     },
     "yue-0006": {
       "status": "sentence_reinforcement",
-      "sentence_pass_count": 0,
+      "sentence_pass_count": 1,
       "introduced_at": "2026-11-26T06:59:54.617529Z",
-      "introduction_strategy": "vocabulary_first"
+      "introduction_strategy": "vocabulary_first",
+      "last_sentence_pass_at": "2026-12-21T07:21:02.733000Z"
     },
     "yue-0007": {
       "status": "sentence_reinforcement",
@@ -536,6 +537,10 @@
     },
     "2a9ce46a-7898-4a4d-8d43-b9ce2b9e2090": {
       "processed_at": "2026-12-21T07:18:38.739694Z",
+      "status": "applied"
+    },
+    "3cc40f19-f5ae-4b7e-8ec6-ee8c96d8c20c": {
+      "processed_at": "2026-12-21T07:22:09.463621Z",
       "status": "applied"
     }
   },
