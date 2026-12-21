@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 91,
+  "revision": 99,
   "cards": {
     "yue-0001": {
       "state": "review",
@@ -62,15 +62,15 @@
     "yue-0007": {
       "state": "review",
       "step": null,
-      "stability": 2.3065,
-      "difficulty": 2.118103970459016,
-      "interval_days": 2,
-      "reviews": 1,
-      "passing_reviews": 1,
+      "stability": 34.37758149567062,
+      "difficulty": 2.111214235785395,
+      "interval_days": 34,
+      "reviews": 2,
+      "passing_reviews": 2,
       "lapses": 0,
       "last_rating": "good",
-      "last_reviewed_at": "2026-11-28T05:22:24.249000Z",
-      "next_due_at": "2026-11-29T16:00:00Z"
+      "last_reviewed_at": "2026-12-21T05:28:34.777000Z",
+      "next_due_at": "2027-01-23T16:00:00Z"
     },
     "yue-0025": {
       "state": "review",
@@ -231,15 +231,15 @@
     "yue-0017": {
       "state": "relearning",
       "step": 0,
-      "stability": 0.212,
-      "difficulty": 6.4133,
+      "stability": 0.16004425698947014,
+      "difficulty": 8.806304468856837,
       "interval_days": 0,
-      "reviews": 1,
+      "reviews": 2,
       "passing_reviews": 0,
-      "lapses": 0,
+      "lapses": 1,
       "last_rating": "again",
-      "last_reviewed_at": "2026-11-28T05:27:50.259000Z",
-      "next_due_at": "2026-11-28T05:37:50.259000Z"
+      "last_reviewed_at": "2026-12-21T05:28:14.630000Z",
+      "next_due_at": "2026-12-21T05:38:14.630000Z"
     },
     "yue-0052": {
       "state": "review",
@@ -489,17 +489,17 @@
       "next_due_at": "2026-12-22T16:00:00Z"
     },
     "cantonese_listening-discovered-743bcc90a4bc81c9": {
-      "state": "relearning",
-      "step": 0,
+      "state": "review",
+      "step": null,
       "stability": 0.08335671711031604,
-      "difficulty": 8.806304468856837,
-      "interval_days": 0,
-      "reviews": 2,
+      "difficulty": 9.192797649512254,
+      "interval_days": 1,
+      "reviews": 3,
       "passing_reviews": 0,
       "lapses": 1,
-      "last_rating": "again",
-      "last_reviewed_at": "2026-12-21T05:09:54.679000Z",
-      "next_due_at": "2026-12-21T05:19:54.679000Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T05:27:27.999000Z",
+      "next_due_at": "2026-12-21T16:00:00Z"
     },
     "yue-0016": {
       "state": "review",
@@ -530,15 +530,15 @@
     "yue-0055": {
       "state": "relearning",
       "step": 0,
-      "stability": 0.212,
-      "difficulty": 6.4133,
+      "stability": 0.08335671711031604,
+      "difficulty": 8.806304468856837,
       "interval_days": 0,
-      "reviews": 1,
+      "reviews": 2,
       "passing_reviews": 0,
-      "lapses": 0,
+      "lapses": 1,
       "last_rating": "again",
-      "last_reviewed_at": "2026-12-21T05:10:43.180000Z",
-      "next_due_at": "2026-12-21T05:20:43.180000Z"
+      "last_reviewed_at": "2026-12-21T05:28:02.048000Z",
+      "next_due_at": "2026-12-21T05:38:02.048000Z"
     },
     "yue-0021": {
       "state": "review",
@@ -591,6 +591,58 @@
       "last_rating": "hard",
       "last_reviewed_at": "2026-12-21T05:11:31.682000Z",
       "next_due_at": "2026-12-21T16:00:00Z"
+    },
+    "yue-0054": {
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.212,
+      "difficulty": 6.4133,
+      "interval_days": 0,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-21T05:28:24.063000Z",
+      "next_due_at": "2026-12-21T05:38:24.063000Z"
+    },
+    "yue-0034": {
+      "state": "review",
+      "step": null,
+      "stability": 1.2931,
+      "difficulty": 5.112170705601056,
+      "interval_days": 1,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T05:28:44.305000Z",
+      "next_due_at": "2026-12-21T16:00:00Z"
+    },
+    "yue-0043": {
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.212,
+      "difficulty": 6.4133,
+      "interval_days": 0,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-21T05:29:05.222000Z",
+      "next_due_at": "2026-12-21T05:39:05.222000Z"
+    },
+    "yue-0018": {
+      "state": "review",
+      "step": null,
+      "stability": 2.3065,
+      "difficulty": 2.118103970459016,
+      "interval_days": 2,
+      "reviews": 1,
+      "passing_reviews": 1,
+      "lapses": 0,
+      "last_rating": "good",
+      "last_reviewed_at": "2026-12-21T05:29:14.964000Z",
+      "next_due_at": "2026-12-22T16:00:00Z"
     }
   },
   "processed_events": {
@@ -853,6 +905,38 @@
     "41cb427d-3713-43af-8010-07fa0a5b6c4b": {
       "processed_at": "2026-12-21T05:27:47.171530Z",
       "status": "applied"
+    },
+    "b6e199a4-5859-4732-82f7-b4114b04e331": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
+    },
+    "3451bb9e-da7e-4c02-9886-c505e6c4da94": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
+    },
+    "34e1fca1-ec75-444f-ae86-726c201db5cd": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
+    },
+    "60109038-89fd-4617-a959-ff0bafeed297": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
+    },
+    "804fe5b0-fed8-4586-94a0-80293a7d2bb1": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
+    },
+    "8d535cf8-6989-4bdd-8b9d-d0aa7ecab59a": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
+    },
+    "5e408f3c-029c-4476-ac90-84c73441d251": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
+    },
+    "54cbc8c6-874d-4a03-8a56-daf6618e1244": {
+      "processed_at": "2026-12-21T05:29:44.245681Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -934,15 +1018,7 @@
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
-        "card_id": "yue-0017",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
         "card_id": "yue-0027",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
-        "card_id": "yue-0007",
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
@@ -974,15 +1050,7 @@
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
-        "card_id": "yue-0018",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
         "card_id": "yue-0022",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
-        "card_id": "yue-0034",
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
@@ -991,10 +1059,6 @@
       },
       {
         "card_id": "yue-0038",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
-        "card_id": "yue-0043",
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
@@ -1010,16 +1074,20 @@
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
-        "card_id": "yue-0054",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
-        "card_id": "cantonese_listening-discovered-743bcc90a4bc81c9",
-        "available_at": "2026-12-21T05:19:54.679000Z"
-      },
-      {
         "card_id": "yue-0055",
-        "available_at": "2026-12-21T05:20:43.180000Z"
+        "available_at": "2026-12-21T05:38:02.048000Z"
+      },
+      {
+        "card_id": "yue-0017",
+        "available_at": "2026-12-21T05:38:14.630000Z"
+      },
+      {
+        "card_id": "yue-0054",
+        "available_at": "2026-12-21T05:38:24.063000Z"
+      },
+      {
+        "card_id": "yue-0043",
+        "available_at": "2026-12-21T05:39:05.222000Z"
       }
     ]
   },
