@@ -4,17 +4,17 @@
   "title": "Mandarin Vocabulary and Sentences",
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T15:52:52.088974Z",
+  "compiled_at": "2026-12-21T15:53:17.152990Z",
   "state_revision": 505,
   "source_revisions": {
     "hsk": 4834,
-    "mandarin_sentences": 569
+    "mandarin_sentences": 572
   },
   "daily_progress": {
     "total": 106,
     "new": 7,
-    "review": 40,
-    "done": 59
+    "review": 38,
+    "done": 61
   },
   "processed_event_ids": [
     "af793a1c-a1ce-4076-97e2-600b01218160",
@@ -1482,7 +1482,10 @@
     "528ae5ab-58c2-4920-9120-15262ac26d9d",
     "cce389a7-d5bd-4053-b116-b3086f93c507",
     "a987ed4f-3548-4860-84aa-d0b41f43914a",
-    "886c9751-a2bc-490e-9735-8bd596328d4e"
+    "886c9751-a2bc-490e-9735-8bd596328d4e",
+    "0c2a43e6-d03e-4365-a7f4-ee5e952ab611",
+    "4b9aa569-dd2f-415c-9a8e-09b634f76358",
+    "83df3394-c8f3-4321-9350-df36ed7d0b3b"
   ],
   "cards": [
     {
@@ -1694,105 +1697,25 @@
         "notes": "T\u0101 h\u00e1i z\u00e0i xu\u00e9xi\u00e0o xu\u00e9x\u00ed.\n\n\u9084 is an adverb meaning still, indicating that the action of studying is continuing."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
+      "available_at": "2026-12-21T16:01:58.038000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.6075801062519337,
+        "difficulty": 7.394502741279718,
+        "interval_days": 0,
+        "reviews": 2,
         "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:03:03.917000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T15:51:58.038000Z",
+        "next_due_at": "2026-12-21T16:01:58.038000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "8d",
-        "good": "11d",
-        "easy": "19d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0214",
-      "front": {
-        "text": "\u5b78\u6821\u96e2\u6211\u5bb6\u4e0d\u9060\u3002",
-        "speak": {
-          "text": "\u5b78\u6821\u96e2\u6211\u5bb6\u4e0d\u9060\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The school is not far from my home.",
-        "notes": "Xu\u00e9xi\u00e0o l\u00ed w\u01d2 ji\u0101 b\u00f9 yu\u01cen.\n\n\"\u96e2\" is a preposition meaning \"away from,\" indicating spatial separation between the school and the speaker's home."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T11:04:28.300000Z",
-        "next_due_at": "2026-12-20T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "8d",
-        "good": "11d",
-        "easy": "19d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-17-hsk-0311",
-      "front": {
-        "text": "\u4f60\u5e6b\u5fd9\u6211\u3002",
-        "speak": {
-          "text": "\u4f60\u5e6b\u5fd9\u6211\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "You help me.",
-        "notes": "N\u01d0 b\u0101ngm\u00e1ng w\u01d2.\n\n\"\u5e6b\u5fd9\" is a verb meaning \"to help,\" describing the action performed by \"you\" for \"me.\""
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-19T11:58:42.264000Z",
-        "next_due_at": "2026-12-19T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "4d",
-        "good": "7d",
-        "easy": "11d"
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "mandarin_sentences",
       "deck_title": "Mandarin Sentence Practice",
