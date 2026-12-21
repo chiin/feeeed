@@ -4,17 +4,17 @@
   "title": "Cantonese Vocabulary and Listening",
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T07:29:36.608145Z",
+  "compiled_at": "2026-12-21T07:31:16.149002Z",
   "state_revision": 48,
   "source_revisions": {
-    "cantonese_vocab": 120,
+    "cantonese_vocab": 122,
     "cantonese_sentences": 67
   },
   "daily_progress": {
     "total": 74,
-    "new": 1,
+    "new": 0,
     "review": 8,
-    "done": 65
+    "done": 66
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -111,6 +111,8 @@
     "79f0f021-987e-4b25-967e-918b31a55428",
     "24d4352b-4bc3-4a7a-8458-6eddb5f34279",
     "e19960b7-6379-4751-8f2d-1d46d53d62ac",
+    "44a44950-3ae2-43b5-8cba-5c45d16d086a",
+    "bd37f093-88e2-42b6-94a3-c36a9aca363d",
     "32e027c4-ee53-4683-97e8-288c60646f95",
     "05147303-7d8f-481b-bc77-b95a7152742a",
     "6115bd36-bfc0-4e9d-9e28-cb2423324b2d",
@@ -486,62 +488,25 @@
           }
         }
       },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-21T07:38:42.282000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T07:28:42.282000Z",
+        "next_due_at": "2026-12-21T07:38:42.282000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "yue-0010",
-      "entry_type": "term",
-      "front": {
-        "text": "wine",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "j\u00e1u",
-        "notes": "\u9152",
-        "speak": {
-          "text": "\u9152",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4f62\u5514\u98f2\u9152\uff0c\u6de8\u4fc2\u98f2\u8336\u3002",
-          "transliteration": "K\u00e9uih m\u0300h y\u00e1m j\u00e1u, jingh haih y\u00e1m ch\u00e0h.",
-          "translation": "He doesn't drink alcohol; he only drinks tea.",
-          "speak": {
-            "text": "\u4f62\u5514\u98f2\u9152\uff0c\u6de8\u4fc2\u98f2\u8336\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.8867876195204154,
-        "difficulty": 6.402115069296838,
-        "interval_days": 2,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-29T06:06:28.714000Z",
-        "next_due_at": "2026-11-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "17d",
-        "easy": "30d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "cantonese_vocab",
       "deck_title": "Cantonese Vocabulary",
