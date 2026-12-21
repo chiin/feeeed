@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T05:46:45.006120Z",
-  "state_revision": 101,
+  "compiled_at": "2026-12-21T05:47:09.990860Z",
+  "state_revision": 103,
   "daily_progress": {
     "total": 55,
     "new": 6,
-    "review": 14,
-    "done": 35
+    "review": 13,
+    "done": 36
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -88,7 +88,9 @@
     "5e408f3c-029c-4476-ac90-84c73441d251",
     "54cbc8c6-874d-4a03-8a56-daf6618e1244",
     "b6695584-0588-4afa-8b01-ccd4c337f8fd",
-    "a3fe803d-9e30-48c5-8f4a-dd01028d8b76"
+    "a3fe803d-9e30-48c5-8f4a-dd01028d8b76",
+    "115e7e76-bf6e-454b-8972-64de20679d4f",
+    "f63fa770-9c7c-4558-8828-e5a75a95c084"
   ],
   "cards": [
     {
@@ -756,98 +758,6 @@
       }
     },
     {
-      "id": "yue-0055",
-      "entry_type": "term",
-      "front": {
-        "text": "to mend",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "j\u00edng h\u00f3u",
-        "notes": "\u6574\u597d",
-        "speak": {
-          "text": "\u6574\u597d",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u7238\u7238\u5e6b\u6211\u6574\u597d\u5497\u90e8\u624b\u63d0\u96fb\u8a71\u3002",
-          "transliteration": "B\u00e0h b\u0101 b\u014dng ng\u00f3h j\u00edng h\u00f3u j\u00f3 bouh s\u00e1u t\u00e0ih dihn w\u00e1.",
-          "translation": "Dad helped me fix my mobile phone.",
-          "speak": {
-            "text": "\u7238\u7238\u5e6b\u6211\u6574\u597d\u5497\u90e8\u624b\u63d0\u96fb\u8a71\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T05:38:02.048000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.08335671711031604,
-        "difficulty": 8.806304468856837,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-21T05:28:02.048000Z",
-        "next_due_at": "2026-12-21T05:38:02.048000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "yue-0017",
-      "entry_type": "term",
-      "front": {
-        "text": "fortunately",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "h\u00f3u ch\u00f3i",
-        "notes": "\u597d\u5f69",
-        "speak": {
-          "text": "\u597d\u5f69",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u597d\u5f69\u6211\u5e36\u5497\u5098\uff0c\u5514\u6dcb\u6fd5\u3002",
-          "transliteration": "h\u00f3u ch\u00f3i ng\u00f3h daaih jo saan, m\u0300h l\u00e0hm sahp.",
-          "translation": "Fortunately I brought an umbrella, so I didn\u2019t get wet.",
-          "speak": {
-            "text": "\u597d\u5f69\u6211\u5e36\u5497\u5098\uff0c\u5514\u6dcb\u6fd5\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T05:38:14.630000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.16004425698947014,
-        "difficulty": 8.806304468856837,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-21T05:28:14.630000Z",
-        "next_due_at": "2026-12-21T05:38:14.630000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
       "id": "yue-0054",
       "entry_type": "term",
       "front": {
@@ -931,6 +841,52 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-21T05:29:05.222000Z",
         "next_due_at": "2026-12-21T05:39:05.222000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0017",
+      "entry_type": "term",
+      "front": {
+        "text": "fortunately",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "h\u00f3u ch\u00f3i",
+        "notes": "\u597d\u5f69",
+        "speak": {
+          "text": "\u597d\u5f69",
+          "lang": "yue-HK"
+        },
+        "example_sentence": {
+          "text": "\u597d\u5f69\u6211\u5e36\u5497\u5098\uff0c\u5514\u6dcb\u6fd5\u3002",
+          "transliteration": "h\u00f3u ch\u00f3i ng\u00f3h daaih jo saan, m\u0300h l\u00e0hm sahp.",
+          "translation": "Fortunately I brought an umbrella, so I didn\u2019t get wet.",
+          "speak": {
+            "text": "\u597d\u5f69\u6211\u5e36\u5497\u5098\uff0c\u5514\u6dcb\u6fd5\u3002",
+            "lang": "yue-HK"
+          }
+        }
+      },
+      "available_at": "2026-12-21T05:56:36.127000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.06410305644980092,
+        "difficulty": 9.592868765339693,
+        "interval_days": 0,
+        "reviews": 3,
+        "passing_reviews": 0,
+        "lapses": 2,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-21T05:46:36.127000Z",
+        "next_due_at": "2026-12-21T05:56:36.127000Z"
       },
       "schedule_previews": {
         "again": "10m",
