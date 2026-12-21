@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-21",
   "batch_date": "2026-12-21",
-  "compiled_at": "2026-12-21T07:16:55.579744Z",
-  "state_revision": 103,
+  "compiled_at": "2026-12-21T07:17:49.931631Z",
+  "state_revision": 107,
   "daily_progress": {
     "total": 55,
-    "new": 6,
-    "review": 13,
-    "done": 36
+    "new": 5,
+    "review": 10,
+    "done": 40
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -90,7 +90,11 @@
     "b6695584-0588-4afa-8b01-ccd4c337f8fd",
     "a3fe803d-9e30-48c5-8f4a-dd01028d8b76",
     "115e7e76-bf6e-454b-8972-64de20679d4f",
-    "f63fa770-9c7c-4558-8828-e5a75a95c084"
+    "f63fa770-9c7c-4558-8828-e5a75a95c084",
+    "8ba34ed5-008a-4c84-a2fc-d47d01d3f0a0",
+    "12cd0541-4131-4497-b067-deab0ae80e3a",
+    "d0a493b5-ba3c-4e6f-9ae6-8427e5603e78",
+    "42b5b2a5-5732-478e-9038-a5a26651d68e"
   ],
   "cards": [
     {
@@ -588,40 +592,6 @@
       }
     },
     {
-      "id": "yue-0036",
-      "entry_type": "term",
-      "front": {
-        "text": "music",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "y\u0101mngohk",
-        "notes": "\u97f3\u6a02",
-        "speak": {
-          "text": "\u97f3\u6a02",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u6211\u54cb\u4eca\u665a\u807d\u97f3\u6a02\u3002",
-          "transliteration": "Ng\u00f3h deih g\u0101m m\u00e1ahn t\u0113ng y\u0101m ngohk.",
-          "translation": "We're listening to music tonight.",
-          "speak": {
-            "text": "\u6211\u54cb\u4eca\u665a\u807d\u97f3\u6a02\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-20T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0038",
       "entry_type": "term",
       "front": {
@@ -755,144 +725,6 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0054",
-      "entry_type": "term",
-      "front": {
-        "text": "to lend money",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "je ch\u00edn",
-        "notes": "\u501f\u9322",
-        "speak": {
-          "text": "\u501f\u9322",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u963f\u660e\u501f\u9322\u7540\u6211\u4ea4\u5b78\u8cbb\u3002",
-          "transliteration": "A M\u00echng je ch\u00echn b\u00e9i ng\u00f3h g\u0101au hohk fai.",
-          "translation": "Ah Ming lent me money to pay the tuition.",
-          "speak": {
-            "text": "\u963f\u660e\u501f\u9322\u7540\u6211\u4ea4\u5b78\u8cbb\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T05:38:24.063000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-21T05:28:24.063000Z",
-        "next_due_at": "2026-12-21T05:38:24.063000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "yue-0043",
-      "entry_type": "term",
-      "front": {
-        "text": "to marry",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "ga",
-        "notes": "\u5ac1",
-        "speak": {
-          "text": "\u5ac1",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4f62\u4e0b\u500b\u6708\u5ac1\u7540\u500b\u91ab\u751f\u3002",
-          "transliteration": "K\u00e9uih hah go yuht ga b\u00e9i go y\u012b s\u0101ng.",
-          "translation": "She is marrying a doctor next month.",
-          "speak": {
-            "text": "\u4f62\u4e0b\u500b\u6708\u5ac1\u7540\u500b\u91ab\u751f\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T05:39:05.222000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-21T05:29:05.222000Z",
-        "next_due_at": "2026-12-21T05:39:05.222000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "yue-0017",
-      "entry_type": "term",
-      "front": {
-        "text": "fortunately",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "h\u00f3u ch\u00f3i",
-        "notes": "\u597d\u5f69",
-        "speak": {
-          "text": "\u597d\u5f69",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u597d\u5f69\u6211\u5e36\u5497\u5098\uff0c\u5514\u6dcb\u6fd5\u3002",
-          "transliteration": "h\u00f3u ch\u00f3i ng\u00f3h daaih jo saan, m\u0300h l\u00e0hm sahp.",
-          "translation": "Fortunately I brought an umbrella, so I didn\u2019t get wet.",
-          "speak": {
-            "text": "\u597d\u5f69\u6211\u5e36\u5497\u5098\uff0c\u5514\u6dcb\u6fd5\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T05:56:36.127000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.06410305644980092,
-        "difficulty": 9.592868765339693,
-        "interval_days": 0,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 2,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-21T05:46:36.127000Z",
-        "next_due_at": "2026-12-21T05:56:36.127000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     }
   ]

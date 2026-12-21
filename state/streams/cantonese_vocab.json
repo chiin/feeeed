@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 103,
+  "revision": 107,
   "cards": {
     "yue-0001": {
       "state": "review",
@@ -229,17 +229,17 @@
       "next_due_at": "2026-11-28T05:37:44.841000Z"
     },
     "yue-0017": {
-      "state": "relearning",
-      "step": 0,
+      "state": "review",
+      "step": null,
       "stability": 0.06410305644980092,
-      "difficulty": 9.592868765339693,
-      "interval_days": 0,
-      "reviews": 3,
+      "difficulty": 9.714955683413791,
+      "interval_days": 1,
+      "reviews": 4,
       "passing_reviews": 0,
       "lapses": 2,
-      "last_rating": "again",
-      "last_reviewed_at": "2026-12-21T05:46:36.127000Z",
-      "next_due_at": "2026-12-21T05:56:36.127000Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T07:16:42.578000Z",
+      "next_due_at": "2026-12-21T16:00:00Z"
     },
     "yue-0052": {
       "state": "review",
@@ -593,17 +593,17 @@
       "next_due_at": "2026-12-21T16:00:00Z"
     },
     "yue-0054": {
-      "state": "relearning",
-      "step": 0,
+      "state": "review",
+      "step": null,
       "stability": 0.212,
-      "difficulty": 6.4133,
-      "interval_days": 0,
-      "reviews": 1,
+      "difficulty": 7.604209769076838,
+      "interval_days": 1,
+      "reviews": 2,
       "passing_reviews": 0,
       "lapses": 0,
-      "last_rating": "again",
-      "last_reviewed_at": "2026-12-21T05:28:24.063000Z",
-      "next_due_at": "2026-12-21T05:38:24.063000Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T07:16:54.188000Z",
+      "next_due_at": "2026-12-21T16:00:00Z"
     },
     "yue-0034": {
       "state": "review",
@@ -619,17 +619,17 @@
       "next_due_at": "2026-12-21T16:00:00Z"
     },
     "yue-0043": {
-      "state": "relearning",
-      "step": 0,
+      "state": "review",
+      "step": null,
       "stability": 0.212,
-      "difficulty": 6.4133,
-      "interval_days": 0,
-      "reviews": 1,
+      "difficulty": 7.604209769076838,
+      "interval_days": 1,
+      "reviews": 2,
       "passing_reviews": 0,
       "lapses": 0,
-      "last_rating": "again",
-      "last_reviewed_at": "2026-12-21T05:29:05.222000Z",
-      "next_due_at": "2026-12-21T05:39:05.222000Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-21T07:17:01.802000Z",
+      "next_due_at": "2026-12-21T16:00:00Z"
     },
     "yue-0018": {
       "state": "review",
@@ -642,6 +642,19 @@
       "lapses": 0,
       "last_rating": "good",
       "last_reviewed_at": "2026-12-21T05:29:14.964000Z",
+      "next_due_at": "2026-12-22T16:00:00Z"
+    },
+    "yue-0036": {
+      "state": "review",
+      "step": null,
+      "stability": 2.3065,
+      "difficulty": 2.118103970459016,
+      "interval_days": 2,
+      "reviews": 1,
+      "passing_reviews": 1,
+      "lapses": 0,
+      "last_rating": "good",
+      "last_reviewed_at": "2026-12-21T07:17:24.297000Z",
       "next_due_at": "2026-12-22T16:00:00Z"
     }
   },
@@ -953,6 +966,22 @@
     "f63fa770-9c7c-4558-8828-e5a75a95c084": {
       "processed_at": "2026-12-21T05:47:09.990860Z",
       "status": "applied"
+    },
+    "8ba34ed5-008a-4c84-a2fc-d47d01d3f0a0": {
+      "processed_at": "2026-12-21T07:17:49.931631Z",
+      "status": "applied"
+    },
+    "12cd0541-4131-4497-b067-deab0ae80e3a": {
+      "processed_at": "2026-12-21T07:17:49.931631Z",
+      "status": "applied"
+    },
+    "d0a493b5-ba3c-4e6f-9ae6-8427e5603e78": {
+      "processed_at": "2026-12-21T07:17:49.931631Z",
+      "status": "applied"
+    },
+    "42b5b2a5-5732-478e-9038-a5a26651d68e": {
+      "processed_at": "2026-12-21T07:17:49.931631Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -1062,10 +1091,6 @@
         "available_at": "2026-12-20T16:00:00Z"
       },
       {
-        "card_id": "yue-0036",
-        "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
         "card_id": "yue-0038",
         "available_at": "2026-12-20T16:00:00Z"
       },
@@ -1080,18 +1105,6 @@
       {
         "card_id": "yue-0048",
         "available_at": "2026-12-20T16:00:00Z"
-      },
-      {
-        "card_id": "yue-0054",
-        "available_at": "2026-12-21T05:38:24.063000Z"
-      },
-      {
-        "card_id": "yue-0043",
-        "available_at": "2026-12-21T05:39:05.222000Z"
-      },
-      {
-        "card_id": "yue-0017",
-        "available_at": "2026-12-21T05:56:36.127000Z"
       }
     ]
   },
