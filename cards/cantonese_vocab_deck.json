@@ -5,12 +5,12 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T07:53:05.735900Z",
-  "state_revision": 169,
+  "compiled_at": "2026-12-22T07:54:53.869662Z",
+  "state_revision": 171,
   "daily_progress": {
     "total": 56,
-    "new": 12,
-    "review": 14,
+    "new": 11,
+    "review": 15,
     "done": 30
   },
   "processed_event_ids": [
@@ -156,46 +156,11 @@
     "90885e23-0a06-486e-a820-58d77c54d550",
     "2066adab-dd00-4716-98ce-f3787f75cadc",
     "ab4c3ef7-f25c-4ad1-87a3-501a97481eda",
-    "c2ef0d0f-59d5-42eb-b62f-69836f3d651d"
+    "c2ef0d0f-59d5-42eb-b62f-69836f3d651d",
+    "bb8e6751-d443-41ac-9d16-821db4ba257c",
+    "1fc2a5be-bf92-40e4-898b-143258a0bca6"
   ],
   "cards": [
-    {
-      "id": "cantonese_listening-discovered-743bcc90a4bc81c9",
-      "entry_type": "term",
-      "front": {
-        "text": "old friend",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "l\u00f3uh y\u00e1uh",
-        "notes": "\u8001\u53cb\n\nDiscovered in: \u898b\u5230\u8001\u53cb\u6211\u597d\u958b\u5fc3\u3002",
-        "speak": {
-          "text": "\u8001\u53cb",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.08335671711031604,
-        "difficulty": 9.192797649512254,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T05:27:27.999000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
     {
       "id": "yue-0008",
       "entry_type": "term",
@@ -868,31 +833,6 @@
       }
     },
     {
-      "id": "yue-0082",
-      "entry_type": "term",
-      "front": {
-        "text": "relatives",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "ch\u0101nch\u012bk",
-        "notes": "\u89aa\u621a",
-        "speak": {
-          "text": "\u89aa\u621a",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0084",
       "entry_type": "term",
       "front": {
@@ -1095,6 +1035,80 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-22T07:52:14.597000Z",
         "next_due_at": "2026-12-22T08:02:14.597000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0082",
+      "entry_type": "term",
+      "front": {
+        "text": "relatives",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "ch\u0101nch\u012bk",
+        "notes": "\u89aa\u621a",
+        "speak": {
+          "text": "\u89aa\u621a",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-22T08:02:19.556000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-22T07:52:19.556000Z",
+        "next_due_at": "2026-12-22T08:02:19.556000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "cantonese_listening-discovered-743bcc90a4bc81c9",
+      "entry_type": "term",
+      "front": {
+        "text": "old friend",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "l\u00f3uh y\u00e1uh",
+        "notes": "\u8001\u53cb\n\nDiscovered in: \u898b\u5230\u8001\u53cb\u6211\u597d\u958b\u5fc3\u3002",
+        "speak": {
+          "text": "\u8001\u53cb",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-22T08:02:21.972000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.047032908312657926,
+        "difficulty": 9.7199064456675,
+        "interval_days": 0,
+        "reviews": 4,
+        "passing_reviews": 0,
+        "lapses": 2,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-22T07:52:21.972000Z",
+        "next_due_at": "2026-12-22T08:02:21.972000Z"
       },
       "schedule_previews": {
         "again": "10m",
