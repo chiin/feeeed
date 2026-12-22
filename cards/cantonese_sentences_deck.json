@@ -5,13 +5,13 @@
   "front_text_scale": 1.0,
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T07:52:38.447852Z",
-  "state_revision": 85,
+  "compiled_at": "2026-12-22T07:53:05.735900Z",
+  "state_revision": 89,
   "daily_progress": {
     "total": 25,
-    "new": 6,
-    "review": 11,
-    "done": 8
+    "new": 5,
+    "review": 9,
+    "done": 11
   },
   "processed_event_ids": [
     "32e027c4-ee53-4683-97e8-288c60646f95",
@@ -71,7 +71,11 @@
     "a541ce2b-d0ec-46e9-8df2-ab7f7b5a412d",
     "f92eb369-662d-470a-a661-6fe51889ad65",
     "c20ec476-816d-4361-8010-4344f56db255",
-    "5450d7bf-ff5f-4af1-89e0-fafd5d59a19c"
+    "5450d7bf-ff5f-4af1-89e0-fafd5d59a19c",
+    "b3e9736d-8cbe-4016-bc00-0dde4466629b",
+    "9bf293d1-49b1-4557-90b4-335298f50884",
+    "2ac55842-870c-4e10-afef-25e9c4711b3a",
+    "938c672d-dfbc-4674-b14c-2f72b01f0206"
   ],
   "cards": [
     {
@@ -421,31 +425,6 @@
       }
     },
     {
-      "id": "cantonese_listening-2026-11-28-yue-0027",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Do you know the answer to this question?",
-        "notes": "n\u00e9ih j\u012b m\u0300h j\u012b n\u00e9i t\u00e0ih ge h\u01cep?\n\n\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f\n\n\u7b54\u6848 is a noun meaning \u201cthe answer,\u201d functioning as the object of the verb phrase."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "cantonese_listening-2026-11-28-yue-0029",
       "front": {
         "text": "",
@@ -536,93 +515,19 @@
         "notes": "l\u00f3u s\u012b ja\u01cen ng\u00f3h j\u016bng m\u00e0hn s\u00e9 d\u00e1k h\u00f3u.\n\n\u8001\u5e2b\u8b9a\u6211\u4e2d\u6587\u5beb\u5f97\u597d\u3002\n\n\u8b9a is a verb meaning \u201cto praise,\u201d taking the speaker as its object."
       },
       "presentation": "audio_only",
-      "available_at": "2026-12-22T07:43:45.075000Z",
+      "available_at": "2026-12-22T08:01:22.877000Z",
       "scheduler_state": {
         "state": "relearning",
         "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:33:45.075000Z",
-        "next_due_at": "2026-12-22T07:43:45.075000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-28-yue-0034",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u6211\u8b58\u4f62\u597d\u8010\u5497\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I have known him for a long time.",
-        "notes": "ng\u00f3h sh\u00edk k\u00e9uih h\u00f3u n\u014dih j\u00f3.\n\n\u6211\u8b58\u4f62\u597d\u8010\u5497\u3002\n\n\u8b58 is a verb meaning \u201cto know someone,\u201d indicating familiarity with a person."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-22T07:50:21.813000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:40:21.813000Z",
-        "next_due_at": "2026-12-22T07:50:21.813000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-27-yue-0022",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u6211\u5abd\u5abd\u5fd9\uff0c\u6211\u8981\u7167\u9867\u6211\u500b\u5f1f\u5f1f\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My mom is busy, so I have to look after my younger brother.",
-        "notes": "ng\u00f3h m\u00e0h m\u00e0 m\u00e0hng, ng\u00f3h y\u0101u j\u0101u gu ng\u00f3h go daih d\u00e1i.\n\n\u6211\u5abd\u5abd\u5fd9\uff0c\u6211\u8981\u7167\u9867\u6211\u500b\u5f1f\u5f1f\u3002\n\n\u7167\u9867 means \u201cto look after / care for\u201d and is a transitive verb taking \u201c\u6211\u500b\u5f1f\u5f1f\u201d as its object."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-22T07:51:05.791000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.3753949287873252,
-        "difficulty": 8.378632117467106,
+        "stability": 0.08335671711031604,
+        "difficulty": 8.806304468856837,
         "interval_days": 0,
         "reviews": 2,
         "passing_reviews": 0,
         "lapses": 1,
         "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:41:05.791000Z",
-        "next_due_at": "2026-12-22T07:51:05.791000Z"
+        "last_reviewed_at": "2026-12-22T07:51:22.877000Z",
+        "next_due_at": "2026-12-22T08:01:22.877000Z"
       },
       "schedule_previews": {
         "again": "10m",
