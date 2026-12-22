@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T09:35:54.680785Z",
-  "state_revision": 642,
+  "compiled_at": "2026-12-22T09:36:19.665489Z",
+  "state_revision": 646,
   "daily_progress": {
     "total": 21,
-    "new": 10,
-    "review": 7,
-    "done": 4
+    "new": 8,
+    "review": 5,
+    "done": 8
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -558,83 +558,13 @@
     "b8fa102a-e26f-4314-9a0a-b5e583c6dd64",
     "8bf4c6e0-dc91-4ed8-9c7c-bb94d652228e",
     "c639da9a-34a3-49ef-a4bc-6b94418e93fe",
-    "056738ba-33ba-453c-a77f-9c0407ac3ebc"
+    "056738ba-33ba-453c-a77f-9c0407ac3ebc",
+    "49763c24-8eb6-4799-b4f7-2d9d792eb233",
+    "7a87c33e-98bc-49a4-8bd3-bd7e00bb6240",
+    "c6297749-1f26-4d34-a32f-da1923f09bee",
+    "967fce62-8fd8-4b8e-8336-249a72d34b02"
   ],
   "cards": [
-    {
-      "id": "slovak_reading-2026-09-21-slovak-0047",
-      "front": {
-        "text": "Vid\u00edm die\u0165a pred kaviar\u0148ou.",
-        "speak": {
-          "text": "Vid\u00edm die\u0165a pred kaviar\u0148ou.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I see a child in front of the cafe.",
-        "notes": "[\u02c8d\u026aec\u0250]\n\nThe noun \"die\u0165a\" (child) is a neuter noun in the accusative singular, which is identical to the nominative singular. It functions as the direct object of the verb \"vid\u00edm\" (I see)."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 41.54835804065549,
-        "difficulty": 2.111214235785395,
-        "interval_days": 42,
-        "reviews": 2,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-10T14:23:04.618000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "105d",
-        "good": "147d",
-        "easy": "240d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0155",
-      "front": {
-        "text": "M\u00e1me obed o dvan\u00e1stej.",
-        "speak": {
-          "text": "M\u00e1me obed o dvan\u00e1stej.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We have lunch at twelve o'clock.",
-        "notes": "/\u02c8\u0254.b\u025bd/\n\nMasculine noun meaning lunch; here in the accusative singular as the direct object of m\u00e1me."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.219217274379578,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T11:08:24.587000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
-      }
-    },
     {
       "id": "slovak_reading-2026-12-17-slovak-0305",
       "front": {
@@ -821,31 +751,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-18-slovak-0395",
-      "front": {
-        "text": "ide sem",
-        "speak": {
-          "text": "ide sem",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "he is coming here",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-18-slovak-0396",
       "front": {
         "text": "Zajtra idem do Bratislavy.",
@@ -884,31 +789,6 @@
       "back": {
         "text": "The train is slowly approaching Bratislava.",
         "notes": "[\u0261\u02c8bracisla\u028b\u025b]\n\n'k' is a preposition governing the dative case; 'Bratislave' is the dative singular of 'Bratislava'; the phrase expresses direction toward the city \u2014 the train is heading toward Bratislava."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0398",
-      "front": {
-        "text": "Kolegy\u0148a bola v\u010dera v Bratislave.",
-        "speak": {
-          "text": "Kolegy\u0148a bola v\u010dera v Bratislave.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My colleague was in Bratislava yesterday.",
-        "notes": "[v \u02c8bracisla\u028b\u025b]\n\n'v' is a preposition governing the locative case; 'Bratislave' is the locative singular of 'Bratislava'; the phrase expresses static location \u2014 'in Bratislava'."
       },
       "presentation": "text_reading",
       "available_at": "2026-12-21T16:00:00Z",
