@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 147,
+  "revision": 148,
   "cards": {
     "yue-0001": {
       "state": "review",
@@ -257,15 +257,15 @@
     "yue-0027": {
       "state": "review",
       "step": null,
-      "stability": 0.15917283321220752,
-      "difficulty": 9.192797649512254,
+      "stability": 0.5131621587345874,
+      "difficulty": 9.44936983341354,
       "interval_days": 1,
-      "reviews": 3,
+      "reviews": 4,
       "passing_reviews": 0,
       "lapses": 1,
       "last_rating": "hard",
-      "last_reviewed_at": "2026-12-21T07:34:28.496000Z",
-      "next_due_at": "2026-12-21T16:00:00Z"
+      "last_reviewed_at": "2026-12-22T07:39:59.614000Z",
+      "next_due_at": "2026-12-22T16:00:00Z"
     },
     "yue-0029": {
       "state": "review",
@@ -1333,6 +1333,10 @@
     "bcbccf3f-e7e0-486b-990d-75634f1fd593": {
       "processed_at": "2026-12-22T07:34:47.123969Z",
       "status": "applied"
+    },
+    "c4040ac9-3f3b-4787-a76f-4bc5060c0f10": {
+      "processed_at": "2026-12-22T07:40:55.966438Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -1424,10 +1428,6 @@
       },
       {
         "card_id": "yue-0022",
-        "available_at": "2026-12-21T16:00:00Z"
-      },
-      {
-        "card_id": "yue-0027",
         "available_at": "2026-12-21T16:00:00Z"
       },
       {
