@@ -13,9 +13,12 @@
             background: #1c1c1e;
             color: #fff;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
+            align-items: center;
             min-height: 100vh;
         }
+        .undo-rating { width: 100%; max-width: 480px; margin-bottom: 12px; text-align: right; }
+        .undo-rating .btn { width: auto; margin: 0; padding: 8px 12px; font-size: .85rem; }
         .screen { display: none; width: 100%; max-width: 480px; text-align: center; }
         .screen.active { display: block; }
         .header {
@@ -206,6 +209,10 @@
     </style>
 </head>
 <body>
+    <div id="undoRating" class="undo-rating" hidden>
+        <button type="button" class="btn btn-secondary" onclick="undoLastRating(this.dataset.eventId)" title="Undo within 10 seconds, before the rating can sync">Undo last rating</button>
+    </div>
+
     <div id="loadingScreen" class="screen active">
         <div class="loader"></div>
         <p class="muted">Loading deck session...</p>
@@ -305,7 +312,7 @@
         </div>
     </div>
 
-    <script src="reviewer_state.js?v=9"></script>
-    <script src="reviewer_app.js?v=13"></script>
+    <script src="reviewer_state.js?v=10"></script>
+    <script src="reviewer_app.js?v=14"></script>
 </body>
 </html>

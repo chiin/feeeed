@@ -19,7 +19,17 @@
             max-width: 760px;
             margin: 0 auto;
         }
+        header { display: flex; justify-content: space-between; align-items: center; }
         h1 { margin: 0; font-size: 2rem; }
+        .refresh-button {
+            padding: 8px 12px;
+            border: 1px solid #3a3a3c;
+            border-radius: 10px;
+            background: #2c2c2e;
+            color: #fff;
+            font-size: .85rem;
+            cursor: pointer;
+        }
         .intro { margin: 8px 0 32px; color: #8e8e93; line-height: 1.5; }
         section { display: none; margin-top: 30px; }
         h2 { margin-bottom: 12px; font-size: 1.15rem; color: #d1d1d6; }
@@ -86,8 +96,11 @@
 </head>
 <body>
     <main>
-        <h1>Feeeed</h1>
-        <p class="intro">Choose a study program, flashcard deck, PDF reader, or current book.</p>
+        <header>
+            <h1>Feeeed</h1>
+            <button type="button" class="refresh-button" onclick="window.location.reload()">Refresh</button>
+        </header>
+        <p class="intro">Choose a study program, PDF reader, or current book.</p>
 
         <div id="status" class="status">Loading...</div>
 
@@ -104,11 +117,6 @@
         <section id="bookSection">
             <h2>Current books</h2>
             <div id="bookLinks" class="link-list"></div>
-        </section>
-
-        <section id="deckSection">
-            <h2>Flashcard decks</h2>
-            <div id="deckLinks" class="link-list"></div>
         </section>
 
         <noscript>
@@ -263,15 +271,6 @@
                         `cards/${id}_program.json`,
                         "anki"
                     ));
-                const deckLinks = streams
-                    .filter(([, stream]) => stream.type === "anki_deck")
-                    .map(([id, stream]) => createLink(
-                        `reviewer.html?deck=${encodeURIComponent(id)}`,
-                        stream.feed_title || id,
-                        `${stream.new_cards_per_day || 0} new cards per day`,
-                        `cards/${id}_deck.json`,
-                        "anki"
-                    ));
                 const pdfLinks = streams
                     .filter(([, stream]) => stream.type === "pdf_folder")
                     .map(([id, stream]) => createLink(
@@ -293,7 +292,6 @@
 
                 const count = [
                     populateSection("programSection", "programLinks", programLinks),
-                    populateSection("deckSection", "deckLinks", deckLinks),
                     populateSection("pdfSection", "pdfLinks", pdfLinks),
                     populateSection("bookSection", "bookLinks", bookLinks)
                 ].reduce((total, value) => total + value, 0);

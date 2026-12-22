@@ -12,11 +12,14 @@ const programId = programParam && programParam.toUpperCase() !== "NONE"
 const sessionId = programId ? `program:${programId}` : deckId;
 const ratingNames = { 1: "again", 2: "hard", 3: "good", 4: "easy" };
 const SYNC_POLL_MS = 60 * 1000;
+const RATING_UNDO_MS = 10 * 1000;
+let snapshotCards = [];
 let cards = [];
 let candidates = [];
 let outbox = null;
 let candidateOutbox = null;
 let waitTimer = null;
+let undoTimer = null;
 let syncInFlight = false;
 let candidateSyncInFlight = false;
 let syncFailed = false;
@@ -107,7 +110,8 @@ async function loadDeck() {
             data.title || programId || deckId;
         outbox.acknowledge(data.processed_event_ids);
         syncFailed = false;
-        cards = ReviewerState.reconcileCards(data.cards, outbox.events());
+        snapshotCards = data.cards;
+        cards = ReviewerState.reconcileCards(snapshotCards, outbox.events());
         if (programId) await loadCandidates();
         renderNextCard();
         updateSyncUi();
@@ -342,11 +346,11 @@ function decideCandidate(action) {
     flushCandidateSync();
 }
 
-function showAnswer() {
+function showAnswer(playBackAudio = true) {
     document.getElementById("answerBox").style.display = "block";
     document.getElementById("showBtn").style.display = "none";
     document.getElementById("gradeGrid").style.display = "grid";
-    if (cards[0].back.audio) playAudio("backAudio");
+    if (playBackAudio && cards[0].back.audio) playAudio("backAudio");
 }
 
 function playAudio(elementId) {
@@ -406,7 +410,7 @@ function createEventId() {
 }
 
 function gradeCard(grade) {
-    const card = cards.shift();
+    const card = cards[0];
     const rating = ratingNames[grade];
     const reviewedAt = new Date().toISOString();
     outbox.enqueue(
@@ -416,9 +420,11 @@ function gradeCard(grade) {
             rating,
             reviewedAt,
             createEventId()
-        )
+        ),
+        RATING_UNDO_MS
     );
 
+    cards.shift();
     if (rating === "again") {
         cards.push({
             ...card,
@@ -428,6 +434,35 @@ function gradeCard(grade) {
         });
     }
     renderNextCard();
+    updateSyncUi();
+}
+
+function updateUndoUi() {
+    clearTimeout(undoTimer);
+    const latest = outbox.latestUndoable();
+    const controls = document.getElementById("undoRating");
+    controls.hidden = !latest;
+    if (latest) {
+        controls.querySelector("button").dataset.eventId = latest.event.event_id;
+        undoTimer = setTimeout(updateUndoUi, latest.send_after - Date.now());
+    }
+}
+
+function undoLastRating(eventId) {
+    const latest = outbox.latestUndoable();
+    if (!latest || !outbox.cancelDeferred(eventId)) {
+        updateSyncUi();
+        return;
+    }
+    cards = ReviewerState.reconcileCards(snapshotCards, outbox.events());
+    const { card_id, deck_id } = latest.event;
+    const restoredIndex = cards.findIndex(card =>
+        card.id === card_id && (card.deck_id || deckId) === deck_id
+    );
+    const restored = restoredIndex >= 0 && availableTime(cards[restoredIndex]) <= Date.now();
+    if (restored) cards.unshift(cards.splice(restoredIndex, 1)[0]);
+    renderNextCard();
+    if (restored) showAnswer(false);
     updateSyncUi();
 }
 
@@ -449,6 +484,7 @@ function savePATFromModal() {
 
 function updateSyncUi() {
     if (!outbox) return;
+    updateUndoUi();
     const pendingCount = outbox.pendingCount()
         + (candidateOutbox ? candidateOutbox.pendingCount() : 0);
     const unattempted = outbox.hasUnattempted()
@@ -662,7 +698,7 @@ function syncWithGitHub() {
 }
 
 document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "hidden") {
+    if (outbox && document.visibilityState === "hidden") {
         flushPendingSync();
         if (programId) flushCandidateSync();
     }

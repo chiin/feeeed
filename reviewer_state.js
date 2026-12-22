@@ -50,8 +50,10 @@
         }
 
         mergeStored() {
+            // Deferred entries may be canceled by another tab; storage is authoritative for them.
             const merged = new Map(
-                this.records.map(record => [record.event.event_id, record])
+                this.records.filter(record => !record.send_after)
+                    .map(record => [record.event.event_id, record])
             );
             parseStoredArray(this.storage, this.key).forEach(record => {
                 const existing = merged.get(record.event.event_id);
@@ -80,12 +82,30 @@
             return this.records.some(record => !record.last_attempt_at);
         }
 
-        enqueue(event) {
+        enqueue(event, delayMs = 0) {
             this.mergeStored();
             if (!this.records.some(record => record.event.event_id === event.event_id)) {
-                this.records.push({ event, last_attempt_at: null });
+                const record = { event, last_attempt_at: null };
+                if (delayMs > 0) record.send_after = this.now() + delayMs;
+                this.records.push(record);
                 this.save();
             }
+        }
+
+        latestUndoable() {
+            this.mergeStored();
+            const latest = this.records[this.records.length - 1];
+            return latest?.send_after > this.now() && !latest.last_attempt_at
+                ? latest
+                : null;
+        }
+
+        cancelDeferred(eventId) {
+            const latest = this.latestUndoable();
+            if (!latest || latest.event.event_id !== eventId) return false;
+            this.records.pop();
+            this.save();
+            return true;
         }
 
         acknowledge(eventIds) {
@@ -102,16 +122,20 @@
 
         retryable(force = false) {
             this.mergeStored();
-            const shouldSend = force || this.records.some(record =>
+            const now = this.now();
+            const ready = this.records.filter(record =>
+                !record.send_after || record.send_after <= now
+            );
+            const shouldSend = force || ready.some(record =>
                 !record.last_attempt_at
-                || Date.parse(record.last_attempt_at) <= this.now() -
+                || Date.parse(record.last_attempt_at) <= now -
                     this.retryDelaysMs[Math.min(
                         Math.max(0, Number(record.attempt_count || 1) - 1),
                         this.retryDelaysMs.length - 1
                     )]
             );
             return shouldSend
-                ? this.records.map(record => record.event)
+                ? ready.map(record => record.event)
                 : [];
         }
 
