@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T08:10:46.161829Z",
-  "state_revision": 174,
+  "compiled_at": "2026-12-22T08:11:32.552784Z",
+  "state_revision": 180,
   "daily_progress": {
     "total": 56,
-    "new": 10,
-    "review": 13,
-    "done": 33
+    "new": 9,
+    "review": 9,
+    "done": 38
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -161,7 +161,13 @@
     "1fc2a5be-bf92-40e4-898b-143258a0bca6",
     "ae3ccfe8-bb8f-4153-a397-933347f3385f",
     "8cbc8170-a4d2-4ee4-a37d-00da8f1cdb9e",
-    "78f6ac16-7139-489c-9b9e-77212cf5c59c"
+    "78f6ac16-7139-489c-9b9e-77212cf5c59c",
+    "f92202a1-73d2-46af-8654-5c6d0e093714",
+    "f9f557d6-acb7-4d56-9b79-9f30c5652be2",
+    "d5e38c99-ba9c-4d51-a004-11eb190c21aa",
+    "594b01e3-7999-4a07-9d8c-09bb3871a1ec",
+    "b09bfd9a-55dc-4951-ae79-9418a9117c02",
+    "1a22c996-3655-4280-a14c-68b7351ce12b"
   ],
   "cards": [
     {
@@ -735,31 +741,6 @@
       }
     },
     {
-      "id": "yue-0086",
-      "entry_type": "term",
-      "front": {
-        "text": "a piano",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "gongk\u00e0hm (go) \u00b7 classifier: \u500b",
-        "notes": "\u92fc\u7434",
-        "speak": {
-          "text": "\u92fc\u7434",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0087",
       "entry_type": "term",
       "front": {
@@ -810,43 +791,6 @@
       }
     },
     {
-      "id": "yue-0070",
-      "entry_type": "term",
-      "front": {
-        "text": "children",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "j\u00e1il\u00e9ui",
-        "notes": "\u4ed4\u5973",
-        "speak": {
-          "text": "\u4ed4\u5973",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-22T08:00:59.171000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.03485140985964798,
-        "difficulty": 9.592868765339693,
-        "interval_days": 0,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 2,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:50:59.171000Z",
-        "next_due_at": "2026-12-22T08:00:59.171000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
       "id": "yue-0073",
       "entry_type": "term",
       "front": {
@@ -862,130 +806,19 @@
           "lang": "yue-HK"
         }
       },
-      "available_at": "2026-12-22T08:02:05.174000Z",
+      "available_at": "2026-12-22T08:19:46.506000Z",
       "scheduler_state": {
         "state": "relearning",
         "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
+        "stability": 0.08335671711031604,
+        "difficulty": 8.806304468856837,
         "interval_days": 0,
-        "reviews": 1,
+        "reviews": 2,
         "passing_reviews": 0,
-        "lapses": 0,
+        "lapses": 1,
         "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:52:05.174000Z",
-        "next_due_at": "2026-12-22T08:02:05.174000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "yue-0081",
-      "entry_type": "term",
-      "front": {
-        "text": "sports car",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "p\u00e1auch\u0113 (ga) \u00b7 classifier: \u67b6",
-        "notes": "\u8dd1\u8eca",
-        "speak": {
-          "text": "\u8dd1\u8eca",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-22T08:02:14.597000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:52:14.597000Z",
-        "next_due_at": "2026-12-22T08:02:14.597000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "yue-0082",
-      "entry_type": "term",
-      "front": {
-        "text": "relatives",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "ch\u0101nch\u012bk",
-        "notes": "\u89aa\u621a",
-        "speak": {
-          "text": "\u89aa\u621a",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-22T08:02:19.556000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:52:19.556000Z",
-        "next_due_at": "2026-12-22T08:02:19.556000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "cantonese_listening-discovered-743bcc90a4bc81c9",
-      "entry_type": "term",
-      "front": {
-        "text": "old friend",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "l\u00f3uh y\u00e1uh",
-        "notes": "\u8001\u53cb\n\nDiscovered in: \u898b\u5230\u8001\u53cb\u6211\u597d\u958b\u5fc3\u3002",
-        "speak": {
-          "text": "\u8001\u53cb",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-22T08:02:21.972000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.047032908312657926,
-        "difficulty": 9.7199064456675,
-        "interval_days": 0,
-        "reviews": 4,
-        "passing_reviews": 0,
-        "lapses": 2,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:52:21.972000Z",
-        "next_due_at": "2026-12-22T08:02:21.972000Z"
+        "last_reviewed_at": "2026-12-22T08:09:46.506000Z",
+        "next_due_at": "2026-12-22T08:19:46.506000Z"
       },
       "schedule_previews": {
         "again": "10m",
