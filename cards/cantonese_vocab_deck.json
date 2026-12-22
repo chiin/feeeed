@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T13:39:01.327821Z",
-  "state_revision": 189,
+  "compiled_at": "2026-12-22T13:39:27.438798Z",
+  "state_revision": 191,
   "daily_progress": {
     "total": 56,
-    "new": 5,
-    "review": 5,
-    "done": 46
+    "new": 4,
+    "review": 4,
+    "done": 48
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -176,7 +176,9 @@
     "8f5cc95f-f020-4a94-ba4f-d6ae916250ef",
     "bfbf8da6-3a36-4b5b-b337-a0c0c7c2e006",
     "f84e5e24-f93b-4051-900e-15aeb316a862",
-    "8da4434d-7642-490a-b2bf-c5fec77e4fb2"
+    "8da4434d-7642-490a-b2bf-c5fec77e4fb2",
+    "3db9ed79-3cee-4de0-bcc8-222c5401575d",
+    "68443288-829e-4864-a8bf-2169a1ba369c"
   ],
   "cards": [
     {
@@ -318,52 +320,6 @@
       }
     },
     {
-      "id": "yue-0050",
-      "entry_type": "term",
-      "front": {
-        "text": "weather",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "t\u012bnhei",
-        "notes": "\u5929\u6c23",
-        "speak": {
-          "text": "\u5929\u6c23",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4eca\u65e5\u5929\u6c23\u5481\u71b1\uff0c\u4e0d\u5982\u7559\u55ba\u5c4b\u4f01\u5566\u3002",
-          "transliteration": "G\u0101m yaht t\u012bn hei gam yiht, b\u0101t y\u00f9h l\u00e0uh h\u00e1i \u016bk k\u00e9i l\u0101.",
-          "translation": "The weather is so hot today; let's just stay home.",
-          "speak": {
-            "text": "\u4eca\u65e5\u5929\u6c23\u5481\u71b1\uff0c\u4e0d\u5982\u7559\u55ba\u5c4b\u4f01\u5566\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T03:18:13.002000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "5d",
-        "easy": "7d"
-      }
-    },
-    {
       "id": "yue-0058",
       "entry_type": "term",
       "front": {
@@ -478,31 +434,6 @@
         "notes": "\u8173",
         "speak": {
           "text": "\u8173",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0080",
-      "entry_type": "term",
-      "front": {
-        "text": "airport",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "g\u0113ich\u00e8uhng",
-        "notes": "\u6a5f\u5834",
-        "speak": {
-          "text": "\u6a5f\u5834",
           "lang": "yue-HK"
         }
       },
