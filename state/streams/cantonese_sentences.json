@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 73,
+  "revision": 76,
   "cards": {
     "cantonese_listening-2026-11-26-yue-0013": {
       "state": "review",
@@ -140,28 +140,28 @@
     "cantonese_listening-2026-11-26-yue-0010": {
       "state": "review",
       "step": null,
-      "stability": 0.212,
-      "difficulty": 7.604209769076838,
+      "stability": 1.4519388312378145,
+      "difficulty": 7.5918339286046,
       "interval_days": 1,
-      "reviews": 2,
-      "passing_reviews": 0,
+      "reviews": 3,
+      "passing_reviews": 1,
       "lapses": 0,
-      "last_rating": "hard",
-      "last_reviewed_at": "2026-12-21T05:10:01.869000Z",
-      "next_due_at": "2026-12-21T16:00:00Z"
+      "last_rating": "good",
+      "last_reviewed_at": "2026-12-22T07:18:00.111000Z",
+      "next_due_at": "2026-12-22T16:00:00Z"
     },
     "cantonese_listening-2026-11-27-yue-0020": {
       "state": "review",
       "step": null,
-      "stability": 0.08335671711031604,
-      "difficulty": 9.192797649512254,
+      "stability": 0.5204636937985304,
+      "difficulty": 9.17883322115958,
       "interval_days": 1,
-      "reviews": 3,
-      "passing_reviews": 0,
+      "reviews": 4,
+      "passing_reviews": 1,
       "lapses": 1,
-      "last_rating": "hard",
-      "last_reviewed_at": "2026-12-21T05:27:44.099000Z",
-      "next_due_at": "2026-12-21T16:00:00Z"
+      "last_rating": "good",
+      "last_reviewed_at": "2026-12-22T07:18:09.202000Z",
+      "next_due_at": "2026-12-22T16:00:00Z"
     },
     "cantonese_listening-2026-11-27-yue-0021": {
       "state": "review",
@@ -253,6 +253,19 @@
       "last_rating": "hard",
       "last_reviewed_at": "2026-12-21T07:34:48.533000Z",
       "next_due_at": "2026-12-21T16:00:00Z"
+    },
+    "cantonese_listening-2026-11-28-yue-0030": {
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.212,
+      "difficulty": 6.4133,
+      "interval_days": 0,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-22T07:17:54.698000Z",
+      "next_due_at": "2026-12-22T07:27:54.698000Z"
     }
   },
   "processed_events": {
@@ -439,6 +452,18 @@
     "c100fa04-af94-49a9-a92f-d881aff3b7d7": {
       "processed_at": "2026-12-21T07:45:19.697608Z",
       "status": "applied"
+    },
+    "6c1560bc-6f3a-40f3-a38b-cd2ae5f48af4": {
+      "processed_at": "2026-12-22T07:19:06.933344Z",
+      "status": "applied"
+    },
+    "264d0df0-29d6-4317-8a47-c4db488c2d2b": {
+      "processed_at": "2026-12-22T07:19:06.933344Z",
+      "status": "applied"
+    },
+    "13e408d5-f01a-4856-8bfc-a9e004c21ab8": {
+      "processed_at": "2026-12-22T07:19:06.933344Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -490,10 +515,6 @@
         "available_at": "2026-12-21T16:00:00Z"
       },
       {
-        "card_id": "cantonese_listening-2026-11-26-yue-0010",
-        "available_at": "2026-12-21T16:00:00Z"
-      },
-      {
         "card_id": "cantonese_listening-2026-11-26-yue-0013",
         "available_at": "2026-12-21T16:00:00Z"
       },
@@ -515,10 +536,6 @@
       },
       {
         "card_id": "cantonese_listening-2026-11-27-yue-0019",
-        "available_at": "2026-12-21T16:00:00Z"
-      },
-      {
-        "card_id": "cantonese_listening-2026-11-27-yue-0020",
         "available_at": "2026-12-21T16:00:00Z"
       },
       {
@@ -554,10 +571,6 @@
         "available_at": "2026-12-21T16:00:00Z"
       },
       {
-        "card_id": "cantonese_listening-2026-11-28-yue-0030",
-        "available_at": "2026-12-21T16:00:00Z"
-      },
-      {
         "card_id": "cantonese_listening-2026-11-28-yue-0031",
         "available_at": "2026-12-21T16:00:00Z"
       },
@@ -572,6 +585,10 @@
       {
         "card_id": "cantonese_listening-2026-11-28-yue-0034",
         "available_at": "2026-12-21T16:00:00Z"
+      },
+      {
+        "card_id": "cantonese_listening-2026-11-28-yue-0030",
+        "available_at": "2026-12-22T07:27:54.698000Z"
       }
     ]
   },
