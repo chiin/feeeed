@@ -4,17 +4,17 @@
   "title": "Mandarin Vocabulary and Sentences",
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T09:08:37.284466Z",
+  "compiled_at": "2026-12-22T09:09:01.567043Z",
   "state_revision": 516,
   "source_revisions": {
     "hsk": 4893,
-    "mandarin_sentences": 591
+    "mandarin_sentences": 595
   },
   "daily_progress": {
     "total": 78,
     "new": 0,
-    "review": 44,
-    "done": 34
+    "review": 40,
+    "done": 38
   },
   "processed_event_ids": [
     "1b38fc7e-6830-42cf-ad7c-cfc835356974",
@@ -1503,7 +1503,11 @@
     "8b41823f-a6b4-4bdc-8101-9ba503ddc48a",
     "78b6a56b-3e97-4d28-973d-f3344b5cb6d2",
     "bd808c2d-d261-4070-87d4-d6880a962cdf",
-    "c1e442ba-0c0f-4cf6-8e38-8ca351e3f915"
+    "c1e442ba-0c0f-4cf6-8e38-8ca351e3f915",
+    "ddc3a0dc-4a68-40cb-a3be-b08a6eaa8c86",
+    "535eb515-4e63-4872-a810-c64bec57ef50",
+    "363f7e0e-1f8a-4996-a839-7677ac27acfa",
+    "3111e85b-f765-4f4b-98da-7ad83d3616b3"
   ],
   "cards": [
     {
@@ -1560,166 +1564,6 @@
       "deck_id": "hsk",
       "deck_title": "HSK Vocabulary",
       "front_text_scale": 2.0
-    },
-    {
-      "id": "mandarin_reading-2026-12-16-hsk-0149",
-      "front": {
-        "text": "\u6211\u73fe\u5728\u4f4f\u5728\u5317\u4eac\u3002",
-        "speak": {
-          "text": "\u6211\u73fe\u5728\u4f4f\u5728\u5317\u4eac\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I currently live in Beijing.",
-        "notes": "W\u01d2 xi\u00e0nz\u00e0i zh\u00f9 z\u00e0i B\u011bij\u012bng.\n\n\u5317\u4eac is a proper noun meaning Beijing, used here as the place of residence after \u5728."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T11:37:19.392000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-20-hsk-0270",
-      "front": {
-        "text": "\u6211\u5011\u73fe\u5728\u4f11\u606f\u3002",
-        "speak": {
-          "text": "\u6211\u5011\u73fe\u5728\u4f11\u606f\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We are resting now.",
-        "notes": "W\u01d2men xi\u00e0nz\u00e0i xi\u016bxi.\n\n\u4f11\u606f is a verb meaning \u201cto rest.\u201d It functions as the main predicate, with \u6211\u5011 as the subject and \u73fe\u5728 as the time adverbial."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:02:59.852000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-21T15:52:59.852000Z",
-        "next_due_at": "2026-12-21T16:02:59.852000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-20-hsk-0239",
-      "front": {
-        "text": "\u6211\u7684\u8eab\u9ad4\u5f88\u597d\u3002",
-        "speak": {
-          "text": "\u6211\u7684\u8eab\u9ad4\u5f88\u597d\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My health is very good.",
-        "notes": "W\u01d2 de sh\u0113nt\u01d0 h\u011bn h\u01ceo.\n\n\u8eab\u9ad4 is a noun meaning \u201cbody\u201d or \u201chealth.\u201d It serves as the subject of the predicate \u5f88\u597d and is modified by \u6211\u7684."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T11:32:30.205000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "mandarin_reading-2026-12-19-hsk-0185",
-      "front": {
-        "text": "\u9019\u5bb6\u98ef\u5e97\u7684\u623f\u9593\u975e\u5e38\u8cb4\uff0c\u6211\u5011\u6c92\u6709\u9322\u4f4f\u3002",
-        "speak": {
-          "text": "\u9019\u5bb6\u98ef\u5e97\u7684\u623f\u9593\u975e\u5e38\u8cb4\uff0c\u6211\u5011\u6c92\u6709\u9322\u4f4f\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The rooms at this hotel are very expensive, and we don't have the money to stay there.",
-        "notes": "Zh\u00e8 ji\u0101 f\u00e0ndi\u00e0n de f\u00e1ngji\u0101n f\u0113ich\u00e1ng gu\u00ec, w\u01d2men m\u00e9iy\u01d2u qi\u00e1n zh\u00f9.\n\n\u8cb4 (gu\u00ec) is a stative adjective meaning 'expensive' or 'costly'. In this sentence it functions as the predicate describing \u623f\u9593 (rooms), preceded by the degree adverb \u975e\u5e38 (very). Mandarin stative adjectives like \u8cb4 directly follow degree adverbs without a copula such as \u662f, so \u975e\u5e38\u8cb4 literally reads 'very expensive' and asserts the high price of the rooms."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T11:28:35.492000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
-      },
-      "deck_id": "mandarin_sentences",
-      "deck_title": "Mandarin Sentence Practice",
-      "front_text_scale": 1.5
     },
     {
       "id": "hsk-0540",
