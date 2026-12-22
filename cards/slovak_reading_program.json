@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T09:39:34.683896Z",
-  "state_revision": 521,
+  "compiled_at": "2026-12-22T09:40:36.409730Z",
+  "state_revision": 522,
   "source_revisions": {
     "slovak_vocab": 1619,
-    "slovak_sentences": 655
+    "slovak_sentences": 659
   },
   "daily_progress": {
     "total": 68,
-    "new": 7,
-    "review": 13,
-    "done": 48
+    "new": 3,
+    "review": 15,
+    "done": 50
   },
   "processed_event_ids": [
     "78ccaf11-b6c5-48f9-a13e-947436dec13e",
@@ -1574,7 +1574,11 @@
     "47202d16-3539-4db2-9931-2738dd34974e",
     "300ce009-8608-474f-bdb4-2024c80d83fb",
     "171d6d46-3322-459c-84f9-d59941d0772e",
-    "c061c8ed-b6d6-4898-9dc3-66df012141da"
+    "c061c8ed-b6d6-4898-9dc3-66df012141da",
+    "8258df2a-818d-4994-a084-ad3af9cca47f",
+    "98dea253-dada-456d-ba5c-f30c39a2445f",
+    "ffaea6be-40f8-405c-8978-e987cf2fa3a6",
+    "46f05bd6-cced-4faa-9653-9751847d2265"
   ],
   "cards": [
     {
@@ -1898,34 +1902,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-12-18-slovak-0400",
-      "front": {
-        "text": "Idem do kni\u017enice, preto\u017ee potrebujem knihu.",
-        "speak": {
-          "text": "Idem do kni\u017enice, preto\u017ee potrebujem knihu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I'm going to the library because I need a book.",
-        "notes": "[d\u0254\u02d0 \u02c8k\u0272i\u0292\u0272it\u0361s\u025b]\n\n'do' governs the genitive case; 'kni\u017enice' is the genitive singular of 'kni\u017enica' ('library'); the phrase expresses motion into a destination \u2014 'to (into) the library'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak-0464",
       "entry_type": "term",
       "front": {
@@ -2030,13 +2006,25 @@
         "notes": "[\u0261\u02c8bracisla\u028b\u025b]\n\n'k' is a preposition governing the dative case; 'Bratislave' is the dative singular of 'Bratislava'; the phrase expresses direction toward the city \u2014 the train is heading toward Bratislava."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-22T09:49:37.851000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-22T09:39:37.851000Z",
+        "next_due_at": "2026-12-22T09:49:37.851000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
@@ -2058,13 +2046,25 @@
         "notes": "[za \u02c8bracisla\u028bou\u032f]\n\n'za' with the instrumental case expresses position; 'Bratislavou' is the instrumental singular of 'Bratislava'; the phrase means 'beyond (on the far side of) Bratislava', locating the village past the city."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-22T09:49:42.362000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-22T09:39:42.362000Z",
+        "next_due_at": "2026-12-22T09:49:42.362000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
@@ -2193,34 +2193,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0396",
-      "front": {
-        "text": "Zajtra idem do Bratislavy.",
-        "speak": {
-          "text": "Zajtra idem do Bratislavy.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Tomorrow I'm going to Bratislava.",
-        "notes": "[d\u0254\u02d0 \u02c8bracisla\u028bi]\n\n'do' is a preposition governing the genitive case; 'Bratislavy' is the genitive singular of 'Bratislava'; the phrase expresses motion into a destination \u2014 'to (into) Bratislava'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0429",
