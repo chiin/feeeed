@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-22",
   "batch_date": "2026-12-22",
-  "compiled_at": "2026-12-22T07:33:48.450136Z",
-  "state_revision": 137,
+  "compiled_at": "2026-12-22T07:34:12.870772Z",
+  "state_revision": 145,
   "daily_progress": {
     "total": 56,
-    "new": 24,
-    "review": 25,
-    "done": 7
+    "new": 21,
+    "review": 22,
+    "done": 13
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -123,7 +123,15 @@
     "1785d781-740e-4715-8c55-08f5b5e2f0ad",
     "70c48f87-bae2-43e3-a317-cf0aa7b05b13",
     "3a4ce9ee-715f-4a08-b0d4-9dbbaefac09b",
-    "f8976e48-fc3a-4edf-bf7c-7931a73a0775"
+    "f8976e48-fc3a-4edf-bf7c-7931a73a0775",
+    "f5eef245-b6f5-4198-b613-5874c7f377f2",
+    "9451a766-1b07-44da-9771-e0ca228605e1",
+    "98812f12-15d8-4d06-b289-733b8306b5bc",
+    "346850c6-29b4-474a-98f9-51d1ef4d31de",
+    "6cc4a0d1-d1e2-4a6e-bc1e-a69f5a629b5f",
+    "00163191-a1b7-4aba-afea-05f7f82f1c18",
+    "bcd2caba-76dd-4e31-a018-6e84a16b1019",
+    "ba0d0640-def8-4e8d-b31f-2c02ae62f765"
   ],
   "cards": [
     {
@@ -510,7 +518,7 @@
         "again": "10m",
         "hard": "1d",
         "good": "1d",
-        "easy": "1d"
+        "easy": "2d"
       }
     },
     {
@@ -550,52 +558,6 @@
         "lapses": 0,
         "last_rating": "hard",
         "last_reviewed_at": "2026-12-21T05:28:44.305000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "5d",
-        "easy": "7d"
-      }
-    },
-    {
-      "id": "yue-0038",
-      "entry_type": "term",
-      "front": {
-        "text": "the boss",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "l\u00f3uhb\u00e1an",
-        "notes": "\u8001\u95c6",
-        "speak": {
-          "text": "\u8001\u95c6",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u8001\u95c6\u4eca\u65e5\u8fd4\u5497\u516c\u53f8\u3002",
-          "transliteration": "L\u00f3uh b\u00e1an g\u0101m yaht f\u0101an j\u00f3 g\u016bng s\u012b.",
-          "translation": "The boss went back to the company today.",
-          "speak": {
-            "text": "\u8001\u95c6\u4eca\u65e5\u8fd4\u5497\u516c\u53f8\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T07:20:48.170000Z",
         "next_due_at": "2026-12-21T16:00:00Z"
       },
       "schedule_previews": {
@@ -925,52 +887,6 @@
         "hard": "3d",
         "good": "5d",
         "easy": "7d"
-      }
-    },
-    {
-      "id": "yue-0053",
-      "entry_type": "term",
-      "front": {
-        "text": "hungry",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "t\u00f3uh ngoh",
-        "notes": "\u809a\u9913",
-        "speak": {
-          "text": "\u809a\u9913",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u6211\u800c\u5bb6\u597d\u809a\u9913\uff0c\u60f3\u98df\u7897\u9eb5\u3002",
-          "transliteration": "Ng\u00f3h y\u00ech g\u0101 h\u00f3u t\u00f3uh ngoh, s\u00e9ung sihk w\u00fan mihn.",
-          "translation": "I'm very hungry now; I want to eat a bowl of noodles.",
-          "speak": {
-            "text": "\u6211\u800c\u5bb6\u597d\u809a\u9913\uff0c\u60f3\u98df\u7897\u9eb5\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T04:04:38.945000Z",
-        "next_due_at": "2026-12-21T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "3d"
       }
     },
     {
@@ -1316,40 +1232,6 @@
       }
     },
     {
-      "id": "yue-0068",
-      "entry_type": "term",
-      "front": {
-        "text": "property",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "mahtyihp",
-        "notes": "\u7269\u696d",
-        "speak": {
-          "text": "\u7269\u696d",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u4f62\u8cb7\u5497\u500b\u65b0\u7269\u696d\u3002",
-          "transliteration": "K\u00e9uih m\u00e1aih j\u00f3 go s\u0101n mahtyihp.",
-          "translation": "He bought a new property.",
-          "speak": {
-            "text": "\u4f62\u8cb7\u5497\u500b\u65b0\u7269\u696d\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0069",
       "entry_type": "term",
       "front": {
@@ -1372,31 +1254,6 @@
             "text": "\u5462\u500b\u624b\u888b\u503c\u4e09\u5343\u868a\u3002",
             "lang": "yue-HK"
           }
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0071",
-      "entry_type": "term",
-      "front": {
-        "text": "a nose",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "beih (go) \u00b7 classifier: \u500b",
-        "notes": "\u9f3b",
-        "speak": {
-          "text": "\u9f3b",
-          "lang": "yue-HK"
         }
       },
       "available_at": "2026-12-21T16:00:00Z",
@@ -1496,31 +1353,6 @@
         "notes": "\u8173",
         "speak": {
           "text": "\u8173",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-21T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0077",
-      "entry_type": "term",
-      "front": {
-        "text": "temperature",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "heiw\u0101n",
-        "notes": "\u6c23\u6eab",
-        "speak": {
-          "text": "\u6c23\u6eab",
           "lang": "yue-HK"
         }
       },
@@ -1784,98 +1616,6 @@
       }
     },
     {
-      "id": "yue-0016",
-      "entry_type": "term",
-      "front": {
-        "text": "new",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "s\u0101n",
-        "notes": "\u65b0",
-        "speak": {
-          "text": "\u65b0",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u6211\u8cb7\u5497\u65b0\u886b\uff0c\u597d\u975a\u558e\u3002",
-          "transliteration": "ng\u00f3h j\u00e1uh jo s\u0101n s\u0101m, h\u00f3u leng wo.",
-          "translation": "I bought a new shirt; it\u2019s really pretty.",
-          "speak": {
-            "text": "\u6211\u8cb7\u5497\u65b0\u886b\uff0c\u597d\u975a\u558e\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-22T07:29:06.595000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.3753949287873252,
-        "difficulty": 8.378632117467106,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:19:06.595000Z",
-        "next_due_at": "2026-12-22T07:29:06.595000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "yue-0060",
-      "entry_type": "term",
-      "front": {
-        "text": "health",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "gihnh\u014dng",
-        "notes": "\u5065\u5eb7",
-        "speak": {
-          "text": "\u5065\u5eb7",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u505a\u904b\u52d5\u5c0d\u5065\u5eb7\u597d\u91cd\u8981\u3002",
-          "transliteration": "Jouh wahnduhng deui gihn h\u014dng h\u00f3 juhng yiu.",
-          "translation": "Doing exercise is very important for health.",
-          "speak": {
-            "text": "\u505a\u904b\u52d5\u5c0d\u5065\u5eb7\u597d\u91cd\u8981\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-22T07:29:35.797000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:19:35.797000Z",
-        "next_due_at": "2026-12-22T07:29:35.797000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
       "id": "yue-0070",
       "entry_type": "term",
       "front": {
@@ -1891,7 +1631,44 @@
           "lang": "yue-HK"
         }
       },
-      "available_at": "2026-12-22T07:29:41.128000Z",
+      "available_at": "2026-12-22T07:42:42.774000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.08335671711031604,
+        "difficulty": 8.806304468856837,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-22T07:32:42.774000Z",
+        "next_due_at": "2026-12-22T07:42:42.774000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0077",
+      "entry_type": "term",
+      "front": {
+        "text": "temperature",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "heiw\u0101n",
+        "notes": "\u6c23\u6eab",
+        "speak": {
+          "text": "\u6c23\u6eab",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-22T07:42:53.682000Z",
       "scheduler_state": {
         "state": "relearning",
         "step": 0,
@@ -1902,8 +1679,8 @@
         "passing_reviews": 0,
         "lapses": 0,
         "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T07:19:41.128000Z",
-        "next_due_at": "2026-12-22T07:29:41.128000Z"
+        "last_reviewed_at": "2026-12-22T07:32:53.682000Z",
+        "next_due_at": "2026-12-22T07:42:53.682000Z"
       },
       "schedule_previews": {
         "again": "10m",
