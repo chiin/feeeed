@@ -1,7 +1,7 @@
 {
   "pdf_schema_version": 4,
   "strategy": "random_without_replacement",
-  "revision": 555,
+  "revision": 556,
   "completed_ids": [
     "article_001_Introduction.pdf",
     "article_002_The_evolution_of_politics.pdf",
@@ -341,7 +341,9 @@
       "2026-12-24T14:00:00Z"
     ],
     "processed_reminder_slots": [
-      "2026-12-24T00:00:00Z"
+      "2026-12-24T00:00:00Z",
+      "2026-12-24T03:00:00Z",
+      "2026-12-24T04:00:00Z"
     ]
   },
   "next_release_at": "2026-12-24T16:00:00Z",
@@ -424,6 +426,22 @@
       "pdf_id": "article_057_Republic.pdf",
       "title": "Article 057 Republic",
       "published_at": "2026-12-24T00:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "politics-pdf-reminder-20261224T030000Z",
+      "batch_date": "2026-12-24",
+      "pdf_id": "article_057_Republic.pdf",
+      "title": "Article 057 Republic",
+      "published_at": "2026-12-24T03:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "politics-pdf-reminder-20261224T040000Z",
+      "batch_date": "2026-12-24",
+      "pdf_id": "article_057_Republic.pdf",
+      "title": "Article 057 Republic",
+      "published_at": "2026-12-24T04:00:00Z",
       "remaining": 10
     }
   ]
