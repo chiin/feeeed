@@ -1,7 +1,7 @@
 {
   "pdf_schema_version": 4,
   "strategy": "sequential",
-  "revision": 610,
+  "revision": 611,
   "completed_ids": [
     "article_004_Scarcity.pdf",
     "article_005_Utility.pdf",
@@ -604,7 +604,10 @@
       "2026-12-27T12:00:00Z",
       "2026-12-27T14:00:00Z"
     ],
-    "processed_reminder_slots": []
+    "processed_reminder_slots": [
+      "2026-12-27T00:00:00Z",
+      "2026-12-27T01:00:00Z"
+    ]
   },
   "next_release_at": "2026-12-27T16:00:00Z",
   "feed_reminders": [
@@ -670,6 +673,22 @@
       "pdf_id": "article_061_Tobins_Q.pdf",
       "title": "Article 061 Tobins Q",
       "published_at": "2026-12-26T11:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "economics-pdf-reminder-20261227T000000Z",
+      "batch_date": "2026-12-27",
+      "pdf_id": "article_061_Tobins_Q.pdf",
+      "title": "Article 061 Tobins Q",
+      "published_at": "2026-12-27T00:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "economics-pdf-reminder-20261227T010000Z",
+      "batch_date": "2026-12-27",
+      "pdf_id": "article_061_Tobins_Q.pdf",
+      "title": "Article 061 Tobins Q",
+      "published_at": "2026-12-27T01:00:00Z",
       "remaining": 10
     }
   ]
