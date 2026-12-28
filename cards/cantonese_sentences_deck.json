@@ -5,13 +5,13 @@
   "front_text_scale": 1.0,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T06:34:58.752887Z",
-  "state_revision": 125,
+  "compiled_at": "2026-12-28T06:35:27.509578Z",
+  "state_revision": 129,
   "daily_progress": {
     "total": 38,
-    "new": 6,
+    "new": 5,
     "review": 15,
-    "done": 17
+    "done": 18
   },
   "processed_event_ids": [
     "32e027c4-ee53-4683-97e8-288c60646f95",
@@ -105,7 +105,11 @@
     "a34df0fe-a061-4c22-a123-d4a072436bbf",
     "f5d723c8-cdbe-494a-b4c8-db952a36af33",
     "fec06c3b-a371-4bbd-882a-7f0368463ebe",
-    "3008772a-3026-401c-a916-d55aa38cedd4"
+    "3008772a-3026-401c-a916-d55aa38cedd4",
+    "d98ba87f-d1c2-4caf-9935-b1414329c816",
+    "3d2b50d5-1cbd-479c-a680-d94857d977f7",
+    "e893717c-c7dd-48ec-bba6-273027f91c91",
+    "a7f09345-fd86-421c-9e94-fc63c50299ea"
   ],
   "cards": [
     {
@@ -211,43 +215,6 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-22T13:38:05.375000Z",
         "next_due_at": "2026-12-22T13:48:05.375000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-26-yue-0004",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u4f62\u7d42\u65bc\u51fa\u8072\u7b54\u6211\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "He finally spoke up to answer me.",
-        "notes": "K\u00e9uih j\u016bng y\u016b ch\u0113ut s\u0113ng daap ng\u00f3h.\n\n\u4f62\u7d42\u65bc\u51fa\u8072\u7b54\u6211\u3002\n\n\u51fa\u8072 is a verb phrase meaning \u201cto speak up/say\u201d and is followed by \u7b54\u6211."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.07891902527429616,
-        "difficulty": 9.7199064456675,
-        "interval_days": 0,
-        "reviews": 4,
-        "passing_reviews": 0,
-        "lapses": 2,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T13:38:07.926000Z",
-        "next_due_at": "2026-12-22T13:48:07.926000Z"
       },
       "schedule_previews": {
         "again": "10m",
@@ -476,43 +443,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "1d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-28-yue-0030",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u6211\u8ad7\u4e0b\u5148\u8b1b\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Let me think before I speak.",
-        "notes": "ng\u00f3h l\u00e1hm h\u0101h s\u012bn g\u00f3ng.\n\n\u6211\u8ad7\u4e0b\u5148\u8b1b\u3002\n\n\u8ad7 is a verb meaning \u201cto think,\u201d followed by the aspect particle \u4e0b and then \u5148 (\u201cbefore\u201d)."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T07:32:32.951000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
       }
     },
     {
@@ -752,6 +682,43 @@
       }
     },
     {
+      "id": "cantonese_listening-2026-11-28-yue-0030",
+      "front": {
+        "text": "",
+        "speak": {
+          "text": "\u6211\u8ad7\u4e0b\u5148\u8b1b\u3002",
+          "lang": "yue-HK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Let me think before I speak.",
+        "notes": "ng\u00f3h l\u00e1hm h\u0101h s\u012bn g\u00f3ng.\n\n\u6211\u8ad7\u4e0b\u5148\u8b1b\u3002\n\n\u8ad7 is a verb meaning \u201cto think,\u201d followed by the aspect particle \u4e0b and then \u5148 (\u201cbefore\u201d)."
+      },
+      "presentation": "audio_only",
+      "available_at": "2026-12-28T06:43:39.967000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.12870215902674995,
+        "difficulty": 9.197748411765964,
+        "interval_days": 0,
+        "reviews": 3,
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T06:33:39.967000Z",
+        "next_due_at": "2026-12-28T06:43:39.967000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
       "id": "cantonese_listening-2026-11-29-yue-0043",
       "front": {
         "text": "",
@@ -767,44 +734,56 @@
         "notes": "K\u00e9uih hah go yuht ga b\u00e9i go y\u012b s\u0101ng.\n\n\u4f62\u4e0b\u500b\u6708\u5ac1\u7540\u500b\u91ab\u751f\u3002\n\n\u5ac1 is a verb meaning 'to marry' used of a woman; it is the main verb before \u7540\u500b\u91ab\u751f."
       },
       "presentation": "audio_only",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-28T06:44:09.770000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T06:34:09.770000Z",
+        "next_due_at": "2026-12-28T06:44:09.770000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       }
     },
     {
-      "id": "cantonese_listening-2026-11-28-yue-0027",
+      "id": "cantonese_listening-2026-11-26-yue-0004",
       "front": {
         "text": "",
         "speak": {
-          "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
+          "text": "\u4f62\u7d42\u65bc\u51fa\u8072\u7b54\u6211\u3002",
           "lang": "yue-HK"
         },
         "audio": null,
         "image": null
       },
       "back": {
-        "text": "Do you know the answer to this question?",
-        "notes": "n\u00e9ih j\u012b m\u0300h j\u012b n\u00e9i t\u00e0ih ge h\u01cep?\n\n\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f\n\n\u7b54\u6848 is a noun meaning \u201cthe answer,\u201d functioning as the object of the verb phrase."
+        "text": "He finally spoke up to answer me.",
+        "notes": "K\u00e9uih j\u016bng y\u016b ch\u0113ut s\u0113ng daap ng\u00f3h.\n\n\u4f62\u7d42\u65bc\u51fa\u8072\u7b54\u6211\u3002\n\n\u51fa\u8072 is a verb phrase meaning \u201cto speak up/say\u201d and is followed by \u7b54\u6211."
       },
       "presentation": "audio_only",
-      "available_at": "2026-12-28T06:25:22.058000Z",
+      "available_at": "2026-12-28T06:44:25.183000Z",
       "scheduler_state": {
         "state": "relearning",
         "step": 0,
-        "stability": 0.4660882011323159,
-        "difficulty": 8.378632117467106,
+        "stability": 0.05667936502867963,
+        "difficulty": 9.893163522623913,
         "interval_days": 0,
-        "reviews": 2,
+        "reviews": 5,
         "passing_reviews": 0,
-        "lapses": 1,
+        "lapses": 3,
         "last_rating": "again",
-        "last_reviewed_at": "2026-12-28T06:15:22.058000Z",
-        "next_due_at": "2026-12-28T06:25:22.058000Z"
+        "last_reviewed_at": "2026-12-28T06:34:25.183000Z",
+        "next_due_at": "2026-12-28T06:44:25.183000Z"
       },
       "schedule_previews": {
         "again": "10m",
