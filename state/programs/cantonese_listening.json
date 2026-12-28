@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 61,
+  "revision": 62,
   "vocabulary": {
     "yue-0001": {
       "status": "sentence_reinforcement",
@@ -185,9 +185,10 @@
     },
     "yue-0035": {
       "status": "sentence_reinforcement",
-      "sentence_pass_count": 0,
+      "sentence_pass_count": 1,
       "introduced_at": "2026-11-28T05:22:47.125703Z",
-      "introduction_strategy": "vocabulary_first"
+      "introduction_strategy": "vocabulary_first",
+      "last_sentence_pass_at": "2026-12-28T05:59:11.080000Z"
     },
     "cantonese_listening-discovered-2e64af47a70c7582": {
       "status": "sentence_complete",
@@ -735,6 +736,14 @@
     },
     "542a6b38-9a0f-4525-ba37-1f6be539c511": {
       "processed_at": "2026-12-28T05:52:53.616210Z",
+      "status": "applied"
+    },
+    "88d5bd89-a51e-49de-9d45-38ba8ab7498e": {
+      "processed_at": "2026-12-28T06:00:25.188709Z",
+      "status": "applied"
+    },
+    "efd861c7-63cd-453d-91e8-b00feadb541b": {
+      "processed_at": "2026-12-28T06:00:25.188709Z",
       "status": "applied"
     }
   },
