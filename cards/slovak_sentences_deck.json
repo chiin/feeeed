@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T08:37:20.705050Z",
-  "state_revision": 680,
+  "compiled_at": "2026-12-28T08:37:46.523186Z",
+  "state_revision": 682,
   "daily_progress": {
     "total": 46,
     "new": 7,
-    "review": 32,
-    "done": 7
+    "review": 30,
+    "done": 9
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -590,7 +590,9 @@
     "976bfb40-c595-4b29-b372-8dfaf242ee49",
     "76bd3bfc-effb-4acc-88c7-f676499fb835",
     "59b9c47c-c103-4d90-8d0c-c9ae98fefa83",
-    "b56ad4a4-dddd-4b6c-b91e-f3513b1ffd6d"
+    "b56ad4a4-dddd-4b6c-b91e-f3513b1ffd6d",
+    "ea032380-0b87-458e-b4cc-28a87c193f31",
+    "45125d4b-2e7b-4499-b3b2-c6882db41ec8"
   ],
   "cards": [
     {
@@ -853,43 +855,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-17-slovak-0416",
-      "front": {
-        "text": "Chcem \u010derven\u00e9 v\u00edno.",
-        "speak": {
-          "text": "Chcem \u010derven\u00e9 v\u00edno.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want red wine.",
-        "notes": "/\u02c8vi\u02d0n\u0254/\n\nv\u00edno: neuter noun, accusative singular (identical to nominative), meaning 'wine'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 6.7404595108297,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T09:38:29.653000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "8d",
-        "easy": "13d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-17-slovak-0417",
       "front": {
         "text": "Deti maj\u00fa radi zmrzlinu.",
@@ -1146,43 +1111,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "1d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0400",
-      "front": {
-        "text": "Idem do kni\u017enice, preto\u017ee potrebujem knihu.",
-        "speak": {
-          "text": "Idem do kni\u017enice, preto\u017ee potrebujem knihu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I'm going to the library because I need a book.",
-        "notes": "[d\u0254\u02d0 \u02c8k\u0272i\u0292\u0272it\u0361s\u025b]\n\n'do' governs the genitive case; 'kni\u017enice' is the genitive singular of 'kni\u017enica' ('library'); the phrase expresses motion into a destination \u2014 'to (into) the library'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T09:39:28.421000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "7d",
-        "good": "10d",
-        "easy": "18d"
       }
     },
     {
