@@ -2744,17 +2744,17 @@
       "next_due_at": "2026-12-28T16:00:00Z"
     },
     "hsk-0245": {
-      "state": "review",
-      "step": null,
-      "stability": 46.26477545970963,
-      "difficulty": 7.574553976979144,
-      "interval_days": 46,
-      "reviews": 6,
+      "state": "relearning",
+      "step": 0,
+      "stability": 2.730208594313538,
+      "difficulty": 9.18800075456284,
+      "interval_days": 0,
+      "reviews": 7,
       "passing_reviews": 4,
-      "lapses": 0,
-      "last_rating": "hard",
-      "last_reviewed_at": "2026-11-09T09:08:30.496000Z",
-      "next_due_at": "2026-12-24T16:00:00Z"
+      "lapses": 1,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-28T13:54:03.246000Z",
+      "next_due_at": "2026-12-28T14:04:03.246000Z"
     },
     "hsk-0215": {
       "state": "review",
@@ -6997,15 +6997,15 @@
     "hsk-0570": {
       "state": "review",
       "step": null,
-      "stability": 1.2104286377715445,
-      "difficulty": 9.937632725988234,
-      "interval_days": 1,
-      "reviews": 18,
+      "stability": 2.2294495995274137,
+      "difficulty": 9.943826066492859,
+      "interval_days": 2,
+      "reviews": 19,
       "passing_reviews": 7,
       "lapses": 5,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-22T09:14:28.377000Z",
-      "next_due_at": "2026-12-22T16:00:00Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-28T13:54:08.150000Z",
+      "next_due_at": "2026-12-29T16:00:00Z"
     },
     "hsk-0543": {
       "state": "review",
@@ -7790,15 +7790,15 @@
     "hsk-0590": {
       "state": "review",
       "step": null,
-      "stability": 11.781160975912362,
-      "difficulty": 9.322039138755311,
-      "interval_days": 12,
-      "reviews": 10,
+      "stability": 16.084175933032036,
+      "difficulty": 9.535166356626478,
+      "interval_days": 16,
+      "reviews": 11,
       "passing_reviews": 7,
       "lapses": 2,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-16T08:16:39.864000Z",
-      "next_due_at": "2026-12-27T16:00:00Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-28T13:54:05.346000Z",
+      "next_due_at": "2027-01-12T16:00:00Z"
     },
     "hsk-0599": {
       "state": "review",
@@ -7846,20 +7846,8 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 4990,
+  "revision": 4993,
   "processed_events": {
-    "8df8f5c8-1640-43dc-85d2-3b48b9ea2826": {
-      "processed_at": "2026-11-27T11:22:52.410139Z",
-      "status": "applied"
-    },
-    "22f6e603-c61a-4f32-a051-a6f1b9e8d39c": {
-      "processed_at": "2026-11-27T11:22:52.410139Z",
-      "status": "applied"
-    },
-    "c6131c43-ec17-43b7-8acf-57a2c66d6172": {
-      "processed_at": "2026-11-27T11:22:52.410139Z",
-      "status": "applied"
-    },
     "cd4f6ecf-5a25-466b-b143-3a06ef3df2f8": {
       "processed_at": "2026-11-27T11:22:52.410139Z",
       "status": "applied"
@@ -11847,6 +11835,18 @@
     "fa37fe87-c4c8-4721-b208-155404e2e1d3": {
       "processed_at": "2026-12-28T13:54:40.751586Z",
       "status": "applied"
+    },
+    "3fd9abbd-2bf7-46e6-9167-712509e97ee6": {
+      "processed_at": "2026-12-28T13:55:11.419856Z",
+      "status": "applied"
+    },
+    "579e2638-03fc-426c-be6f-93dadf847955": {
+      "processed_at": "2026-12-28T13:55:11.419856Z",
+      "status": "applied"
+    },
+    "d2b7367d-dbbe-487e-aae1-d606a95eabf5": {
+      "processed_at": "2026-12-28T13:55:11.419856Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -12177,10 +12177,6 @@
         "available_at": "2026-12-27T16:00:00Z"
       },
       {
-        "card_id": "hsk-0570",
-        "available_at": "2026-12-27T16:00:00Z"
-      },
-      {
         "card_id": "hsk-0575",
         "available_at": "2026-12-27T16:00:00Z"
       },
@@ -12278,10 +12274,6 @@
       },
       {
         "card_id": "hsk-0578",
-        "available_at": "2026-12-27T16:00:00Z"
-      },
-      {
-        "card_id": "hsk-0245",
         "available_at": "2026-12-27T16:00:00Z"
       },
       {
@@ -12465,8 +12457,8 @@
         "available_at": "2026-12-27T16:00:00Z"
       },
       {
-        "card_id": "hsk-0590",
-        "available_at": "2026-12-27T16:00:00Z"
+        "card_id": "hsk-0245",
+        "available_at": "2026-12-28T14:04:03.246000Z"
       }
     ]
   },
