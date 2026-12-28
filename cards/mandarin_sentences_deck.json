@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T14:13:29.237720Z",
-  "state_revision": 626,
+  "compiled_at": "2026-12-28T14:14:05.133604Z",
+  "state_revision": 628,
   "daily_progress": {
     "total": 28,
-    "new": 1,
+    "new": 0,
     "review": 8,
-    "done": 19
+    "done": 20
   },
   "processed_event_ids": [
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
@@ -529,7 +529,9 @@
     "6ea4b9a8-8783-47d1-98b9-106827fca0af",
     "962cfb92-34fc-4155-a360-609f8047717e",
     "e7a1c44b-d499-4296-b958-8dbbc556e77c",
-    "8e0bb642-b9db-4959-aa33-25ed542cf6b0"
+    "8e0bb642-b9db-4959-aa33-25ed542cf6b0",
+    "62b1c36f-dabf-4ca8-b85e-ca3c324522c5",
+    "9081e73d-ac1e-4385-8786-ae0099d07643"
   ],
   "cards": [
     {
@@ -718,43 +720,6 @@
       }
     },
     {
-      "id": "mandarin_reading-2026-12-20-hsk-0239",
-      "front": {
-        "text": "\u6211\u7684\u8eab\u9ad4\u5f88\u597d\u3002",
-        "speak": {
-          "text": "\u6211\u7684\u8eab\u9ad4\u5f88\u597d\u3002",
-          "lang": "zh-CN"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My health is very good.",
-        "notes": "W\u01d2 de sh\u0113nt\u01d0 h\u011bn h\u01ceo.\n\n\u8eab\u9ad4 is a noun meaning \u201cbody\u201d or \u201chealth.\u201d It serves as the subject of the predicate \u5f88\u597d and is modified by \u6211\u7684."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 6.7404595108297,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T09:07:51.363000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "8d",
-        "easy": "14d"
-      }
-    },
-    {
       "id": "mandarin_reading-2026-12-07-hsk-0169",
       "front": {
         "text": "\u4ed6\u8aaa\u5f97\u5f88\u597d\u3002",
@@ -844,13 +809,25 @@
         "notes": "W\u01d2men zh\u00e8 g\u00e8 yu\u00e8 q\u00f9 le s\u0101n c\u00ec y\u012byu\u00e0n.\n\n\u6b21 is a measure word used to express frequency. It follows the number \u4e09 to indicate that the action of going to the hospital happened three times."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-28T14:23:12.904000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T14:13:12.904000Z",
+        "next_due_at": "2026-12-28T14:23:12.904000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       }
     }
   ]

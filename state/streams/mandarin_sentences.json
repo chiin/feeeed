@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 626,
+  "revision": 628,
   "cards": {
     "mandarin_reading-2026-09-06-hsk-0158": {
       "state": "review",
@@ -1830,15 +1830,15 @@
     "mandarin_reading-2026-12-20-hsk-0239": {
       "state": "review",
       "step": null,
-      "stability": 1.2931,
-      "difficulty": 6.7404595108297,
-      "interval_days": 1,
-      "reviews": 2,
-      "passing_reviews": 0,
+      "stability": 8.259780423182493,
+      "difficulty": 6.728947420615708,
+      "interval_days": 8,
+      "reviews": 3,
+      "passing_reviews": 1,
       "lapses": 0,
-      "last_rating": "hard",
-      "last_reviewed_at": "2026-12-22T09:07:51.363000Z",
-      "next_due_at": "2026-12-22T16:00:00Z"
+      "last_rating": "good",
+      "last_reviewed_at": "2026-12-28T14:13:18.154000Z",
+      "next_due_at": "2027-01-04T16:00:00Z"
     },
     "mandarin_reading-2026-12-16-hsk-0149": {
       "state": "review",
@@ -1969,6 +1969,19 @@
       "last_rating": "good",
       "last_reviewed_at": "2026-12-28T13:55:37.677000Z",
       "next_due_at": "2027-01-16T16:00:00Z"
+    },
+    "mandarin_reading-2026-12-22-hsk-0163": {
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.212,
+      "difficulty": 6.4133,
+      "interval_days": 0,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-28T14:13:12.904000Z",
+      "next_due_at": "2026-12-28T14:23:12.904000Z"
     }
   },
   "processed_events": {
@@ -4035,6 +4048,14 @@
     "8e0bb642-b9db-4959-aa33-25ed542cf6b0": {
       "processed_at": "2026-12-28T14:10:29.476201Z",
       "status": "applied"
+    },
+    "62b1c36f-dabf-4ca8-b85e-ca3c324522c5": {
+      "processed_at": "2026-12-28T14:14:05.133604Z",
+      "status": "applied"
+    },
+    "9081e73d-ac1e-4385-8786-ae0099d07643": {
+      "processed_at": "2026-12-28T14:14:05.133604Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -4093,10 +4114,6 @@
         "available_at": "2026-12-27T16:00:00Z"
       },
       {
-        "card_id": "mandarin_reading-2026-12-20-hsk-0239",
-        "available_at": "2026-12-27T16:00:00Z"
-      },
-      {
         "card_id": "mandarin_reading-2026-12-07-hsk-0169",
         "available_at": "2026-12-27T16:00:00Z"
       },
@@ -4106,7 +4123,7 @@
       },
       {
         "card_id": "mandarin_reading-2026-12-22-hsk-0163",
-        "available_at": "2026-12-27T16:00:00Z"
+        "available_at": "2026-12-28T14:23:12.904000Z"
       }
     ]
   },
