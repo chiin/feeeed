@@ -5,17 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T08:36:38.263761Z",
-  "state_revision": 1660,
+  "compiled_at": "2026-12-28T08:37:20.705050Z",
+  "state_revision": 1662,
   "daily_progress": {
     "total": 106,
     "new": 14,
-    "review": 73,
-    "done": 19
+    "review": 71,
+    "done": 21
   },
   "processed_event_ids": [
-    "a3f6db32-4819-498d-a3cd-5d7a84b96b41",
-    "06a9eb52-a9eb-47b4-9adf-115311b28e41",
     "26acc564-8714-4980-9b67-c571f433c6e8",
     "77d0716b-f754-44eb-bd74-2d6b796710ec",
     "e1047bc2-739a-4d00-8d1d-7fa6f411779e",
@@ -1013,7 +1011,9 @@
     "2e3d3b22-29a5-48b2-8fe1-42ff3268d029",
     "38d50f4e-8921-4f74-a138-f54dacdd1f86",
     "37aab180-ca73-4af6-9277-c16060e7df48",
-    "4966d063-504d-4a41-8c6d-e95ee5c769fd"
+    "4966d063-504d-4a41-8c6d-e95ee5c769fd",
+    "082fa8af-d303-4fb4-90f1-d323a03ca191",
+    "93830238-3ea3-4898-aa7b-fab1e26db5c5"
   ],
   "cards": [
     {
@@ -2764,43 +2764,6 @@
       }
     },
     {
-      "id": "slovak-0174",
-      "entry_type": "term",
-      "front": {
-        "text": "vediet'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "vediet'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to know",
-        "notes": null
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 30.21776095967271,
-        "difficulty": 5.0924129865849395,
-        "interval_days": 30,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-26T03:06:07.281000Z",
-        "next_due_at": "2026-12-25T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "64d",
-        "good": "87d",
-        "easy": "137d"
-      }
-    },
-    {
       "id": "slovak-0182",
       "entry_type": "sentence",
       "front": {
@@ -2939,43 +2902,6 @@
         "lapses": 0,
         "last_rating": "hard",
         "last_reviewed_at": "2026-12-21T10:58:18.407000Z",
-        "next_due_at": "2026-12-25T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "14d",
-        "good": "20d",
-        "easy": "33d"
-      }
-    },
-    {
-      "id": "slovak-0438",
-      "entry_type": "term",
-      "front": {
-        "text": "p\u00edsat'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "p\u00edsat'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to write",
-        "notes": null
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 5.318792767488077,
-        "difficulty": 4.752858488532557,
-        "interval_days": 5,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T11:10:46.399000Z",
         "next_due_at": "2026-12-25T16:00:00Z"
       },
       "schedule_previews": {
