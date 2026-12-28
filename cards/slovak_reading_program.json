@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T08:54:54.538613Z",
-  "state_revision": 552,
+  "compiled_at": "2026-12-28T08:55:19.957191Z",
+  "state_revision": 553,
   "source_revisions": {
     "slovak_vocab": 1702,
-    "slovak_sentences": 702
+    "slovak_sentences": 705
   },
   "daily_progress": {
     "total": 152,
     "new": 8,
-    "review": 62,
-    "done": 82
+    "review": 60,
+    "done": 84
   },
   "processed_event_ids": [
     "1db0788d-c474-4ca2-94d4-5c7bd7ad0be9",
@@ -1615,7 +1615,10 @@
     "ea7c2562-3372-42ba-a118-e682d798d8e1",
     "ecadab6e-51d9-453e-8117-9b475bafe6d2",
     "69fe405f-1607-43df-8c1c-92be8c3683e3",
-    "32d3f401-89ed-4d8d-b99d-086c500b0ee1"
+    "32d3f401-89ed-4d8d-b99d-086c500b0ee1",
+    "c13ca21b-9f42-40f7-907b-8ba5e4c4545d",
+    "e002a850-9880-435b-973a-5a617914779b",
+    "d17442c9-8dd6-4c6f-9209-0b45c405b30d"
   ],
   "cards": [
     {
@@ -1948,46 +1951,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-12-16-slovak-0145",
-      "front": {
-        "text": "Anja tam nepojde, Peter tie\u017e ne.",
-        "speak": {
-          "text": "Anja tam nepojde, Peter tie\u017e ne.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Anja won't go there, and Peter won't either.",
-        "notes": "/\u02c8t\u026a\u032f\u025b\u0292 n\u025b/\n\nTie\u017e means also/too; combined with negation ne it expresses not \u2026 either in a negative clause."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.4466106054397474,
-        "difficulty": 7.382336607835277,
-        "interval_days": 2,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-21T11:03:56.073000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "7d",
-        "good": "10d",
-        "easy": "16d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak-0452",
       "entry_type": "term",
       "front": {
@@ -2132,65 +2095,25 @@
         "notes": "[ma\u02d0m sa]\n\n'M\u00e1m sa' is the 1st-person singular present form of 'ma\u0165 sa', meaning to be feeling or doing in health or mood; with 'dobre' it means 'I'm doing well'."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
+      "available_at": "2026-12-28T09:04:15.768000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 8.043175911528957,
-        "difficulty": 5.102286904192293,
-        "interval_days": 8,
-        "reviews": 2,
+        "state": "relearning",
+        "step": 0,
+        "stability": 1.2402725125122989,
+        "difficulty": 8.375383379153895,
+        "interval_days": 0,
+        "reviews": 3,
         "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-19T12:20:48.798000Z",
-        "next_due_at": "2026-12-26T16:00:00Z"
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T08:54:15.768000Z",
+        "next_due_at": "2026-12-28T09:04:15.768000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "19d",
-        "good": "26d",
-        "easy": "42d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-19-slovak-0361",
-      "front": {
-        "text": "Dnes si kupujem zimn\u00fd kab\u00e1t, lebo vonku je u\u017e zima.",
-        "speak": {
-          "text": "Dnes si kupujem zimn\u00fd kab\u00e1t, lebo vonku je u\u017e zima.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Today I'm buying myself a winter coat because it's already cold outside.",
-        "notes": "[\u02c8kupuj\u025bm]\n\nKupujem is the first-person singular present of the imperfective verb kupova\u0165 ('to buy'), meaning 'I buy / I am buying'. With the reflexive si it means 'I buy for myself', and here it takes the accusative object zimn\u00fd kab\u00e1t ('winter coat')."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T10:02:52.752000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
+        "hard": "1d",
+        "good": "1d",
+        "easy": "2d"
       },
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
