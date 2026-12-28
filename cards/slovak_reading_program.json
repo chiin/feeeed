@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T08:38:41.414911Z",
-  "state_revision": 540,
+  "compiled_at": "2026-12-28T08:39:59.973436Z",
+  "state_revision": 543,
   "source_revisions": {
     "slovak_vocab": 1662,
-    "slovak_sentences": 685
+    "slovak_sentences": 688
   },
   "daily_progress": {
     "total": 152,
     "new": 21,
-    "review": 98,
-    "done": 33
+    "review": 95,
+    "done": 36
   },
   "processed_event_ids": [
     "26acc564-8714-4980-9b67-c571f433c6e8",
@@ -1598,7 +1598,10 @@
     "45125d4b-2e7b-4499-b3b2-c6882db41ec8",
     "bf3200a9-962c-419e-9e2d-1f6fb9f4241c",
     "0aa2ffca-e635-409b-863f-c2394c090eee",
-    "91c329a2-f148-471c-bfd2-e0700591c4cb"
+    "91c329a2-f148-471c-bfd2-e0700591c4cb",
+    "45d04c76-b4aa-4edd-abb3-709c954a792a",
+    "46427ad6-f3fd-4302-94c8-00f7512d6cbc",
+    "5a5bf9f0-e0fa-4934-b261-d2058d708ab2"
   ],
   "cards": [
     {
@@ -2107,46 +2110,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-12-17-slovak-0418",
-      "front": {
-        "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
-        "speak": {
-          "text": "Chcem ti \u017eelat' ve\u013ea \u0161\u0165astia.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want to wish you lots of luck.",
-        "notes": "/\u02c8\u0292\u025bla\u02d0c/\n\n\u017eelat': infinitive verb meaning 'to wish'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.24668918777567272,
-        "difficulty": 7.5918339286046,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-22T09:37:02.748000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "5d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak-0466",
       "entry_type": "term",
       "front": {
@@ -2225,86 +2188,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-16-slovak-0155",
-      "front": {
-        "text": "M\u00e1me obed o dvan\u00e1stej.",
-        "speak": {
-          "text": "M\u00e1me obed o dvan\u00e1stej.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We have lunch at twelve o'clock.",
-        "notes": "/\u02c8\u0254.b\u025bd/\n\nMasculine noun meaning lunch; here in the accusative singular as the direct object of m\u00e1me."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.264457172414263,
-        "difficulty": 7.5918339286046,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-22T09:35:18.903000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "4d",
-        "good": "6d",
-        "easy": "11d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0393",
-      "front": {
-        "text": "nejde domov",
-        "speak": {
-          "text": "nejde domov",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "he isn't going home",
-        "notes": null
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-21T11:00:24.474000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "13d",
-        "good": "20d",
-        "easy": "35d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0508",
