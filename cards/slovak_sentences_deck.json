@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T08:36:14.747120Z",
-  "state_revision": 674,
+  "compiled_at": "2026-12-28T08:36:38.263761Z",
+  "state_revision": 680,
   "daily_progress": {
     "total": 46,
-    "new": 9,
-    "review": 35,
-    "done": 2
+    "new": 7,
+    "review": 32,
+    "done": 7
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -584,7 +584,13 @@
     "963c692d-9a4c-4c75-9f92-aa316b368083",
     "038927f7-540e-47e0-aa10-c2df765183c1",
     "89ad42d8-1f74-45cc-acde-d256f0364704",
-    "68b00cba-85ec-4cd7-a48f-710f5b5df16e"
+    "68b00cba-85ec-4cd7-a48f-710f5b5df16e",
+    "d7686245-edef-4448-b913-d2f024fcaf87",
+    "b57370f7-5742-4faf-9816-aadb7187ff47",
+    "976bfb40-c595-4b29-b372-8dfaf242ee49",
+    "76bd3bfc-effb-4acc-88c7-f676499fb835",
+    "59b9c47c-c103-4d90-8d0c-c9ae98fefa83",
+    "b56ad4a4-dddd-4b6c-b91e-f3513b1ffd6d"
   ],
   "cards": [
     {
@@ -773,43 +779,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-17-slovak-0305",
-      "front": {
-        "text": "M\u00f4j kolega je novin\u00e1r.",
-        "speak": {
-          "text": "M\u00f4j kolega je novin\u00e1r.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My colleague is a journalist.",
-        "notes": "/\u02c8k\u0254l\u025b\u0261a/\n\nkolega: masculine noun, nominative singular, meaning 'colleague'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.24668918777567272,
-        "difficulty": 7.5918339286046,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-22T09:37:10.605000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "5d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-17-slovak-0413",
       "front": {
         "text": "Daj mi poh\u00e1r vody.",
@@ -992,43 +961,6 @@
         "hard": "2d",
         "good": "3d",
         "easy": "5d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0327",
-      "front": {
-        "text": "Kto je ten \u0161tudent?",
-        "speak": {
-          "text": "Kto je ten \u0161tudent?",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Who is that student?",
-        "notes": "[\u02c8\u0283tud\u025bnt]\n\n'\u0161tudent' is a masculine animate noun meaning 'student' (a male student), used here in the nominative singular as the predicate noun after the demonstrative 'ten', naming the person the question asks about."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-21T11:05:35.544000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "13d",
-        "good": "20d",
-        "easy": "35d"
       }
     },
     {
@@ -1365,43 +1297,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-18-slovak-0396",
-      "front": {
-        "text": "Zajtra idem do Bratislavy.",
-        "speak": {
-          "text": "Zajtra idem do Bratislavy.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Tomorrow I'm going to Bratislava.",
-        "notes": "[d\u0254\u02d0 \u02c8bracisla\u028bi]\n\n'do' is a preposition governing the genitive case; 'Bratislavy' is the genitive singular of 'Bratislava'; the phrase expresses motion into a destination \u2014 'to (into) Bratislava'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-22T09:39:52.299000Z",
-        "next_due_at": "2026-12-23T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "12d",
-        "good": "18d",
-        "easy": "32d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-18-slovak-0398",
       "front": {
         "text": "Kolegy\u0148a bola v\u010dera v Bratislave.",
@@ -1466,43 +1361,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-12-22T09:37:06.040000Z",
-        "next_due_at": "2026-12-23T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "12d",
-        "good": "18d",
-        "easy": "32d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-19-slovak-0366",
-      "front": {
-        "text": "\u0160koda, \u017ee nem\u00f4\u017eeme \u00eds\u0165 do kina.",
-        "speak": {
-          "text": "\u0160koda, \u017ee nem\u00f4\u017eeme \u00eds\u0165 do kina.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "It\u2019s a pity that we can\u2019t go to the cinema.",
-        "notes": "/\u02c8sk\u0254da/\n\nImpersonal expression meaning \u201cit\u2019s a pity,\u201d used to introduce a clause of regret."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-22T09:36:56.839000Z",
         "next_due_at": "2026-12-23T16:00:00Z"
       },
       "schedule_previews": {
@@ -1908,56 +1766,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-19-slovak-0403",
-      "front": {
-        "text": "Za horami za\u010d\u00edna in\u00e1 krajina.",
-        "speak": {
-          "text": "Za horami za\u010d\u00edna in\u00e1 krajina.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Beyond the mountains begins a different landscape.",
-        "notes": "/za \u02c8\u0266orami/\n\nPreposition za + instrumental (horami) meaning beyond or on the far side of."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-19-slovak-0404",
-      "front": {
-        "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
-        "speak": {
-          "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want to go into town for shopping.",
-        "notes": "/d\u0254 \u02c8m\u025bsta/\n\nPreposition do + genitive (mesta) expressing movement into a town."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-19-slovak-0405",
       "front": {
         "text": "Idu k mestu pomal\u00fdm krokom.",
@@ -2105,6 +1913,43 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-19-slovak-0403",
+      "front": {
+        "text": "Za horami za\u010d\u00edna in\u00e1 krajina.",
+        "speak": {
+          "text": "Za horami za\u010d\u00edna in\u00e1 krajina.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Beyond the mountains begins a different landscape.",
+        "notes": "/za \u02c8\u0266orami/\n\nPreposition za + instrumental (horami) meaning beyond or on the far side of."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-28T08:44:34.227000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T08:34:34.227000Z",
+        "next_due_at": "2026-12-28T08:44:34.227000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       }
     }
   ]
