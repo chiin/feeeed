@@ -4,17 +4,17 @@
   "title": "Cantonese Vocabulary and Listening",
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T05:37:22.453662Z",
-  "state_revision": 59,
+  "compiled_at": "2026-12-28T05:38:00.014006Z",
+  "state_revision": 60,
   "source_revisions": {
     "cantonese_vocab": 200,
-    "cantonese_sentences": 106
+    "cantonese_sentences": 109
   },
   "daily_progress": {
     "total": 131,
     "new": 39,
-    "review": 87,
-    "done": 5
+    "review": 85,
+    "done": 7
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -257,7 +257,10 @@
     "65339856-1ba4-4fed-9d9d-93425e6def7f",
     "8f9ec84f-5941-4c3e-804a-21dccf564e78",
     "49034871-d075-4fac-8afa-c0891bd2893e",
-    "c0b725a2-6759-4f02-b84e-5d9b9e138f28"
+    "c0b725a2-6759-4f02-b84e-5d9b9e138f28",
+    "cc54909b-4333-4bb4-af1c-05c332b67196",
+    "21d0afbc-f3b2-48fa-989f-c9d9ce76e120",
+    "8a4cb251-879f-46dc-99de-5775c300731a"
   ],
   "cards": [
     {
@@ -301,86 +304,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "cantonese_listening-2026-11-28-yue-0033",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u6211\u4e0b\u500b\u661f\u671f\u898b\u5230\u4f60\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I will see you next week.",
-        "notes": "ng\u00f3h h\u0101h go h\u012bng k\u0113i g\u01d0n d\u00f3u n\u00e9ih.\n\n\u6211\u4e0b\u500b\u661f\u671f\u898b\u5230\u4f60\u3002\n\n\u898b\u5230 is a verb meaning \u201cto meet / see someone,\u201d used here for a future meeting."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-22T13:53:39.346000Z",
-        "next_due_at": "2026-12-22T14:03:39.346000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "6d"
-      },
-      "deck_id": "cantonese_sentences",
-      "deck_title": "Cantonese Listening Practice",
-      "front_text_scale": 1.0
-    },
-    {
-      "id": "cantonese_listening-2026-11-27-yue-0022",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u6211\u5abd\u5abd\u5fd9\uff0c\u6211\u8981\u7167\u9867\u6211\u500b\u5f1f\u5f1f\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My mom is busy, so I have to look after my younger brother.",
-        "notes": "ng\u00f3h m\u00e0h m\u00e0 m\u00e0hng, ng\u00f3h y\u0101u j\u0101u gu ng\u00f3h go daih d\u00e1i.\n\n\u6211\u5abd\u5abd\u5fd9\uff0c\u6211\u8981\u7167\u9867\u6211\u500b\u5f1f\u5f1f\u3002\n\n\u7167\u9867 means \u201cto look after / care for\u201d and is a transitive verb taking \u201c\u6211\u500b\u5f1f\u5f1f\u201d as its object."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.3753949287873252,
-        "difficulty": 8.908888813128176,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T07:51:57.938000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "4d"
-      },
-      "deck_id": "cantonese_sentences",
-      "deck_title": "Cantonese Listening Practice",
-      "front_text_scale": 1.0
-    },
-    {
       "id": "cantonese_listening-2026-11-26-yue-0009",
       "front": {
         "text": "",
@@ -396,25 +319,25 @@
         "notes": "Ng\u00f3h h\u00e1u gok, s\u00e9ung y\u00e1m s\u00e9ui.\n\n\u6211\u53e3\u6e34\uff0c\u60f3\u98f2\u6c34\u3002\n\n\u98f2 is a transitive verb meaning \u201cto drink\u201d and takes \u6c34 as its object."
       },
       "presentation": "audio_only",
-      "available_at": "2026-12-27T16:00:00Z",
+      "available_at": "2026-12-28T05:47:18.582000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.6998438729565,
-        "difficulty": 7.604209769076838,
-        "interval_days": 3,
-        "reviews": 2,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.7200107292564373,
+        "difficulty": 9.197748411765964,
+        "interval_days": 0,
+        "reviews": 3,
         "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T05:29:22.574000Z",
-        "next_due_at": "2026-12-23T16:00:00Z"
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T05:37:18.582000Z",
+        "next_due_at": "2026-12-28T05:47:18.582000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "7d",
-        "good": "10d",
-        "easy": "17d"
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "cantonese_sentences",
       "deck_title": "Cantonese Listening Practice",
