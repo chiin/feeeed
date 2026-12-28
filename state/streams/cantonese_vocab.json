@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 256,
+  "revision": 258,
   "cards": {
     "yue-0001": {
       "state": "review",
@@ -1267,6 +1267,32 @@
       "last_rating": "good",
       "last_reviewed_at": "2026-12-28T06:14:58.957000Z",
       "next_due_at": "2026-12-29T16:00:00Z"
+    },
+    "yue-0069": {
+      "state": "review",
+      "step": null,
+      "stability": 1.2931,
+      "difficulty": 5.112170705601056,
+      "interval_days": 1,
+      "reviews": 1,
+      "passing_reviews": 0,
+      "lapses": 0,
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-28T06:33:54.969000Z",
+      "next_due_at": "2026-12-28T16:00:00Z"
+    },
+    "yue-0112": {
+      "state": "review",
+      "step": null,
+      "stability": 2.3065,
+      "difficulty": 2.118103970459016,
+      "interval_days": 2,
+      "reviews": 1,
+      "passing_reviews": 1,
+      "lapses": 0,
+      "last_rating": "good",
+      "last_reviewed_at": "2026-12-28T06:34:15.673000Z",
+      "next_due_at": "2026-12-29T16:00:00Z"
     }
   },
   "processed_events": {
@@ -2165,6 +2191,14 @@
     "f1ec8176-120c-42b3-bffe-26f879d2c647": {
       "processed_at": "2026-12-28T06:34:08.648930Z",
       "status": "applied"
+    },
+    "08cb66b0-62a0-45fe-bd5d-da9829a260ad": {
+      "processed_at": "2026-12-28T06:34:58.752887Z",
+      "status": "applied"
+    },
+    "d9e16ba3-e359-4d1d-8069-e77df54c6ac4": {
+      "processed_at": "2026-12-28T06:34:58.752887Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -2392,10 +2426,6 @@
         "available_at": "2026-12-27T16:00:00Z"
       },
       {
-        "card_id": "yue-0069",
-        "available_at": "2026-12-27T16:00:00Z"
-      },
-      {
         "card_id": "yue-0090",
         "available_at": "2026-12-27T16:00:00Z"
       },
@@ -2425,10 +2455,6 @@
       },
       {
         "card_id": "yue-0109",
-        "available_at": "2026-12-27T16:00:00Z"
-      },
-      {
-        "card_id": "yue-0112",
         "available_at": "2026-12-27T16:00:00Z"
       },
       {
