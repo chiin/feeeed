@@ -4,17 +4,17 @@
   "title": "Cantonese Vocabulary and Listening",
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T05:38:00.014006Z",
+  "compiled_at": "2026-12-28T05:38:26.277531Z",
   "state_revision": 60,
   "source_revisions": {
-    "cantonese_vocab": 200,
+    "cantonese_vocab": 203,
     "cantonese_sentences": 109
   },
   "daily_progress": {
     "total": 131,
     "new": 39,
-    "review": 85,
-    "done": 7
+    "review": 82,
+    "done": 10
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -185,6 +185,9 @@
     "18760f94-618e-4c5a-bc28-1617f0b3c772",
     "13ef3fd3-9701-4051-8949-bbc6d2f6ae25",
     "8df9543f-4905-4c43-9c22-87a58cc18980",
+    "6aa2ef7f-8c50-4c1c-9eea-85235cbadd20",
+    "385b702d-3ec3-4e70-8bdc-54158f0ff756",
+    "a9a785cf-df24-44b8-a5a0-2e745b2bc6ae",
     "32e027c4-ee53-4683-97e8-288c60646f95",
     "05147303-7d8f-481b-bc77-b95a7152742a",
     "6115bd36-bfc0-4e9d-9e28-cb2423324b2d",
@@ -264,46 +267,6 @@
   ],
   "cards": [
     {
-      "id": "cantonese_listening-discovered-bb1ba8d2a950daa6",
-      "entry_type": "term",
-      "front": {
-        "text": "what / anything",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "m\u00e1t yeh",
-        "notes": "\u4e5c\u5622\n\nDiscovered in: \u6211\u5514\u6e05\u695a\u4f62\u8b1b\u5605\u4e5c\u5622\u3002",
-        "speak": {
-          "text": "\u4e5c\u5622",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-21T04:32:49.915000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "14d",
-        "good": "21d",
-        "easy": "38d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "cantonese_listening-2026-11-26-yue-0009",
       "front": {
         "text": "",
@@ -342,95 +305,6 @@
       "deck_id": "cantonese_sentences",
       "deck_title": "Cantonese Listening Practice",
       "front_text_scale": 1.0
-    },
-    {
-      "id": "yue-0080",
-      "entry_type": "term",
-      "front": {
-        "text": "airport",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "g\u0113ich\u00e8uhng",
-        "notes": "\u6a5f\u5834",
-        "speak": {
-          "text": "\u6a5f\u5834",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T13:38:22.078000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "7d",
-        "good": "10d",
-        "easy": "18d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "yue-0014",
-      "entry_type": "term",
-      "front": {
-        "text": "to exchange, switch",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "g\u0101auwuhn",
-        "notes": "\u4ea4\u63db",
-        "speak": {
-          "text": "\u4ea4\u63db",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u6211\u54cb\u53ef\u4ee5\u4ea4\u63db\u5730\u5740\uff0c\u597d\u65b9\u4fbf\u3002",
-          "transliteration": "ng\u00f3h deih h\u00f3 j\u00e1uh g\u0101au wuhn deih j\u00ed, h\u00f3u f\u014dng waih.",
-          "translation": "We can exchange addresses, which is convenient.",
-          "speak": {
-            "text": "\u6211\u54cb\u53ef\u4ee5\u4ea4\u63db\u5730\u5740\uff0c\u597d\u65b9\u4fbf\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 4.546029441066125,
-        "difficulty": 5.102286904192293,
-        "interval_days": 5,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-22T13:37:25.652000Z",
-        "next_due_at": "2026-12-26T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "12d",
-        "good": "17d",
-        "easy": "27d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
     },
     {
       "id": "yue-0061",
