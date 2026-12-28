@@ -5,12 +5,12 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T06:01:00.855919Z",
-  "state_revision": 228,
+  "compiled_at": "2026-12-28T06:01:25.699710Z",
+  "state_revision": 229,
   "daily_progress": {
     "total": 93,
-    "new": 24,
-    "review": 43,
+    "new": 23,
+    "review": 44,
     "done": 26
   },
   "processed_event_ids": [
@@ -209,7 +209,8 @@
     "4e4cf098-e554-4e06-9958-a0bd76599921",
     "5f754410-b940-4d80-b0be-9d042fa0243a",
     "94e8ddbb-1d33-4b4a-9e9c-332bd5d9ca0b",
-    "e0471daf-7ecd-4a90-a8a2-ce429ef6a27f"
+    "e0471daf-7ecd-4a90-a8a2-ce429ef6a27f",
+    "8fc58843-c385-4895-afe2-2c98467a5068"
   ],
   "cards": [
     {
@@ -2233,31 +2234,6 @@
       }
     },
     {
-      "id": "yue-0101",
-      "entry_type": "term",
-      "front": {
-        "text": "to look for, seek",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "w\u00e1n",
-        "notes": "\u6435",
-        "speak": {
-          "text": "\u6435",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0103",
       "entry_type": "term",
       "front": {
@@ -2683,6 +2659,43 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-28T05:59:50.295000Z",
         "next_due_at": "2026-12-28T06:09:50.295000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0101",
+      "entry_type": "term",
+      "front": {
+        "text": "to look for, seek",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "w\u00e1n",
+        "notes": "\u6435",
+        "speak": {
+          "text": "\u6435",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-28T06:10:33.783000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T06:00:33.783000Z",
+        "next_due_at": "2026-12-28T06:10:33.783000Z"
       },
       "schedule_previews": {
         "again": "10m",
