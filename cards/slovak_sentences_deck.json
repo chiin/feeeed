@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T08:33:11.771016Z",
-  "state_revision": 672,
+  "compiled_at": "2026-12-28T08:33:31.691291Z",
+  "state_revision": 674,
   "daily_progress": {
     "total": 46,
-    "new": 10,
-    "review": 36,
-    "done": 0
+    "new": 9,
+    "review": 35,
+    "done": 2
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -582,7 +582,9 @@
     "ec842459-9a4b-4c2d-823d-73f3ad4d058b",
     "2f420999-b9fa-4a94-9bd4-4fb9cc4b0ec8",
     "963c692d-9a4c-4c75-9f92-aa316b368083",
-    "038927f7-540e-47e0-aa10-c2df765183c1"
+    "038927f7-540e-47e0-aa10-c2df765183c1",
+    "89ad42d8-1f74-45cc-acde-d256f0364704",
+    "68b00cba-85ec-4cd7-a48f-710f5b5df16e"
   ],
   "cards": [
     {
@@ -1511,43 +1513,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-09-08-slovak-0021",
-      "front": {
-        "text": "Slovenka Ana spravila na mieste konci knihy.",
-        "speak": {
-          "text": "Slovenka Ana spravila na mieste konci knihy.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The Slovak woman Ana finished the book at the place.",
-        "notes": "Slovenka Ana spravila na mieste konci knihy\n\nSlovenka is the feminine singular noun indicating a woman of Slovenian origin, functioning as the subject of the sentence."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 3.395990123509254,
-        "difficulty": 9.95618771078162,
-        "interval_days": 3,
-        "reviews": 29,
-        "passing_reviews": 2,
-        "lapses": 13,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T09:31:22.428000Z",
-        "next_due_at": "2026-12-24T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "5d",
-        "easy": "7d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-09-10-slovak-0033",
       "front": {
         "text": "V tiskom jsem zdie\u013eal kufor s kolegom, ale on ho posielil do nov\u00e9ho mesta.",
@@ -2106,31 +2071,6 @@
       "back": {
         "text": "I have a red bag.",
         "notes": "/\u02c8t\u0282\u025br\u028benu\u02d0/\n\n\u010derven\u00fa is the feminine accusative singular form of the adjective \u010derven\u00fd (red), modifying the noun ta\u0161ka (bag)."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-22-slovak-0126",
-      "front": {
-        "text": "On to urobil zle.",
-        "speak": {
-          "text": "On to urobil zle.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "He did it badly.",
-        "notes": "/zl\u025b/\n\nAdverb meaning 'badly'; modifies the verb to indicate that an action was performed poorly or incorrectly. It is invariable."
       },
       "presentation": "text_reading",
       "available_at": "2026-12-27T16:00:00Z",
