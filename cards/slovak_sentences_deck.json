@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T09:17:32.514923Z",
-  "state_revision": 723,
+  "compiled_at": "2026-12-28T09:22:29.065333Z",
+  "state_revision": 726,
   "daily_progress": {
     "total": 46,
     "new": 0,
-    "review": 7,
-    "done": 39
+    "review": 4,
+    "done": 42
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -633,7 +633,10 @@
     "4b5c30d7-fb7b-47af-80d3-ed1056d7d5c7",
     "dec60820-3b15-494e-8c47-cd361071fc22",
     "169ddc52-0d77-4394-8b38-40520388a043",
-    "0ee7a128-97f9-40ed-ad2a-370289e9d184"
+    "0ee7a128-97f9-40ed-ad2a-370289e9d184",
+    "787042c6-d057-4f72-8a39-f69cdf054fe4",
+    "07b4069d-50f0-49ae-bb20-35b825c68337",
+    "b8005a27-643b-4df9-a1e8-4fc262b607a7"
   ],
   "cards": [
     {
@@ -711,43 +714,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-17-slovak-0411",
-      "front": {
-        "text": "Chcem si da\u0165 k\u00e1vu.",
-        "speak": {
-          "text": "Chcem si da\u0165 k\u00e1vu.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I would like to have a coffee.",
-        "notes": "/\u02c8ka\u02d0vu/\n\nk\u00e1vu: accusative singular of k\u00e1va, meaning 'coffee'."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 5.318792767488077,
-        "difficulty": 4.752858488532557,
-        "interval_days": 5,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T11:01:54.717000Z",
-        "next_due_at": "2026-12-25T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "14d",
-        "good": "20d",
-        "easy": "33d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-16-slovak-0130",
       "front": {
         "text": "Daj mi \u010daj, pros\u00edm.",
@@ -819,80 +785,6 @@
         "hard": "27d",
         "good": "39d",
         "easy": "66d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0399",
-      "front": {
-        "text": "\u017dijeme v malej dedine za Bratislavou.",
-        "speak": {
-          "text": "\u017dijeme v malej dedine za Bratislavou.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We live in a small village beyond Bratislava.",
-        "notes": "[za \u02c8bracisla\u028bou\u032f]\n\n'za' with the instrumental case expresses position; 'Bratislavou' is the instrumental singular of 'Bratislava'; the phrase means 'beyond (on the far side of) Bratislava', locating the village past the city."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T09:13:05.444000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.05954629912066208,
-        "difficulty": 9.7199064456675,
-        "interval_days": 0,
-        "reviews": 4,
-        "passing_reviews": 0,
-        "lapses": 2,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-28T09:03:05.444000Z",
-        "next_due_at": "2026-12-28T09:13:05.444000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-19-slovak-0401",
-      "front": {
-        "text": "Chod\u00edme k lesu ka\u017ed\u00fd de\u0148.",
-        "speak": {
-          "text": "Chod\u00edme k lesu ka\u017ed\u00fd de\u0148.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We walk towards the forest every day.",
-        "notes": "/k \u02c8l\u025bsu/\n\nPreposition k + dative (lesu) expressing direction towards a place."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T09:13:28.160000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.05954629912066208,
-        "difficulty": 9.7199064456675,
-        "interval_days": 0,
-        "reviews": 4,
-        "passing_reviews": 0,
-        "lapses": 2,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-28T09:03:28.160000Z",
-        "next_due_at": "2026-12-28T09:13:28.160000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     }
   ]
