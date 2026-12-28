@@ -5,17 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T09:22:29.065333Z",
-  "state_revision": 1729,
+  "compiled_at": "2026-12-28T09:22:55.033186Z",
+  "state_revision": 1731,
   "daily_progress": {
     "total": 106,
     "new": 4,
-    "review": 19,
-    "done": 83
+    "review": 17,
+    "done": 85
   },
   "processed_event_ids": [
-    "8cddbab5-2f7b-4da1-8358-7f71c00a8714",
-    "50ba4d9c-d517-4049-aeab-df8f3fc36ee8",
     "8a959b83-b22c-49ca-bbbc-6b9ed0576d5b",
     "ede00515-55f5-4f01-a884-34a49415fbfc",
     "be49a387-e0ca-4d3d-8408-1af693f5c731",
@@ -1013,7 +1011,9 @@
     "f882aad0-1c3a-4fd4-bc5c-a2585c8c1b06",
     "3f8c05af-fad7-4bb8-859c-808670675571",
     "b5c6a4e0-8df2-4bea-ac40-1a5ed565b46e",
-    "cc7304f7-b073-429c-b1dc-816951842b36"
+    "cc7304f7-b073-429c-b1dc-816951842b36",
+    "baca7671-d763-4e18-8851-ea0cafbda8b2",
+    "76d3f684-264a-4bc0-9b79-c819d8fcc39e"
   ],
   "cards": [
     {
@@ -1220,43 +1220,6 @@
       }
     },
     {
-      "id": "slovak-0456",
-      "entry_type": "term",
-      "front": {
-        "text": "zo \u0161koly",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "zo \u0161koly",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "out of school",
-        "notes": null
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-21T10:58:20.436000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "13d",
-        "good": "20d",
-        "easy": "35d"
-      }
-    },
-    {
       "id": "slovak-0465",
       "entry_type": "term",
       "front": {
@@ -1439,43 +1402,6 @@
         "hard": "12d",
         "good": "18d",
         "easy": "32d"
-      }
-    },
-    {
-      "id": "slovak-0182",
-      "entry_type": "sentence",
-      "front": {
-        "text": "p\u00fdtam sa; kde je Peter",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "p\u00fdtam sa; kde je Peter",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I am asking where Peter is",
-        "notes": null
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 30.21776095967271,
-        "difficulty": 5.0924129865849395,
-        "interval_days": 30,
-        "reviews": 3,
-        "passing_reviews": 2,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-26T02:52:09.976000Z",
-        "next_due_at": "2026-12-25T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "64d",
-        "good": "87d",
-        "easy": "137d"
       }
     },
     {
