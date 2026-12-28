@@ -4,17 +4,17 @@
   "title": "Cantonese Vocabulary and Listening",
   "batch_id": "2026-12-28",
   "batch_date": "2026-12-28",
-  "compiled_at": "2026-12-28T05:51:04.786993Z",
+  "compiled_at": "2026-12-28T05:51:59.661044Z",
   "state_revision": 60,
   "source_revisions": {
-    "cantonese_vocab": 213,
+    "cantonese_vocab": 217,
     "cantonese_sentences": 111
   },
   "daily_progress": {
     "total": 131,
-    "new": 38,
-    "review": 72,
-    "done": 21
+    "new": 37,
+    "review": 71,
+    "done": 23
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -198,6 +198,10 @@
     "1661b934-a68a-42ec-83ba-734dd27dcb1c",
     "5c47d6ab-e7b3-4b70-b988-36f5e7cc6ae8",
     "25aab3de-9e92-4880-8c93-70434dcf1924",
+    "e3b42d49-b42a-42af-808c-893bd3a3a99b",
+    "6b2c56e5-c2df-4537-b0eb-cd1a486ec2b3",
+    "34b82231-3aed-4ae4-8ca7-4abd82299c81",
+    "7eade518-2d22-4817-aba0-f64f8adc60f9",
     "32e027c4-ee53-4683-97e8-288c60646f95",
     "05147303-7d8f-481b-bc77-b95a7152742a",
     "6115bd36-bfc0-4e9d-9e28-cb2423324b2d",
@@ -432,25 +436,25 @@
           }
         }
       },
-      "available_at": "2026-12-27T16:00:00Z",
+      "available_at": "2026-12-28T06:00:51.962000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.680327230608243,
-        "difficulty": 7.604209769076838,
-        "interval_days": 3,
-        "reviews": 2,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.7173543456681298,
+        "difficulty": 9.197748411765964,
+        "interval_days": 0,
+        "reviews": 3,
         "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T05:11:42.533000Z",
-        "next_due_at": "2026-12-23T16:00:00Z"
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T05:50:51.962000Z",
+        "next_due_at": "2026-12-28T06:00:51.962000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "7d",
-        "good": "10d",
-        "easy": "17d"
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "cantonese_vocab",
       "deck_title": "Cantonese Vocabulary",
@@ -481,93 +485,25 @@
           }
         }
       },
-      "available_at": "2026-12-27T16:00:00Z",
+      "available_at": "2026-12-28T06:00:57.641000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.9576992131064217,
-        "difficulty": 8.39479117018528,
-        "interval_days": 1,
-        "reviews": 3,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.37576877832853955,
+        "difficulty": 9.457607142356784,
+        "interval_days": 0,
+        "reviews": 4,
         "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T07:52:09.586000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-28T05:50:57.641000Z",
+        "next_due_at": "2026-12-28T06:00:57.641000Z"
       },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "8d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "yue-0085",
-      "entry_type": "term",
-      "front": {
-        "text": "a watch",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "s\u00e1ub\u012bu (jek) \u00b7 classifier: \u96bb",
-        "notes": "\u624b\u9336",
-        "speak": {
-          "text": "\u624b\u9336",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T07:52:02.268000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "7d",
-        "good": "10d",
-        "easy": "18d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "yue-0108",
-      "entry_type": "term",
-      "front": {
-        "text": "someone's getting off",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "y\u00e1uh lohk",
-        "notes": "\u6709\u843d",
-        "speak": {
-          "text": "\u6709\u843d",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-27T16:00:00Z",
-      "scheduler_state": null,
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "cantonese_vocab",
       "deck_title": "Cantonese Vocabulary",
