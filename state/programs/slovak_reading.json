@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 570,
+  "revision": 572,
   "vocabulary": {
     "slovak-0001": {
       "status": "sentence_complete",
@@ -1271,9 +1271,10 @@
     },
     "slovak-0171": {
       "status": "sentence_reinforcement",
-      "sentence_pass_count": 0,
+      "sentence_pass_count": 1,
       "introduced_at": "2026-12-28T18:43:22.724419Z",
-      "introduction_strategy": "vocabulary_first"
+      "introduction_strategy": "vocabulary_first",
+      "last_sentence_pass_at": "2026-12-29T08:35:49.724000Z"
     },
     "slovak-0172": {
       "status": "sentence_reinforcement",
@@ -1284,9 +1285,10 @@
     },
     "slovak-0174": {
       "status": "sentence_reinforcement",
-      "sentence_pass_count": 0,
+      "sentence_pass_count": 1,
       "introduced_at": "2026-12-28T18:43:22.724419Z",
-      "introduction_strategy": "vocabulary_first"
+      "introduction_strategy": "vocabulary_first",
+      "last_sentence_pass_at": "2026-12-29T08:36:31.965000Z"
     }
   },
   "processed_events": {
@@ -3848,6 +3850,14 @@
     },
     "ef3d47c4-d98c-4767-b0fc-17157caffcb0": {
       "processed_at": "2026-12-29T08:31:22.216424Z",
+      "status": "applied"
+    },
+    "8d7b9b9a-65c8-4d02-9c06-7960d93d2209": {
+      "processed_at": "2026-12-29T08:39:26.266735Z",
+      "status": "applied"
+    },
+    "52a01ef9-2cf7-43f2-94d7-8e754f4277bb": {
+      "processed_at": "2026-12-29T08:39:26.266735Z",
       "status": "applied"
     }
   },
