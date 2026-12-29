@@ -4,23 +4,19 @@
   "title": "Mandarin Vocabulary and Sentences",
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T15:49:23.791812Z",
+  "compiled_at": "2026-12-29T15:50:35.738626Z",
   "state_revision": 544,
   "source_revisions": {
-    "hsk": 5123,
+    "hsk": 5127,
     "mandarin_sentences": 637
   },
   "daily_progress": {
     "total": 78,
     "new": 0,
-    "review": 42,
-    "done": 36
+    "review": 39,
+    "done": 39
   },
   "processed_event_ids": [
-    "21ada573-e6ff-4966-ae43-af0bc08c448a",
-    "5b7aa805-4b97-4416-9f8f-c812792b95fe",
-    "00093c98-1dc4-4a62-b0d7-f5c7260c9503",
-    "4c284765-028a-4649-9357-860e4236cb19",
     "c3a13b41-5324-45ad-9cb0-1c9f8b32f14a",
     "bf87ed15-715a-4009-8e0e-d1c272a1e228",
     "da359b66-0118-406a-9b2d-61e2f6473cd8",
@@ -1017,6 +1013,10 @@
     "df5ee4d7-0326-43e6-ba75-6fca2cb75626",
     "d7a42a2e-e7b9-48e5-b1e8-c80611940718",
     "4bc15799-74c6-4b31-8b88-6b676e72f1f0",
+    "ca0e858d-8b09-4cd0-853a-ff66d6e9a705",
+    "a57375f8-4364-4426-8c05-64735d79f8b2",
+    "c1b40c34-9219-4814-8fd7-4b0faab6c694",
+    "40fcf071-65b6-4a94-8bea-cd787883d232",
     "29a49f8a-c7ef-4b77-b5cb-1709c0885178",
     "ef3c3a47-a108-4f22-9fd9-1fb5216bf6f3",
     "84ae58bc-cba5-4c0b-9e9c-ed8fe5704723",
@@ -1890,52 +1890,6 @@
       "front_text_scale": 2.0
     },
     {
-      "id": "hsk-0401",
-      "entry_type": "term",
-      "front": {
-        "text": "\u63db",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u63db",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "hu\u00e0n - to change; exchange",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u63db",
-          "url": "https://www.dong-chinese.com/wiki/%E6%8F%9B"
-        }
-      ],
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.8568430190424229,
-        "difficulty": 9.944581020693098,
-        "interval_days": 1,
-        "reviews": 19,
-        "passing_reviews": 6,
-        "lapses": 6,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T14:13:29.970000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
-      },
-      "deck_id": "hsk",
-      "deck_title": "HSK Vocabulary",
-      "front_text_scale": 2.0
-    },
-    {
       "id": "hsk-0154",
       "entry_type": "term",
       "front": {
@@ -1970,126 +1924,25 @@
           "url": "https://www.dong-chinese.com/wiki/%E5%8A%A9"
         }
       ],
-      "available_at": "2026-12-28T16:00:00Z",
+      "available_at": "2026-12-29T15:58:18.259000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 3.2139732222178363,
-        "difficulty": 8.829488222130703,
-        "interval_days": 3,
-        "reviews": 5,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.7938851459630031,
+        "difficulty": 9.600489107391288,
+        "interval_days": 0,
+        "reviews": 6,
         "passing_reviews": 2,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T11:31:18.553000Z",
-        "next_due_at": "2026-12-23T16:00:00Z"
+        "lapses": 2,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-29T15:48:18.259000Z",
+        "next_due_at": "2026-12-29T15:58:18.259000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "7d",
-        "good": "9d",
-        "easy": "14d"
-      },
-      "deck_id": "hsk",
-      "deck_title": "HSK Vocabulary",
-      "front_text_scale": 2.0
-    },
-    {
-      "id": "hsk-0328",
-      "entry_type": "term",
-      "front": {
-        "text": "\u8349",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u8349",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "c\u01ceo - grass",
-        "notes": null
-      },
-      "character_links": [
-        {
-          "character": "\u8349",
-          "url": "https://www.dong-chinese.com/wiki/%E8%8D%89"
-        }
-      ],
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.463052786420182,
-        "difficulty": 9.934072776791405,
-        "interval_days": 1,
-        "reviews": 13,
-        "passing_reviews": 5,
-        "lapses": 3,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T13:49:01.621000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "3d"
-      },
-      "deck_id": "hsk",
-      "deck_title": "HSK Vocabulary",
-      "front_text_scale": 2.0
-    },
-    {
-      "id": "hsk-0259",
-      "entry_type": "term",
-      "front": {
-        "text": "\u5f80",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u5f80",
-          "lang": "zh-CN"
-        }
-      },
-      "back": {
-        "text": "w\u01ceng - towards",
-        "notes": null,
-        "example_sentence": {
-          "text": "\u8acb\u5f80\u524d\u9762\u8d70\u3002",
-          "transliteration": "Q\u01d0ng w\u01ceng qi\u00e1nmi\u00e0n z\u01d2u.",
-          "translation": "Please walk towards the front.",
-          "speak": {
-            "text": "\u8acb\u5f80\u524d\u9762\u8d70\u3002",
-            "lang": "zh-CN"
-          }
-        }
-      },
-      "character_links": [
-        {
-          "character": "\u5f80",
-          "url": "https://www.dong-chinese.com/wiki/%E5%BE%80"
-        }
-      ],
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.446033169650696,
-        "difficulty": 9.943002915163369,
-        "interval_days": 2,
-        "reviews": 18,
-        "passing_reviews": 7,
-        "lapses": 4,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-21T15:52:55.088000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "4d",
-        "good": "5d",
-        "easy": "7d"
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "hsk",
       "deck_title": "HSK Vocabulary",
