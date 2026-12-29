@@ -5,13 +5,13 @@
   "front_text_scale": 1.0,
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T08:11:32.572020Z",
-  "state_revision": 161,
+  "compiled_at": "2026-12-29T08:11:56.811337Z",
+  "state_revision": 164,
   "daily_progress": {
     "total": 33,
-    "new": 4,
-    "review": 15,
-    "done": 14
+    "new": 3,
+    "review": 14,
+    "done": 16
   },
   "processed_event_ids": [
     "32e027c4-ee53-4683-97e8-288c60646f95",
@@ -140,7 +140,10 @@
     "c965ca58-2aec-4a7f-a97d-d3c2d2a28e75",
     "255601af-3674-4471-8ff8-5aff2ba9037b",
     "da94233d-978c-4a2e-a625-ed293755ec83",
-    "47eebfdd-8aac-4c8b-b00f-c4f29b41a6ee"
+    "47eebfdd-8aac-4c8b-b00f-c4f29b41a6ee",
+    "e883a660-f93d-4a6e-8090-06f971507fe8",
+    "d44d91a2-6e9d-4c10-8b97-8cfa94fcb951",
+    "7674fb98-a2a0-4358-84bb-404b8be78042"
   ],
   "cards": [
     {
@@ -181,43 +184,6 @@
       }
     },
     {
-      "id": "cantonese_listening-2026-11-26-yue-0010",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u4f62\u5514\u98f2\u9152\uff0c\u6de8\u4fc2\u98f2\u8336\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "He doesn't drink alcohol; he only drinks tea.",
-        "notes": "K\u00e9uih m\u0300h y\u00e1m j\u00e1u, jingh haih y\u00e1m ch\u00e0h.\n\n\u4f62\u5514\u98f2\u9152\uff0c\u6de8\u4fc2\u98f2\u8336\u3002\n\n\u9152 is a noun meaning \u201calcohol/wine\u201d and is the object of \u98f2."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.4519388312378145,
-        "difficulty": 7.5918339286046,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-22T07:18:00.111000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "8d",
-        "easy": "13d"
-      }
-    },
-    {
       "id": "cantonese_listening-2026-11-27-yue-0020",
       "front": {
         "text": "",
@@ -251,43 +217,6 @@
         "again": "10m",
         "hard": "2d",
         "good": "3d",
-        "easy": "4d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-27-yue-0021",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u8def\u9762\u6fd5\u6fd5\uff0c\u884c\u8def\u6642\u8981\u5c0f\u5fc3\u5572\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The pavement is wet, so be careful when walking.",
-        "notes": "louh m\u00edhn sahp sahp, h\u00e0hng louh s\u00ech y\u0101u s\u0101u s\u0101m d\u012b.\n\n\u8def\u9762\u6fd5\u6fd5\uff0c\u884c\u8def\u6642\u8981\u5c0f\u5fc3\u5572\u3002\n\n\u5c0f\u5fc3 means \u201ccarefully\u201d and is used as an adverb here, softened by \u5572 in an imperative."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 8.39479117018528,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-22T07:19:18.547000Z",
-        "next_due_at": "2026-12-22T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
         "easy": "4d"
       }
     },
@@ -687,31 +616,6 @@
       }
     },
     {
-      "id": "cantonese_listening-2026-11-29-yue-0045",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u65b0\u569f\u5605\u79d8\u66f8\u597d\u6709\u79ae\u8c8c\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The new secretary is very polite.",
-        "notes": "S\u0101n l\u00e0ih ge bei sy\u016b h\u00f3u y\u00e1uh l\u00e1ih maauh.\n\n\u65b0\u569f\u5605\u79d8\u66f8\u597d\u6709\u79ae\u8c8c\u3002\n\n\u79d8\u66f8 is a noun meaning 'secretary'; it is the head noun modified by \u65b0\u569f\u5605."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "cantonese_listening-2026-11-29-yue-0046",
       "front": {
         "text": "",
@@ -790,6 +694,43 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-29T08:09:33.270000Z",
         "next_due_at": "2026-12-29T08:19:33.270000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "cantonese_listening-2026-11-29-yue-0045",
+      "front": {
+        "text": "",
+        "speak": {
+          "text": "\u65b0\u569f\u5605\u79d8\u66f8\u597d\u6709\u79ae\u8c8c\u3002",
+          "lang": "yue-HK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "The new secretary is very polite.",
+        "notes": "S\u0101n l\u00e0ih ge bei sy\u016b h\u00f3u y\u00e1uh l\u00e1ih maauh.\n\n\u65b0\u569f\u5605\u79d8\u66f8\u597d\u6709\u79ae\u8c8c\u3002\n\n\u79d8\u66f8 is a noun meaning 'secretary'; it is the head noun modified by \u65b0\u569f\u5605."
+      },
+      "presentation": "audio_only",
+      "available_at": "2026-12-29T08:20:23.903000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-29T08:10:23.903000Z",
+        "next_due_at": "2026-12-29T08:20:23.903000Z"
       },
       "schedule_previews": {
         "again": "10m",
