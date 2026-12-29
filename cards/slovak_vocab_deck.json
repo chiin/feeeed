@@ -5,18 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T08:36:01.687248Z",
-  "state_revision": 1784,
+  "compiled_at": "2026-12-29T08:37:06.036019Z",
+  "state_revision": 1787,
   "daily_progress": {
     "total": 35,
     "new": 2,
-    "review": 5,
-    "done": 28
+    "review": 2,
+    "done": 31
   },
   "processed_event_ids": [
-    "219d5eda-94b2-4a6d-9ec4-18a3e1e4b842",
-    "41f2762e-d2aa-4190-b03d-c4007b357e06",
-    "c868eba5-ef10-4cc3-a028-0269dcfbb0fc",
     "44193d38-120b-4ce3-8e0f-c93230172568",
     "9c4b16ac-0f1d-4066-abbc-d47652940d8a",
     "38607728-887f-4142-9045-000730c19529",
@@ -1013,46 +1010,12 @@
     "2261730b-6caf-45e3-bb7d-77f61a1f6915",
     "e7426ee4-9ff0-4c7d-ac1d-cb7418c42e95",
     "16a41a6b-1792-4a56-95b0-30fd284288f7",
-    "7fe719c2-aeca-42fe-a524-8bab402decb6"
+    "7fe719c2-aeca-42fe-a524-8bab402decb6",
+    "96920189-c493-4f15-9e19-4a35dd1b8a35",
+    "7960d1a9-5964-458a-924d-e30229b3d101",
+    "1284d72f-40d6-41ca-a9a0-b3828065895b"
   ],
   "cards": [
-    {
-      "id": "slovak-0466",
-      "entry_type": "term",
-      "front": {
-        "text": "hned'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "hned'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "at once; immediately",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.6558721317157118,
-        "difficulty": 9.438432093019808,
-        "interval_days": 1,
-        "reviews": 5,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T08:39:20.412000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
     {
       "id": "slovak-0496",
       "entry_type": "term",
@@ -1138,80 +1101,6 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0520",
-      "entry_type": "term",
-      "front": {
-        "text": "priat' si",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "priat' si",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to wish",
-        "notes": null
-      },
-      "available_at": "2026-12-29T08:30:43.696000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-29T08:20:43.696000Z",
-        "next_due_at": "2026-12-29T08:30:43.696000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "slovak-0525",
-      "entry_type": "term",
-      "front": {
-        "text": "pri + locative",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "pri + locative",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "beside; near",
-        "notes": null
-      },
-      "available_at": "2026-12-29T08:30:53.763000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2026-12-29T08:20:53.763000Z",
-        "next_due_at": "2026-12-29T08:30:53.763000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     },
     {
