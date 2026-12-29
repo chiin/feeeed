@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T08:21:55.196451Z",
+  "compiled_at": "2026-12-29T08:22:21.196308Z",
   "state_revision": 564,
   "source_revisions": {
     "slovak_vocab": 1760,
-    "slovak_sentences": 731
+    "slovak_sentences": 734
   },
   "daily_progress": {
     "total": 50,
     "new": 23,
-    "review": 22,
-    "done": 5
+    "review": 19,
+    "done": 8
   },
   "processed_event_ids": [
     "ca93eadc-f24d-4aca-a281-d37ad5dd4631",
@@ -1643,7 +1643,10 @@
     "8a40410b-32b5-4c50-b535-ef2348f8cbec",
     "8e92e561-dcb8-4baa-9fcc-a9b1ec673f8a",
     "13d3a247-5a61-45dd-90e0-ba55efde86ab",
-    "4b58548e-289c-4f0d-aff6-6595094e9805"
+    "4b58548e-289c-4f0d-aff6-6595094e9805",
+    "3613371f-5a2a-4436-91d5-fb629367ef06",
+    "4a30c4d3-12de-494d-9231-6b205a099ba7",
+    "32156b6d-23d2-4c44-839a-158cfd1820d0"
   ],
   "cards": [
     {
@@ -1687,46 +1690,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak_reading-2026-12-20-slovak-0409",
-      "front": {
-        "text": "M\u00e1m \u010derven\u00fa ta\u0161ku.",
-        "speak": {
-          "text": "M\u00e1m \u010derven\u00fa ta\u0161ku.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I have a red bag.",
-        "notes": "/\u02c8t\u0282\u025br\u028benu\u02d0/\n\n\u010derven\u00fa is the feminine accusative singular form of the adjective \u010derven\u00fd (red), modifying the noun ta\u0161ka (bag)."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T08:58:04.040000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
       "id": "slovak-0525",
       "entry_type": "term",
       "front": {
@@ -1765,86 +1728,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-19-slovak-0405",
-      "front": {
-        "text": "Idu k mestu pomal\u00fdm krokom.",
-        "speak": {
-          "text": "Idu k mestu pomal\u00fdm krokom.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "They are walking towards the town at a slow pace.",
-        "notes": "/k \u02c8m\u025bstu/\n\nPreposition k + dative (mestu) expressing direction towards a town."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.08335671711031604,
-        "difficulty": 9.192797649512254,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T09:12:44.878000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-19-slovak-0402",
-      "front": {
-        "text": "Sed\u00edme v kaviarni a rozpr\u00e1vame.",
-        "speak": {
-          "text": "Sed\u00edme v kaviarni a rozpr\u00e1vame.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We are sitting in a caf\u00e9 and chatting.",
-        "notes": "/v \u02c8kaviar\u0272i/\n\nPreposition v + locative (kaviarni) indicating location inside a building."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T09:02:57.251000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0443",
