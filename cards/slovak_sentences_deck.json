@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T08:30:56.893800Z",
-  "state_revision": 741,
+  "compiled_at": "2026-12-29T08:31:22.216424Z",
+  "state_revision": 744,
   "daily_progress": {
     "total": 15,
-    "new": 4,
+    "new": 2,
     "review": 1,
-    "done": 10
+    "done": 12
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -650,71 +650,12 @@
     "cf0a5cc2-d565-418b-bfc3-eb93228d1187",
     "2d289c34-711e-4143-9d71-443ee9e553c4",
     "2bb7cf8c-5fc6-4c59-b0e6-8d8d8f55a055",
-    "d8ee9435-dbc3-44c1-acff-fa14a7e05745"
+    "d8ee9435-dbc3-44c1-acff-fa14a7e05745",
+    "e21c1fe2-63a6-4b01-8b72-c6a531e29014",
+    "a1a3b4e0-6e1f-45c6-9efb-12337f4020cf",
+    "ef3d47c4-d98c-4767-b0fc-17157caffcb0"
   ],
   "cards": [
-    {
-      "id": "slovak_reading-2026-12-18-slovak-0397",
-      "front": {
-        "text": "Vlak sa pomaly bl\u00ed\u017ei k Bratislave.",
-        "speak": {
-          "text": "Vlak sa pomaly bl\u00ed\u017ei k Bratislave.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The train is slowly approaching Bratislava.",
-        "notes": "[\u0261\u02c8bracisla\u028b\u025b]\n\n'k' is a preposition governing the dative case; 'Bratislave' is the dative singular of 'Bratislava'; the phrase expresses direction toward the city \u2014 the train is heading toward Bratislava."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.7520195723811182,
-        "difficulty": 9.17883322115958,
-        "interval_days": 1,
-        "reviews": 4,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T08:36:29.665000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-28-slovak-0161",
-      "front": {
-        "text": "Chcem sa nau\u010di\u0165 \u010d\u00edta\u0165 r\u00fdchlo.",
-        "speak": {
-          "text": "Chcem sa nau\u010di\u0165 \u010d\u00edta\u0165 r\u00fdchlo.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want to learn to read quickly.",
-        "notes": "/\u02c8t\u0283i\u02d0ta\u02d0c/\n\nInfinitive of the verb meaning 'to read'; used after the phrase 'chcem sa nau\u010di\u0165' to name the skill the speaker wants to acquire."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
     {
       "id": "slovak_reading-2026-12-29-slovak-0171",
       "front": {
@@ -729,31 +670,6 @@
       "back": {
         "text": "I am studying at school.",
         "notes": "[\u02c8u\u02d0t\u0283im sa]\n\nReflexive verb \"u\u010di\u0165 sa\" (to study), first-person singular present tense \"u\u010d\u00edm sa\" with the reflexive pronoun \"sa\"."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-29-slovak-0172",
-      "front": {
-        "text": "Var\u00edme obed.",
-        "speak": {
-          "text": "Var\u00edme obed.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We are cooking lunch.",
-        "notes": "[\u02c8vari\u02d0m\u025b]\n\nVerb \"vari\u0165\" (to cook), first-person plural present tense \"var\u00edme\"."
       },
       "presentation": "text_reading",
       "available_at": "2026-12-28T16:00:00Z",
@@ -788,6 +704,43 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-28-slovak-0161",
+      "front": {
+        "text": "Chcem sa nau\u010di\u0165 \u010d\u00edta\u0165 r\u00fdchlo.",
+        "speak": {
+          "text": "Chcem sa nau\u010di\u0165 \u010d\u00edta\u0165 r\u00fdchlo.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I want to learn to read quickly.",
+        "notes": "/\u02c8t\u0283i\u02d0ta\u02d0c/\n\nInfinitive of the verb meaning 'to read'; used after the phrase 'chcem sa nau\u010di\u0165' to name the skill the speaker wants to acquire."
+      },
+      "presentation": "text_reading",
+      "available_at": "2026-12-29T08:40:40.841000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-29T08:30:40.841000Z",
+        "next_due_at": "2026-12-29T08:40:40.841000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       }
     }
   ]
