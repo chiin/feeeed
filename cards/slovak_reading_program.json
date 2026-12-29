@@ -4,25 +4,19 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T08:21:19.575675Z",
+  "compiled_at": "2026-12-29T08:21:55.196451Z",
   "state_revision": 564,
   "source_revisions": {
-    "slovak_vocab": 1754,
+    "slovak_vocab": 1760,
     "slovak_sentences": 731
   },
   "daily_progress": {
     "total": 50,
-    "new": 26,
-    "review": 23,
-    "done": 1
+    "new": 23,
+    "review": 22,
+    "done": 5
   },
   "processed_event_ids": [
-    "02ec2381-e4e5-42d4-99a1-e6ff3a223c65",
-    "5a610b8d-6027-4a92-89fd-de3787aa6e9f",
-    "ad073ef2-28ea-4a3d-a255-ac6859e002d9",
-    "a38cf8c3-400e-4605-88fa-3232e104893d",
-    "4b05ee62-bc56-401a-aadf-764506057997",
-    "08186e6f-3bb9-4d01-b385-e10652cc4236",
     "ca93eadc-f24d-4aca-a281-d37ad5dd4631",
     "40f599e4-cedd-4b16-95c7-e65f542a0fde",
     "2600f59a-5df6-4509-9589-e75c86ef0e6b",
@@ -1017,6 +1011,12 @@
     "55879b54-e5f0-4bda-9bc3-90a2e3166274",
     "25c25f31-acfa-4601-9f23-dc1d746a715b",
     "1c0f18a1-1127-4a97-bbbd-c406c6b0784b",
+    "96e3ea00-c8a8-49a1-a98a-1fc744defabc",
+    "fe1f8b32-b5bb-487f-8a03-34e5a82fa68f",
+    "290172a6-fb0a-4c4b-8760-4037da402749",
+    "9f0d6c54-e5aa-4ac5-9b61-fae4fdd80df1",
+    "cea6bd67-3793-403f-b263-ad80d51e6cca",
+    "f2f18e75-6f1b-4a19-9414-f6a93e4532b4",
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
     "1b661cb7-1889-407a-b4e5-15aac3ffca55",
     "b1e73139-ac5d-4301-918a-0a135aec15d9",
@@ -1662,13 +1662,25 @@
         "text": "to wish",
         "notes": null
       },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-29T08:30:43.696000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-29T08:20:43.696000Z",
+        "next_due_at": "2026-12-29T08:30:43.696000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
@@ -1730,41 +1742,25 @@
         "text": "beside; near",
         "notes": null
       },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
+      "available_at": "2026-12-29T08:30:53.763000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-29T08:20:53.763000Z",
+        "next_due_at": "2026-12-29T08:30:53.763000Z"
+      },
       "schedule_previews": {
         "again": "10m",
         "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0516",
-      "entry_type": "sentence",
-      "front": {
-        "text": "nechcem mlieko; chcem k\u00e1vu",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "nechcem mlieko; chcem k\u00e1vu",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I don't want milk; I want coffee",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
@@ -1809,126 +1805,6 @@
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
       "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0489",
-      "entry_type": "term",
-      "front": {
-        "text": "pam\u00e4tat'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "pam\u00e4tat'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to remember",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.6825982499532058,
-        "difficulty": 8.25557787278606,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T08:50:16.865000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0191",
-      "entry_type": "term",
-      "front": {
-        "text": "ked'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ked'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "when",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 31.679226101746565,
-        "difficulty": 2.1043313908464483,
-        "interval_days": 32,
-        "reviews": 3,
-        "passing_reviews": 3,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T04:07:13.161000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "83d",
-        "good": "118d",
-        "easy": "193d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0501",
-      "entry_type": "term",
-      "front": {
-        "text": "iste\u017ee",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "iste\u017ee",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "certainly",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.08335671711031604,
-        "difficulty": 9.192797649512254,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T08:57:45.563000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
     },
     {
       "id": "slovak_reading-2026-12-19-slovak-0402",
@@ -2410,9 +2286,9 @@
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "82d",
-        "good": "116d",
-        "easy": "189d"
+        "hard": "83d",
+        "good": "118d",
+        "easy": "193d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
