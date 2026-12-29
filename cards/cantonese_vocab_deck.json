@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T08:18:31.721061Z",
-  "state_revision": 345,
+  "compiled_at": "2026-12-29T08:18:55.257747Z",
+  "state_revision": 349,
   "daily_progress": {
     "total": 73,
-    "new": 10,
-    "review": 24,
-    "done": 39
+    "new": 8,
+    "review": 23,
+    "done": 42
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -327,7 +327,11 @@
     "d0c9d917-73da-4d16-a9e7-dbf517892ea0",
     "677bcae2-549c-4515-b6a0-295fa484e654",
     "c4c72913-b14a-467c-8af6-6602dcd91b3e",
-    "d0b4006d-efda-4649-a3c5-53242fc90611"
+    "d0b4006d-efda-4649-a3c5-53242fc90611",
+    "e7568bea-be74-4716-861c-754ae00c3f59",
+    "25c2376a-feda-4f7e-828c-8227b66a19b8",
+    "2cf38414-c8bb-4579-a9ac-da884dac1c4c",
+    "899fd83a-367c-4154-82c2-6348234e1046"
   ],
   "cards": [
     {
@@ -700,52 +704,6 @@
       }
     },
     {
-      "id": "yue-0048",
-      "entry_type": "term",
-      "front": {
-        "text": "to collaborate, work together",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "hahpjok",
-        "notes": "\u5408\u4f5c",
-        "speak": {
-          "text": "\u5408\u4f5c",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u5462\u500b\u8a08\u5283\u6211\u54cb\u8981\u5408\u4f5c\u5148\u505a\u5f97\u5b8c\u3002",
-          "transliteration": "N\u012b go gai waahk ng\u00f3h deih yiu hahp jok s\u012bn jouh d\u0101k y\u00f9hn.",
-          "translation": "We need to collaborate on this plan before we can finish it.",
-          "speak": {
-            "text": "\u5462\u500b\u8a08\u5283\u6211\u54cb\u8981\u5408\u4f5c\u5148\u505a\u5f97\u5b8c\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2236836277042822,
-        "difficulty": 8.919615945334357,
-        "interval_days": 1,
-        "reviews": 4,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T05:43:21.225000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "3d"
-      }
-    },
-    {
       "id": "yue-0073",
       "entry_type": "term",
       "front": {
@@ -921,43 +879,6 @@
         "lapses": 0,
         "last_rating": "hard",
         "last_reviewed_at": "2026-12-28T07:01:30.483000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "5d",
-        "easy": "7d"
-      }
-    },
-    {
-      "id": "yue-0107",
-      "entry_type": "term",
-      "front": {
-        "text": "to move",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "b\u016bn",
-        "notes": "\u642c",
-        "speak": {
-          "text": "\u642c",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T06:10:14.737000Z",
         "next_due_at": "2026-12-28T16:00:00Z"
       },
       "schedule_previews": {
@@ -1167,31 +1088,6 @@
       }
     },
     {
-      "id": "yue-0132",
-      "entry_type": "term",
-      "front": {
-        "text": "Beijing",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "B\u0101kg\u012bng",
-        "notes": "\u5317\u4eac",
-        "speak": {
-          "text": "\u5317\u4eac",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "yue-0134",
       "entry_type": "term",
       "front": {
@@ -1254,31 +1150,6 @@
         "notes": "\u719f",
         "speak": {
           "text": "\u719f",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0146",
-      "entry_type": "term",
-      "front": {
-        "text": "Japanese",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Yahtb\u00fany\u00e0hn",
-        "notes": "\u65e5\u672c\u4eba",
-        "speak": {
-          "text": "\u65e5\u672c\u4eba",
           "lang": "yue-HK"
         }
       },
@@ -1523,6 +1394,43 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-29T08:10:03.880000Z",
         "next_due_at": "2026-12-29T08:20:03.880000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0107",
+      "entry_type": "term",
+      "front": {
+        "text": "to move",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "b\u016bn",
+        "notes": "\u642c",
+        "speak": {
+          "text": "\u642c",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-29T08:27:15.059000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.3753949287873252,
+        "difficulty": 8.378632117467106,
+        "interval_days": 0,
+        "reviews": 2,
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-29T08:17:15.059000Z",
+        "next_due_at": "2026-12-29T08:27:15.059000Z"
       },
       "schedule_previews": {
         "again": "10m",
