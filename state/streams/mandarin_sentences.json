@@ -5,7 +5,7 @@
     "version": 1,
     "desired_retention": 0.9
   },
-  "revision": 634,
+  "revision": 637,
   "cards": {
     "mandarin_reading-2026-09-06-hsk-0158": {
       "state": "review",
@@ -1323,15 +1323,15 @@
     "mandarin_reading-2026-11-26-hsk-0092": {
       "state": "review",
       "step": null,
-      "stability": 21.70488242533657,
-      "difficulty": 4.743333999340863,
-      "interval_days": 22,
-      "reviews": 3,
+      "stability": 48.31075939647788,
+      "difficulty": 6.4956085174236735,
+      "interval_days": 48,
+      "reviews": 4,
       "passing_reviews": 2,
       "lapses": 0,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-07T00:17:32.069000Z",
-      "next_due_at": "2026-12-28T16:00:00Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-29T15:45:13.070000Z",
+      "next_due_at": "2027-02-14T16:00:00Z"
     },
     "mandarin_reading-2026-11-27-hsk-0093": {
       "state": "review",
@@ -1737,17 +1737,17 @@
       "next_due_at": "2027-01-11T16:00:00Z"
     },
     "mandarin_reading-2026-12-17-hsk-0259": {
-      "state": "review",
-      "step": null,
-      "stability": 0.6596743320386499,
-      "difficulty": 7.382336607835277,
-      "interval_days": 1,
-      "reviews": 3,
+      "state": "relearning",
+      "step": 0,
+      "stability": 0.31311112238107,
+      "difficulty": 9.12482021240336,
+      "interval_days": 0,
+      "reviews": 4,
       "passing_reviews": 2,
-      "lapses": 1,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-22T09:21:43.991000Z",
-      "next_due_at": "2026-12-22T16:00:00Z"
+      "lapses": 2,
+      "last_rating": "again",
+      "last_reviewed_at": "2026-12-29T15:45:23.288000Z",
+      "next_due_at": "2026-12-29T15:55:23.288000Z"
     },
     "mandarin_reading-2026-12-16-hsk-0187": {
       "state": "review",
@@ -1869,15 +1869,15 @@
     "mandarin_reading-2026-12-17-hsk-0372": {
       "state": "review",
       "step": null,
-      "stability": 2.3065,
-      "difficulty": 2.118103970459016,
-      "interval_days": 2,
-      "reviews": 1,
+      "stability": 13.796182036761163,
+      "difficulty": 4.752858488532557,
+      "interval_days": 14,
+      "reviews": 2,
       "passing_reviews": 1,
       "lapses": 0,
-      "last_rating": "good",
-      "last_reviewed_at": "2026-12-21T15:51:01.623000Z",
-      "next_due_at": "2026-12-22T16:00:00Z"
+      "last_rating": "hard",
+      "last_reviewed_at": "2026-12-29T15:44:51.109000Z",
+      "next_due_at": "2027-01-11T16:00:00Z"
     },
     "mandarin_reading-2026-12-20-hsk-0270": {
       "state": "review",
@@ -4076,6 +4076,18 @@
     "dd7966b1-53d7-4d83-b31d-cc879aaa674d": {
       "processed_at": "2026-12-29T15:41:58.494134Z",
       "status": "applied"
+    },
+    "686e0f10-116d-4c1e-9ed5-8cbea9afd7c1": {
+      "processed_at": "2026-12-29T15:48:34.613791Z",
+      "status": "applied"
+    },
+    "ebc9a691-9a92-450c-948e-28b9dd249d16": {
+      "processed_at": "2026-12-29T15:48:34.613791Z",
+      "status": "applied"
+    },
+    "1e88374a-14a5-498f-90c5-d72ad229d41c": {
+      "processed_at": "2026-12-29T15:48:34.613791Z",
+      "status": "applied"
     }
   },
   "daily_batch": {
@@ -4096,23 +4108,11 @@
     ],
     "active": [
       {
-        "card_id": "mandarin_reading-2026-12-17-hsk-0259",
-        "available_at": "2026-12-28T16:00:00Z"
-      },
-      {
         "card_id": "mandarin_reading-2026-12-17-hsk-0370",
         "available_at": "2026-12-28T16:00:00Z"
       },
       {
-        "card_id": "mandarin_reading-2026-12-17-hsk-0372",
-        "available_at": "2026-12-28T16:00:00Z"
-      },
-      {
         "card_id": "mandarin_reading-2026-12-22-hsk-0163",
-        "available_at": "2026-12-28T16:00:00Z"
-      },
-      {
-        "card_id": "mandarin_reading-2026-11-26-hsk-0092",
         "available_at": "2026-12-28T16:00:00Z"
       },
       {
@@ -4122,6 +4122,10 @@
       {
         "card_id": "mandarin_reading-2026-12-17-hsk-0296",
         "available_at": "2026-12-28T16:00:00Z"
+      },
+      {
+        "card_id": "mandarin_reading-2026-12-17-hsk-0259",
+        "available_at": "2026-12-29T15:55:23.288000Z"
       }
     ]
   },
