@@ -4,24 +4,19 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2026-12-29",
   "batch_date": "2026-12-29",
-  "compiled_at": "2026-12-29T08:25:03.175575Z",
+  "compiled_at": "2026-12-29T08:25:33.634745Z",
   "state_revision": 564,
   "source_revisions": {
-    "slovak_vocab": 1763,
+    "slovak_vocab": 1768,
     "slovak_sentences": 734
   },
   "daily_progress": {
     "total": 50,
-    "new": 22,
-    "review": 17,
-    "done": 11
+    "new": 18,
+    "review": 16,
+    "done": 16
   },
   "processed_event_ids": [
-    "9e766205-62c0-4901-8b3c-cd6ac3b35689",
-    "628e4d88-f3d7-4a16-9b8d-674228f7bf95",
-    "ede6427a-a428-44db-a084-df74b83964e5",
-    "cef39c36-7e6c-47b5-9762-d7e0dfe9359f",
-    "19c7b1f7-d487-4748-b73b-93b82a23ee3c",
     "ed8c607e-9765-480c-a8e3-539b757cbc7c",
     "fca6d2a1-1939-4de0-a4d9-adeba0fbdbb1",
     "1c777a3e-20b3-419b-8b11-c3819ffe459b",
@@ -1017,6 +1012,11 @@
     "f3baf03d-e132-4fb9-8ba8-84ea5085ca70",
     "e6b1e1f8-ab83-4d1d-a8df-d38594dc1249",
     "d34f2b9c-ff69-41b9-bd94-18bfab568478",
+    "200b1ab6-80de-47aa-8b43-be70cfae5e30",
+    "11f20c15-5872-4191-ad89-7f328ea82f39",
+    "bd8deba3-ae33-43fa-95a5-aaa832734873",
+    "92bf017c-9710-458b-ae06-920f82b833c8",
+    "1b7930c2-68d7-4afc-99e3-5af2b9cd0d33",
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
     "1b661cb7-1889-407a-b4e5-15aac3ffca55",
     "b1e73139-ac5d-4301-918a-0a135aec15d9",
@@ -1730,74 +1730,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "slovak-0529",
-      "entry_type": "term",
-      "front": {
-        "text": "Anna sed\u00ed pri okne",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "Anna sed\u00ed pri okne",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "Anna is sitting beside the window",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0202",
-      "entry_type": "term",
-      "front": {
-        "text": "viete",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "viete",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "you (pl) know",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 31.679226101746565,
-        "difficulty": 2.1043313908464483,
-        "interval_days": 32,
-        "reviews": 3,
-        "passing_reviews": 3,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-11-27T08:22:37.376000Z",
-        "next_due_at": "2026-12-28T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "83d",
-        "good": "118d",
-        "easy": "193d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "slovak_reading-2026-12-20-slovak-0408",
       "front": {
         "text": "Otec si na koncert obliekol biely oblek.",
@@ -1836,90 +1768,6 @@
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
       "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak-0514",
-      "entry_type": "sentence",
-      "front": {
-        "text": "chceme \u00edst' do kina",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "chceme \u00edst' do kina",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "we want to go to the cinema",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0521",
-      "entry_type": "sentence",
-      "front": {
-        "text": "prajem si",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "prajem si",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I wish",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak-0517",
-      "entry_type": "sentence",
-      "front": {
-        "text": "\u010do chcete?",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "\u010do chcete?",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "what do you want?",
-        "notes": null
-      },
-      "available_at": "2026-12-28T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      },
-      "deck_id": "slovak_vocab",
-      "deck_title": "Slovak Vocabulary",
-      "front_text_scale": 1.5
     },
     {
       "id": "slovak_reading-2026-12-28-slovak-0157",
