@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 78,
+  "revision": 81,
   "vocabulary": {
     "yue-0001": {
       "status": "sentence_reinforcement",
@@ -11,9 +11,10 @@
     },
     "yue-0003": {
       "status": "sentence_reinforcement",
-      "sentence_pass_count": 0,
+      "sentence_pass_count": 1,
       "introduced_at": "2026-11-26T06:59:54.617529Z",
-      "introduction_strategy": "vocabulary_first"
+      "introduction_strategy": "vocabulary_first",
+      "last_sentence_pass_at": "2026-12-31T04:33:12.831000Z"
     },
     "yue-0004": {
       "status": "sentence_reinforcement",
@@ -61,11 +62,12 @@
       "introduction_strategy": "vocabulary_first"
     },
     "yue-0013": {
-      "status": "sentence_reinforcement",
-      "sentence_pass_count": 2,
+      "status": "sentence_complete",
+      "sentence_pass_count": 3,
       "introduced_at": "2026-11-26T06:59:54.617529Z",
       "introduction_strategy": "vocabulary_first",
-      "last_sentence_pass_at": "2026-12-29T06:02:19.885000Z"
+      "last_sentence_pass_at": "2026-12-31T04:33:20.357000Z",
+      "completed_at": "2026-12-31T04:33:20.357000Z"
     },
     "yue-0014": {
       "status": "sentence_reinforcement",
@@ -223,10 +225,10 @@
     },
     "yue-0037": {
       "status": "sentence_reinforcement",
-      "sentence_pass_count": 1,
+      "sentence_pass_count": 2,
       "introduced_at": "2026-11-28T16:00:38.667567Z",
       "introduction_strategy": "vocabulary_first",
-      "last_sentence_pass_at": "2026-12-29T05:41:12.067000Z"
+      "last_sentence_pass_at": "2026-12-31T04:33:27.709000Z"
     },
     "yue-0038": {
       "status": "sentence_reinforcement",
@@ -1027,6 +1029,18 @@
     },
     "8e3eadf3-d27c-4928-b5f6-0d7969b9f7d0": {
       "processed_at": "2026-12-29T09:11:36.821913Z",
+      "status": "applied"
+    },
+    "8577f562-4449-4318-956d-f8b3d707c183": {
+      "processed_at": "2026-12-31T04:34:03.612870Z",
+      "status": "applied"
+    },
+    "bcf749f5-09ef-4b82-a3d8-0f86feef5aa5": {
+      "processed_at": "2026-12-31T04:34:03.612870Z",
+      "status": "applied"
+    },
+    "f8ac942e-8cfa-4a8b-9269-d73b4e397f88": {
+      "processed_at": "2026-12-31T04:34:03.612870Z",
       "status": "applied"
     }
   },
