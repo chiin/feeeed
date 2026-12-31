@@ -5,13 +5,13 @@
   "front_text_scale": 1.5,
   "batch_id": "2026-12-31",
   "batch_date": "2026-12-31",
-  "compiled_at": "2026-12-31T05:04:15.216499Z",
-  "state_revision": 406,
+  "compiled_at": "2026-12-31T05:05:07.433507Z",
+  "state_revision": 416,
   "daily_progress": {
     "total": 105,
-    "new": 25,
-    "review": 64,
-    "done": 16
+    "new": 22,
+    "review": 62,
+    "done": 21
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -386,7 +386,17 @@
     "25aa99cd-bf64-48de-8b6a-604a6466cb8a",
     "537d19d4-0790-4c6e-80bb-a907d7d1e390",
     "7175fa65-749a-4226-ae3f-30e7685b6409",
-    "fd4e8389-6050-45b7-9569-843d9e2e9c9b"
+    "fd4e8389-6050-45b7-9569-843d9e2e9c9b",
+    "4e3e3afa-bb46-4715-bdc4-ce78a516c16a",
+    "eafc232a-2ce6-44db-aa4b-e3a881e1d5c7",
+    "322b13c9-7601-46fd-8f24-7818d0fe94c6",
+    "27271c89-e3d1-48e0-9a7e-d975e3c6f2c3",
+    "a5778281-3029-42f8-a228-dd5eb3304298",
+    "9c2cc602-8870-4aab-be3f-4e73ce363997",
+    "23fdb415-556d-460b-99dc-a71274d65198",
+    "d9c3a0b7-45c5-4819-96cd-ea84ba847ace",
+    "3546a9e2-a5d8-4047-8c8c-38ddcd75595b",
+    "a0cd15a2-067e-4b34-b725-b44fbe90ca4b"
   ],
   "cards": [
     {
@@ -1284,43 +1294,6 @@
       }
     },
     {
-      "id": "yue-0095",
-      "entry_type": "term",
-      "front": {
-        "text": "a question",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "mahnt\u00e0ih",
-        "notes": "\u554f\u984c",
-        "speak": {
-          "text": "\u554f\u984c",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.3358997622047517,
-        "difficulty": 5.102286904192293,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T06:01:21.548000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "5d",
-        "easy": "7d"
-      }
-    },
-    {
       "id": "yue-0097",
       "entry_type": "term",
       "front": {
@@ -1543,43 +1516,6 @@
       }
     },
     {
-      "id": "yue-0106",
-      "entry_type": "term",
-      "front": {
-        "text": "teacher",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "s\u012bns\u0101ang",
-        "notes": "\u5148\u751f",
-        "speak": {
-          "text": "\u5148\u751f",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.3140467293825921,
-        "difficulty": 7.596784690858309,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:09:40.284000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "5d"
-      }
-    },
-    {
       "id": "yue-0107",
       "entry_type": "term",
       "front": {
@@ -1718,43 +1654,6 @@
         "lapses": 0,
         "last_rating": "hard",
         "last_reviewed_at": "2026-12-29T05:54:04.326000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "6d"
-      }
-    },
-    {
-      "id": "yue-0114",
-      "entry_type": "term",
-      "front": {
-        "text": "vacuous, ignorant",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "m\u00f3uh l\u00edu",
-        "notes": "\u5187\u6599",
-        "speak": {
-          "text": "\u5187\u6599",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 6.7404595108297,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T05:53:49.613000Z",
         "next_due_at": "2026-12-29T16:00:00Z"
       },
       "schedule_previews": {
@@ -1950,43 +1849,6 @@
       }
     },
     {
-      "id": "yue-0130",
-      "entry_type": "term",
-      "front": {
-        "text": "brothers and sisters",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "h\u012bngdaih j\u00edmuih",
-        "notes": "\u5144\u5f1f\u59ca\u59b9",
-        "speak": {
-          "text": "\u5144\u5f1f\u59ca\u59b9",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.08335671711031604,
-        "difficulty": 9.192797649512254,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:39:05.557000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
       "id": "yue-0131",
       "entry_type": "term",
       "front": {
@@ -2021,43 +1883,6 @@
         "hard": "3d",
         "good": "5d",
         "easy": "7d"
-      }
-    },
-    {
-      "id": "yue-0135",
-      "entry_type": "term",
-      "front": {
-        "text": "classroom",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "fos\u0101t",
-        "notes": "\u8ab2\u5ba4",
-        "speak": {
-          "text": "\u8ab2\u5ba4",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.212,
-        "difficulty": 7.604209769076838,
-        "interval_days": 1,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:09:13.326000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "3d"
       }
     },
     {
@@ -2393,43 +2218,6 @@
       }
     },
     {
-      "id": "yue-0096",
-      "entry_type": "term",
-      "front": {
-        "text": "time",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "s\u00echgaan",
-        "notes": "\u6642\u9593",
-        "speak": {
-          "text": "\u6642\u9593",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T05:53:39.601000Z",
-        "next_due_at": "2026-12-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      }
-    },
-    {
       "id": "yue-0118",
       "entry_type": "term",
       "front": {
@@ -2652,43 +2440,6 @@
       }
     },
     {
-      "id": "yue-0134",
-      "entry_type": "term",
-      "front": {
-        "text": "minibus",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "s\u00edub\u0101",
-        "notes": "\u5c0f\u5df4",
-        "speak": {
-          "text": "\u5c0f\u5df4",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T08:55:15.220000Z",
-        "next_due_at": "2026-12-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "7d",
-        "easy": "12d"
-      }
-    },
-    {
       "id": "yue-0136",
       "entry_type": "term",
       "front": {
@@ -2834,81 +2585,6 @@
         "hard": "5d",
         "good": "7d",
         "easy": "12d"
-      }
-    },
-    {
-      "id": "yue-0147",
-      "entry_type": "term",
-      "front": {
-        "text": "school principal",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "haauhj\u00e9ung",
-        "notes": "\u6821\u9577",
-        "speak": {
-          "text": "\u6821\u9577",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0148",
-      "entry_type": "term",
-      "front": {
-        "text": "a study",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "sy\u016bf\u00f3ng",
-        "notes": "\u66f8\u623f",
-        "speak": {
-          "text": "\u66f8\u623f",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "yue-0149",
-      "entry_type": "term",
-      "front": {
-        "text": "a letter",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "seun (f\u016bng) \u00b7 classifier: \u5c01",
-        "notes": "\u4fe1",
-        "speak": {
-          "text": "\u4fe1",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-30T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
       }
     },
     {
@@ -3527,6 +3203,191 @@
         "last_rating": "again",
         "last_reviewed_at": "2026-12-31T04:53:28.929000Z",
         "next_due_at": "2026-12-31T05:03:28.929000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0106",
+      "entry_type": "term",
+      "front": {
+        "text": "teacher",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "s\u012bns\u0101ang",
+        "notes": "\u5148\u751f",
+        "speak": {
+          "text": "\u5148\u751f",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-31T05:13:27.475000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.37025294837906,
+        "difficulty": 9.195307839046066,
+        "interval_days": 0,
+        "reviews": 4,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-31T05:03:27.475000Z",
+        "next_due_at": "2026-12-31T05:13:27.475000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0135",
+      "entry_type": "term",
+      "front": {
+        "text": "classroom",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "fos\u0101t",
+        "notes": "\u8ab2\u5ba4",
+        "speak": {
+          "text": "\u8ab2\u5ba4",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-31T05:13:33.459000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.0998362097615688,
+        "difficulty": 9.197748411765964,
+        "interval_days": 0,
+        "reviews": 3,
+        "passing_reviews": 0,
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-31T05:03:33.459000Z",
+        "next_due_at": "2026-12-31T05:13:33.459000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0147",
+      "entry_type": "term",
+      "front": {
+        "text": "school principal",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "haauhj\u00e9ung",
+        "notes": "\u6821\u9577",
+        "speak": {
+          "text": "\u6821\u9577",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-31T05:13:44.718000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-31T05:03:44.718000Z",
+        "next_due_at": "2026-12-31T05:13:44.718000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0149",
+      "entry_type": "term",
+      "front": {
+        "text": "a letter",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "seun (f\u016bng) \u00b7 classifier: \u5c01",
+        "notes": "\u4fe1",
+        "speak": {
+          "text": "\u4fe1",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-31T05:13:48.642000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-31T05:03:48.642000Z",
+        "next_due_at": "2026-12-31T05:13:48.642000Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "yue-0148",
+      "entry_type": "term",
+      "front": {
+        "text": "a study",
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "sy\u016bf\u00f3ng",
+        "notes": "\u66f8\u623f",
+        "speak": {
+          "text": "\u66f8\u623f",
+          "lang": "yue-HK"
+        }
+      },
+      "available_at": "2026-12-31T05:13:52.383000Z",
+      "scheduler_state": {
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "interval_days": 0,
+        "reviews": 1,
+        "passing_reviews": 0,
+        "lapses": 0,
+        "last_rating": "again",
+        "last_reviewed_at": "2026-12-31T05:03:52.383000Z",
+        "next_due_at": "2026-12-31T05:13:52.383000Z"
       },
       "schedule_previews": {
         "again": "10m",
