@@ -5,13 +5,13 @@
   "front_text_scale": 1.2,
   "batch_id": "2027-01-01",
   "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T09:33:30.980675Z",
-  "state_revision": 764,
+  "compiled_at": "2027-01-01T09:34:14.543234Z",
+  "state_revision": 767,
   "daily_progress": {
     "total": 24,
     "new": 0,
-    "review": 11,
-    "done": 13
+    "review": 8,
+    "done": 16
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -670,7 +670,10 @@
     "d87015ac-8021-47d7-98de-9ca37f0fa38c",
     "99e19b33-8ae1-4d51-af6a-c572e1d85ff1",
     "40ef6f19-32b4-401c-bbf6-73503a8c0d88",
-    "214dca14-d31f-47fb-91fa-3b8ed7aadd66"
+    "214dca14-d31f-47fb-91fa-3b8ed7aadd66",
+    "ead8c00e-daf3-4219-82ab-176e3d74c572",
+    "73c6394d-c422-477e-b301-c77c9a31ce73",
+    "5873873c-68f7-407f-a4f1-d6487808c0f8"
   ],
   "cards": [
     {
@@ -748,43 +751,6 @@
       }
     },
     {
-      "id": "slovak_reading-2026-12-19-slovak-0401",
-      "front": {
-        "text": "Chod\u00edme k lesu ka\u017ed\u00fd de\u0148.",
-        "speak": {
-          "text": "Chod\u00edme k lesu ka\u017ed\u00fd de\u0148.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "We walk towards the forest every day.",
-        "notes": "/k \u02c8l\u025bsu/\n\nPreposition k + dative (lesu) expressing direction towards a place."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.07532800823526371,
-        "difficulty": 9.784718295652558,
-        "interval_days": 1,
-        "reviews": 6,
-        "passing_reviews": 1,
-        "lapses": 2,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T08:25:06.941000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
       "id": "slovak_reading-2026-12-19-slovak-0405",
       "front": {
         "text": "Idu k mestu pomal\u00fdm krokom.",
@@ -812,43 +778,6 @@
         "lapses": 1,
         "last_rating": "hard",
         "last_reviewed_at": "2026-12-29T08:21:03.998000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-20-slovak-0408",
-      "front": {
-        "text": "Otec si na koncert obliekol biely oblek.",
-        "speak": {
-          "text": "Otec si na koncert obliekol biely oblek.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Dad put on a white suit for the concert.",
-        "notes": "[\u02c8bi\u032feli]\n\n'biely' is the masculine singular adjective 'white'. It agrees in gender, number and case with oblek (masculine inanimate; accusative identical to nominative), describing the suit dad put on."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.08335671711031604,
-        "difficulty": 9.44936983341354,
-        "interval_days": 1,
-        "reviews": 4,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:24:49.034000Z",
         "next_due_at": "2026-12-29T16:00:00Z"
       },
       "schedule_previews": {
@@ -1041,43 +970,6 @@
         "hard": "9d",
         "good": "14d",
         "easy": "24d"
-      }
-    },
-    {
-      "id": "slovak_reading-2026-12-19-slovak-0404",
-      "front": {
-        "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
-        "speak": {
-          "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I want to go into town for shopping.",
-        "notes": "/d\u0254 \u02c8m\u025bsta/\n\nPreposition do + genitive (mesta) expressing movement into a town."
-      },
-      "presentation": "text_reading",
-      "available_at": "2027-01-01T09:14:47.226000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.6614165256503188,
-        "difficulty": 7.394502741279718,
-        "interval_days": 0,
-        "reviews": 2,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "again",
-        "last_reviewed_at": "2027-01-01T09:04:47.226000Z",
-        "next_due_at": "2027-01-01T09:14:47.226000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     }
   ]
