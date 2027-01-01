@@ -5,18 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2027-01-01",
   "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T09:37:15.600423Z",
-  "state_revision": 1866,
+  "compiled_at": "2027-01-01T09:38:33.741030Z",
+  "state_revision": 1869,
   "daily_progress": {
     "total": 84,
-    "new": 6,
-    "review": 12,
-    "done": 66
+    "new": 5,
+    "review": 10,
+    "done": 69
   },
   "processed_event_ids": [
-    "47218c76-eb2f-4c0e-ad4d-332fb3ebf48f",
-    "4bd30f52-cc04-4330-89d8-5710fbf5eb22",
-    "2fc64013-c28c-4284-8996-f1477f57969c",
     "8dd5e170-f1a3-4d7d-93e5-f27cfb7751e4",
     "7c2b36e8-b05e-496e-b60f-1f6e61715e3b",
     "21fbd953-bba3-4afb-b11c-98e03aa627e1",
@@ -1013,7 +1010,10 @@
     "cb5506fb-ebc5-41da-8d14-fe11d9cb2de6",
     "6d868638-c9c7-480e-a3d7-e331c0b94314",
     "4cf8c6ad-1809-45f3-ac0d-42f56c577d08",
-    "aab4760c-eab3-42ba-8c24-85cb0f1d62aa"
+    "aab4760c-eab3-42ba-8c24-85cb0f1d62aa",
+    "33d2bd38-7445-49db-ae98-922226642835",
+    "251d49d9-0ff6-4418-b60f-c2616851e21f",
+    "1cb0ee29-07e5-43ed-9fa0-5563cbcfbe87"
   ],
   "cards": [
     {
@@ -1051,52 +1051,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "1d"
-      }
-    },
-    {
-      "id": "slovak-0062",
-      "entry_type": "term",
-      "front": {
-        "text": "tu som",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "tu som",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "here I am",
-        "notes": null,
-        "example_sentence": {
-          "text": "Tu som v kaviarni, chcem k\u00e1vu s mliekom.",
-          "transliteration": "[tu som]",
-          "translation": "Here I am in the cafe, I want coffee with milk.",
-          "speak": {
-            "text": "Tu som v kaviarni, chcem k\u00e1vu s mliekom.",
-            "lang": "sk-SK"
-          }
-        }
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 92.84213741622531,
-        "difficulty": 1.0,
-        "interval_days": 93,
-        "reviews": 3,
-        "passing_reviews": 3,
-        "lapses": 0,
-        "last_rating": "easy",
-        "last_reviewed_at": "2026-09-28T08:26:22.341000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "237d",
-        "good": "332d",
-        "easy": "540d"
       }
     },
     {
@@ -1164,43 +1118,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-12-28T08:46:49.976000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "16d",
-        "easy": "28d"
-      }
-    },
-    {
-      "id": "slovak-0504",
-      "entry_type": "term",
-      "front": {
-        "text": "omeleta",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "omeleta",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "omelette",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T08:38:01.520000Z",
         "next_due_at": "2026-12-29T16:00:00Z"
       },
       "schedule_previews": {
@@ -1496,31 +1413,6 @@
       },
       "back": {
         "text": "we are going to my brother's",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0538",
-      "entry_type": "sentence",
-      "front": {
-        "text": "var\u00edm Igorovi obed",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "var\u00edm Igorovi obed",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I am cooking lunch for Igor",
         "notes": null
       },
       "available_at": "2026-12-31T16:00:00Z",
