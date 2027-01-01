@@ -4,17 +4,17 @@
   "title": "Slovak Vocabulary and Sentences",
   "batch_id": "2027-01-01",
   "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T09:05:34.591782Z",
-  "state_revision": 585,
+  "compiled_at": "2027-01-01T09:16:28.041111Z",
+  "state_revision": 587,
   "source_revisions": {
     "slovak_vocab": 1840,
-    "slovak_sentences": 761
+    "slovak_sentences": 764
   },
   "daily_progress": {
     "total": 108,
     "new": 8,
-    "review": 47,
-    "done": 53
+    "review": 45,
+    "done": 55
   },
   "processed_event_ids": [
     "0dd0c6f0-5954-4c00-8ae4-79aa6948a24b",
@@ -1670,7 +1670,10 @@
     "0460da86-82ca-4c75-8a5c-9669f4ad54e3",
     "304554b3-1cf5-4bb3-9088-9a5c6b0382ff",
     "c70778d4-6f3f-4922-b9f8-a63bb43e6438",
-    "d87015ac-8021-47d7-98de-9ca37f0fa38c"
+    "d87015ac-8021-47d7-98de-9ca37f0fa38c",
+    "99e19b33-8ae1-4d51-af6a-c572e1d85ff1",
+    "40ef6f19-32b4-401c-bbf6-73503a8c0d88",
+    "214dca14-d31f-47fb-91fa-3b8ed7aadd66"
   ],
   "cards": [
     {
@@ -1689,65 +1692,25 @@
         "notes": "/d\u0254 \u02c8m\u025bsta/\n\nPreposition do + genitive (mesta) expressing movement into a town."
       },
       "presentation": "text_reading",
-      "available_at": "2026-12-31T16:00:00Z",
+      "available_at": "2027-01-01T09:14:47.226000Z",
       "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
+        "state": "relearning",
+        "step": 0,
+        "stability": 0.6614165256503188,
+        "difficulty": 7.394502741279718,
+        "interval_days": 0,
+        "reviews": 2,
         "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T08:33:02.476000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
+        "lapses": 1,
+        "last_rating": "again",
+        "last_reviewed_at": "2027-01-01T09:04:47.226000Z",
+        "next_due_at": "2027-01-01T09:14:47.226000Z"
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "11d",
-        "good": "16d",
-        "easy": "28d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
-    },
-    {
-      "id": "slovak_reading-2026-12-29-slovak-0174",
-      "front": {
-        "text": "Viem, kde je Peter.",
-        "speak": {
-          "text": "Viem, kde je Peter.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I know where Peter is.",
-        "notes": "[\u02c8v\u026a\u025bm]\n\nVerb \"vedie\u0165\" (to know), first-person singular present tense \"viem\"."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T08:36:31.965000Z",
-        "next_due_at": "2026-12-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
       },
       "deck_id": "slovak_sentences",
       "deck_title": "Slovak Sentence Practice",
@@ -1872,46 +1835,6 @@
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
       "front_text_scale": 1.5
-    },
-    {
-      "id": "slovak_reading-2026-12-29-slovak-0171",
-      "front": {
-        "text": "U\u010d\u00edm sa v \u0161kole.",
-        "speak": {
-          "text": "U\u010d\u00edm sa v \u0161kole.",
-          "lang": "sk-SK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I am studying at school.",
-        "notes": "[\u02c8u\u02d0t\u0283im sa]\n\nReflexive verb \"u\u010di\u0165 sa\" (to study), first-person singular present tense \"u\u010d\u00edm sa\" with the reflexive pronoun \"sa\"."
-      },
-      "presentation": "text_reading",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T08:35:49.724000Z",
-        "next_due_at": "2026-12-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      },
-      "deck_id": "slovak_sentences",
-      "deck_title": "Slovak Sentence Practice",
-      "front_text_scale": 1.2
     },
     {
       "id": "slovak-0516",
@@ -2450,9 +2373,9 @@
       },
       "schedule_previews": {
         "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
+        "hard": "11d",
+        "good": "16d",
+        "easy": "28d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
@@ -2621,7 +2544,7 @@
         "again": "10m",
         "hard": "6d",
         "good": "7d",
-        "easy": "9d"
+        "easy": "10d"
       },
       "deck_id": "slovak_vocab",
       "deck_title": "Slovak Vocabulary",
