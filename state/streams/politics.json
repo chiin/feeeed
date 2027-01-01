@@ -1,7 +1,7 @@
 {
   "pdf_schema_version": 4,
   "strategy": "random_without_replacement",
-  "revision": 600,
+  "revision": 601,
   "completed_ids": [
     "article_001_Introduction.pdf",
     "article_002_The_evolution_of_politics.pdf",
@@ -341,7 +341,12 @@
       "2027-01-01T14:00:00Z"
     ],
     "processed_reminder_slots": [
-      "2027-01-01T00:00:00Z"
+      "2027-01-01T00:00:00Z",
+      "2027-01-01T01:00:00Z",
+      "2027-01-01T03:00:00Z",
+      "2027-01-01T04:00:00Z",
+      "2027-01-01T05:00:00Z",
+      "2027-01-01T06:00:00Z"
     ]
   },
   "next_release_at": "2027-01-01T16:00:00Z",
@@ -416,6 +421,46 @@
       "pdf_id": "article_057_Republic.pdf",
       "title": "Article 057 Republic",
       "published_at": "2027-01-01T00:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "politics-pdf-reminder-20270101T010000Z",
+      "batch_date": "2027-01-01",
+      "pdf_id": "article_057_Republic.pdf",
+      "title": "Article 057 Republic",
+      "published_at": "2027-01-01T01:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "politics-pdf-reminder-20270101T030000Z",
+      "batch_date": "2027-01-01",
+      "pdf_id": "article_057_Republic.pdf",
+      "title": "Article 057 Republic",
+      "published_at": "2027-01-01T03:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "politics-pdf-reminder-20270101T040000Z",
+      "batch_date": "2027-01-01",
+      "pdf_id": "article_057_Republic.pdf",
+      "title": "Article 057 Republic",
+      "published_at": "2027-01-01T04:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "politics-pdf-reminder-20270101T050000Z",
+      "batch_date": "2027-01-01",
+      "pdf_id": "article_057_Republic.pdf",
+      "title": "Article 057 Republic",
+      "published_at": "2027-01-01T05:00:00Z",
+      "remaining": 10
+    },
+    {
+      "id": "politics-pdf-reminder-20270101T060000Z",
+      "batch_date": "2027-01-01",
+      "pdf_id": "article_057_Republic.pdf",
+      "title": "Article 057 Republic",
+      "published_at": "2027-01-01T06:00:00Z",
       "remaining": 10
     }
   ]
