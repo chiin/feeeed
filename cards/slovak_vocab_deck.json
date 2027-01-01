@@ -5,18 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2027-01-01",
   "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T09:16:28.041111Z",
-  "state_revision": 1840,
+  "compiled_at": "2027-01-01T09:16:49.621937Z",
+  "state_revision": 1843,
   "daily_progress": {
     "total": 84,
     "new": 8,
-    "review": 34,
-    "done": 42
+    "review": 31,
+    "done": 45
   },
   "processed_event_ids": [
-    "0dd0c6f0-5954-4c00-8ae4-79aa6948a24b",
-    "6237d2ad-828b-417d-84ea-e0d18ab99f16",
-    "2f5be8a8-d5ea-4b16-ba64-095f5a7d542a",
     "f51e1d3e-6a1e-41b4-8d21-35301da4e810",
     "838d3969-e2ee-4493-b02c-5ca5a9802e45",
     "c0bfac02-3b2a-42f0-b39b-74ea152ce8f0",
@@ -1013,7 +1010,10 @@
     "6919aae8-3c30-43d0-8e82-6b9e1d7f8a8e",
     "89488ccd-b05b-4ff4-bfcb-1165777a5d25",
     "ae7ef257-9d7d-46c3-804f-b93592a28d71",
-    "9ae3f7fe-f199-4dc9-af51-e7f88a0daec3"
+    "9ae3f7fe-f199-4dc9-af51-e7f88a0daec3",
+    "dbcdf4af-1ced-4748-8166-c3d2ca4bfdd4",
+    "12e63d3c-f08a-4ffe-a33f-f6bb3719ee24",
+    "ef5c6e86-d6b2-408f-ac8a-cdb27b56a27a"
   ],
   "cards": [
     {
@@ -1164,43 +1164,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-12-28T08:37:55.399000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "6d",
-        "good": "8d",
-        "easy": "12d"
-      }
-    },
-    {
-      "id": "slovak-0484",
-      "entry_type": "term",
-      "front": {
-        "text": "meno",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "meno",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "name",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.404701992057237,
-        "difficulty": 7.5918339286046,
-        "interval_days": 2,
-        "reviews": 3,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T08:54:06.379000Z",
         "next_due_at": "2026-12-29T16:00:00Z"
       },
       "schedule_previews": {
@@ -1581,43 +1544,6 @@
       }
     },
     {
-      "id": "slovak-0524",
-      "entry_type": "term",
-      "front": {
-        "text": "na + locative",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "na + locative",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "on (preposition)",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:21:24.710000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "5d",
-        "good": "8d",
-        "easy": "14d"
-      }
-    },
-    {
       "id": "slovak-0347",
       "entry_type": "term",
       "front": {
@@ -1719,43 +1645,6 @@
         "lapses": 0,
         "last_rating": "good",
         "last_reviewed_at": "2026-12-29T08:30:22.537000Z",
-        "next_due_at": "2026-12-30T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "9d",
-        "good": "14d",
-        "easy": "24d"
-      }
-    },
-    {
-      "id": "slovak-0516",
-      "entry_type": "sentence",
-      "front": {
-        "text": "nechcem mlieko; chcem k\u00e1vu",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "nechcem mlieko; chcem k\u00e1vu",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "I don't want milk; I want coffee",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T08:20:57.776000Z",
         "next_due_at": "2026-12-30T16:00:00Z"
       },
       "schedule_previews": {
