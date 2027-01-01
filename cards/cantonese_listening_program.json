@@ -4,17 +4,17 @@
   "title": "Cantonese Vocabulary and Listening",
   "batch_id": "2027-01-01",
   "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T08:34:23.502602Z",
+  "compiled_at": "2027-01-01T08:34:51.382266Z",
   "state_revision": 99,
   "source_revisions": {
-    "cantonese_vocab": 455,
+    "cantonese_vocab": 460,
     "cantonese_sentences": 217
   },
   "daily_progress": {
     "total": 149,
     "new": 28,
-    "review": 72,
-    "done": 49
+    "review": 67,
+    "done": 54
   },
   "processed_event_ids": [
     "61fa1d8a-ef7a-4fcb-8873-48ca652c4b5a",
@@ -439,6 +439,11 @@
     "8053fac2-9097-4ac8-8124-4ea30db7fa4a",
     "dadf22b3-860f-4273-a1ce-52e1feca1ffc",
     "3c08dcc1-905f-4562-9aad-24d39e521927",
+    "2a7c37c6-a83f-4aa0-a9e1-b5523863fc37",
+    "2bbae6ea-c85e-4a64-91fd-360c60689b45",
+    "4856a7b5-fa00-4e22-b0e9-3bbc7146dfa2",
+    "07a6c263-63a7-4169-a050-0003ae9cbb95",
+    "5c06763e-7d2c-471e-8e8a-a6c3d823ebf8",
     "32e027c4-ee53-4683-97e8-288c60646f95",
     "05147303-7d8f-481b-bc77-b95a7152742a",
     "6115bd36-bfc0-4e9d-9e28-cb2423324b2d",
@@ -662,46 +667,6 @@
       "front_text_scale": 1.5
     },
     {
-      "id": "yue-0157",
-      "entry_type": "term",
-      "front": {
-        "text": "to go to work",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "f\u0101an g\u016bng",
-        "notes": "\u8fd4\u5de5",
-        "speak": {
-          "text": "\u8fd4\u5de5",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2027-01-01T08:30:00.772000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2027-01-01T08:20:00.772000Z",
-        "next_due_at": "2027-01-01T08:30:00.772000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
       "id": "cantonese_listening-2026-11-30-yue-0055",
       "front": {
         "text": "",
@@ -728,175 +693,6 @@
       "deck_id": "cantonese_sentences",
       "deck_title": "Cantonese Listening Practice",
       "front_text_scale": 1.0
-    },
-    {
-      "id": "yue-0104",
-      "entry_type": "term",
-      "front": {
-        "text": "to come",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "l\u00e0ih",
-        "notes": "\u569f",
-        "speak": {
-          "text": "\u569f",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T05:51:51.326000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "16d",
-        "easy": "28d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "yue-0028",
-      "entry_type": "term",
-      "front": {
-        "text": "to praise",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "jaan",
-        "notes": "\u8b9a",
-        "speak": {
-          "text": "\u8b9a",
-          "lang": "yue-HK"
-        },
-        "example_sentence": {
-          "text": "\u8001\u5e2b\u8b9a\u6211\u4e2d\u6587\u5beb\u5f97\u597d\u3002",
-          "transliteration": "l\u00f3u s\u012b ja\u01cen ng\u00f3h j\u016bng m\u00e0hn s\u00e9 d\u00e1k h\u00f3u.",
-          "translation": "The teacher praises my Chinese writing as good.",
-          "speak": {
-            "text": "\u8001\u5e2b\u8b9a\u6211\u4e2d\u6587\u5beb\u5f97\u597d\u3002",
-            "lang": "yue-HK"
-          }
-        }
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.9038794698972383,
-        "difficulty": 9.443386141820206,
-        "interval_days": 2,
-        "reviews": 5,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-28T06:14:54.390000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "3d",
-        "good": "4d",
-        "easy": "6d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "yue-0093",
-      "entry_type": "term",
-      "front": {
-        "text": "experience",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "g\u012bngyihm",
-        "notes": "\u7d93\u9a57",
-        "speak": {
-          "text": "\u7d93\u9a57",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.08335671711031604,
-        "difficulty": 9.192797649512254,
-        "interval_days": 1,
-        "reviews": 3,
-        "passing_reviews": 0,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:39:10.554000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
-    },
-    {
-      "id": "yue-0100",
-      "entry_type": "term",
-      "front": {
-        "text": "a plate",
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "d\u00edp (jek) \u00b7 classifier: \u96bb",
-        "notes": "\u789f",
-        "speak": {
-          "text": "\u789f",
-          "lang": "yue-HK"
-        }
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 3.2494117658571677,
-        "difficulty": 6.7404595108297,
-        "interval_days": 3,
-        "reviews": 2,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:42:29.516000Z",
-        "next_due_at": "2026-12-31T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "6d",
-        "good": "8d",
-        "easy": "11d"
-      },
-      "deck_id": "cantonese_vocab",
-      "deck_title": "Cantonese Vocabulary",
-      "front_text_scale": 1.5
     },
     {
       "id": "yue-0147",
