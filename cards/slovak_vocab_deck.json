@@ -5,19 +5,15 @@
   "front_text_scale": 1.5,
   "batch_id": "2027-01-01",
   "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T09:44:23.454731Z",
-  "state_revision": 1879,
+  "compiled_at": "2027-01-01T09:49:05.536040Z",
+  "state_revision": 1883,
   "daily_progress": {
     "total": 84,
-    "new": 2,
-    "review": 4,
-    "done": 78
+    "new": 0,
+    "review": 2,
+    "done": 82
   },
   "processed_event_ids": [
-    "0fa836d8-59d5-48cb-9649-c04e83001811",
-    "dece4d79-ae21-43cc-b6a2-ffba9be92a12",
-    "fdcadc69-f5e1-42fc-8992-291a92520964",
-    "2ff2345d-8298-436d-bb04-3230d1319eda",
     "f34a531b-622e-4c68-92c1-4e35b3caf595",
     "badd4006-1daa-4be9-95a1-4119b5c90bbf",
     "d05a48bb-a64b-40f6-a854-117239c5b8ae",
@@ -1013,133 +1009,13 @@
     "e7c2b68b-608b-48e7-a1cd-c8ee826d4381",
     "d913d6e0-c14c-47c6-8695-94ed3e54bcb5",
     "1674f7d9-dfbd-4e48-bace-01d05eeb59dc",
-    "f8cbe161-3140-4409-b6d1-b3149dc0f4d6"
+    "f8cbe161-3140-4409-b6d1-b3149dc0f4d6",
+    "36c1f082-14a4-4680-8e8f-0b94b38736a4",
+    "a32c48b0-c4a0-4b86-9a7e-dbd0574ab9ef",
+    "03af06d3-d009-4fb6-8255-200222af2933",
+    "f43a2352-a5a6-43ea-a282-977d91669542"
   ],
   "cards": [
-    {
-      "id": "slovak-0489",
-      "entry_type": "term",
-      "front": {
-        "text": "pam\u00e4tat'",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "pam\u00e4tat'",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "to remember",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.6825982499532058,
-        "difficulty": 8.827199671181095,
-        "interval_days": 1,
-        "reviews": 4,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:21:07.153000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "3d",
-        "easy": "4d"
-      }
-    },
-    {
-      "id": "slovak-0498",
-      "entry_type": "term",
-      "front": {
-        "text": "ani \u2026 ani",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ani \u2026 ani",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "neither \u2026 nor",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 2.3065,
-        "difficulty": 2.118103970459016,
-        "interval_days": 2,
-        "reviews": 1,
-        "passing_reviews": 1,
-        "lapses": 0,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-28T08:46:49.976000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "11d",
-        "good": "16d",
-        "easy": "28d"
-      }
-    },
-    {
-      "id": "slovak-0534",
-      "entry_type": "sentence",
-      "front": {
-        "text": "ide ku Katke",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ide ku Katke",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "she is going to Katka's",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
-      "id": "slovak-0535",
-      "entry_type": "sentence",
-      "front": {
-        "text": "ideme k bratovi",
-        "audio": null,
-        "image": null,
-        "speak": {
-          "text": "ideme k bratovi",
-          "lang": "sk-SK"
-        }
-      },
-      "back": {
-        "text": "we are going to my brother's",
-        "notes": null
-      },
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
     {
       "id": "slovak-0492",
       "entry_type": "term",
