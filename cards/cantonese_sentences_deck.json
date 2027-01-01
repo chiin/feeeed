@@ -5,13 +5,13 @@
   "front_text_scale": 1.0,
   "batch_id": "2027-01-01",
   "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T08:26:35.788208Z",
-  "state_revision": 212,
+  "compiled_at": "2027-01-01T08:29:17.602792Z",
+  "state_revision": 217,
   "daily_progress": {
     "total": 43,
-    "new": 7,
-    "review": 24,
-    "done": 12
+    "new": 6,
+    "review": 20,
+    "done": 17
   },
   "processed_event_ids": [
     "32e027c4-ee53-4683-97e8-288c60646f95",
@@ -188,7 +188,12 @@
     "67783bc7-23e4-4540-9135-e32dbccef959",
     "6c39246d-ea88-4244-8d64-a68106cf3b81",
     "69426f68-1b27-465a-bb1a-b340913e58b1",
-    "7f4fe090-11f3-491b-b75d-c32f1d358a74"
+    "7f4fe090-11f3-491b-b75d-c32f1d358a74",
+    "f888cae9-b077-4898-b2a9-1aef3c75f53a",
+    "1d56daf7-f993-4051-9db7-4b4b8fc74d58",
+    "cc188def-0a11-4f7c-a42c-19898341c4e2",
+    "47136008-4e64-4fed-8c06-d628a7ba0228",
+    "ae765a10-da09-4496-abc9-676d624bad71"
   ],
   "cards": [
     {
@@ -293,43 +298,6 @@
         "lapses": 2,
         "last_rating": "hard",
         "last_reviewed_at": "2026-12-29T08:18:40.902000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "2d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-26-yue-0009",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u6211\u53e3\u6e34\uff0c\u60f3\u98f2\u6c34\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "I am thirsty and want to drink water.",
-        "notes": "Ng\u00f3h h\u00e1u gok, s\u00e9ung y\u00e1m s\u00e9ui.\n\n\u6211\u53e3\u6e34\uff0c\u60f3\u98f2\u6c34\u3002\n\n\u98f2 is a transitive verb meaning \u201cto drink\u201d and takes \u6c34 as its object."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.5453452975915527,
-        "difficulty": 9.852704328081865,
-        "interval_days": 1,
-        "reviews": 6,
-        "passing_reviews": 0,
-        "lapses": 2,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T09:01:45.852000Z",
         "next_due_at": "2026-12-29T16:00:00Z"
       },
       "schedule_previews": {
@@ -485,43 +453,6 @@
         "hard": "1d",
         "good": "1d",
         "easy": "1d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-11-28-yue-0027",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "Do you know the answer to this question?",
-        "notes": "n\u00e9ih j\u012b m\u0300h j\u012b n\u00e9i t\u00e0ih ge h\u01cep?\n\n\u4f60\u77e5\u5514\u77e5\u5462\u984c\u5605\u7b54\u6848\uff1f\n\n\u7b54\u6848 is a noun meaning \u201cthe answer,\u201d functioning as the object of the verb phrase."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 0.5149559271698115,
-        "difficulty": 8.895208293611885,
-        "interval_days": 1,
-        "reviews": 4,
-        "passing_reviews": 1,
-        "lapses": 1,
-        "last_rating": "good",
-        "last_reviewed_at": "2026-12-29T05:44:22.832000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "2d",
-        "good": "2d",
-        "easy": "4d"
       }
     },
     {
@@ -858,43 +789,6 @@
       }
     },
     {
-      "id": "cantonese_listening-2026-11-30-yue-0050",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u4eca\u65e5\u5929\u6c23\u5481\u71b1\uff0c\u4e0d\u5982\u7559\u55ba\u5c4b\u4f01\u5566\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "The weather is so hot today; let's just stay home.",
-        "notes": "G\u0101m yaht t\u012bn hei gam yiht, b\u0101t y\u00f9h l\u00e0uh h\u00e1i \u016bk k\u00e9i l\u0101.\n\n\u4eca\u65e5\u5929\u6c23\u5481\u71b1\uff0c\u4e0d\u5982\u7559\u55ba\u5c4b\u4f01\u5566\u3002\n\n\u5929\u6c23 = weather; noun subject of the predicate \u5481\u71b1."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": {
-        "state": "review",
-        "step": null,
-        "stability": 1.2931,
-        "difficulty": 5.112170705601056,
-        "interval_days": 1,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "hard",
-        "last_reviewed_at": "2026-12-29T08:47:35.079000Z",
-        "next_due_at": "2026-12-29T16:00:00Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "4d",
-        "good": "7d",
-        "easy": "11d"
-      }
-    },
-    {
       "id": "cantonese_listening-2026-11-27-yue-0020",
       "front": {
         "text": "",
@@ -1118,31 +1012,6 @@
       }
     },
     {
-      "id": "cantonese_listening-2026-11-30-yue-0056",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u6211\u963f\u7238\u8cb7\u5497\u5572\u80a1\u7968\uff0c\u7b49\u4f62\u5347\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "My dad bought some shares and is waiting for them to go up.",
-        "notes": "Ng\u00f3h a b\u00e0h m\u00e1aih j\u00f3 d\u012b g\u00fa piu, d\u00e1ng k\u00e9uih s\u012bng.\n\n\u6211\u963f\u7238\u8cb7\u5497\u5572\u80a1\u7968\uff0c\u7b49\u4f62\u5347\u3002\n\n\u80a1\u7968 = shares/equities; noun object of \u8cb7\u5497."
-      },
-      "presentation": "audio_only",
-      "available_at": "2026-12-31T16:00:00Z",
-      "scheduler_state": null,
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "2d",
-        "easy": "8d"
-      }
-    },
-    {
       "id": "cantonese_listening-2026-11-30-yue-0057",
       "front": {
         "text": "",
@@ -1215,43 +1084,6 @@
         "hard": "1d",
         "good": "2d",
         "easy": "8d"
-      }
-    },
-    {
-      "id": "cantonese_listening-2026-12-01-yue-0063",
-      "front": {
-        "text": "",
-        "speak": {
-          "text": "\u843d\u96e8\u5587\uff0c\u8a18\u5f97\u5e36\u906e\u3002",
-          "lang": "yue-HK"
-        },
-        "audio": null,
-        "image": null
-      },
-      "back": {
-        "text": "It's raining, remember to bring an umbrella.",
-        "notes": "Lohk y\u00fah la, gei d\u0101k daai j\u0113.\n\n\u843d\u96e8\u5587\uff0c\u8a18\u5f97\u5e36\u906e\u3002\n\n\u906e is a noun meaning 'umbrella'; here it is the object of \u5e36."
-      },
-      "presentation": "audio_only",
-      "available_at": "2027-01-01T08:25:49.170000Z",
-      "scheduler_state": {
-        "state": "relearning",
-        "step": 0,
-        "stability": 0.212,
-        "difficulty": 6.4133,
-        "interval_days": 0,
-        "reviews": 1,
-        "passing_reviews": 0,
-        "lapses": 0,
-        "last_rating": "again",
-        "last_reviewed_at": "2027-01-01T08:15:49.170000Z",
-        "next_due_at": "2027-01-01T08:25:49.170000Z"
-      },
-      "schedule_previews": {
-        "again": "10m",
-        "hard": "1d",
-        "good": "1d",
-        "easy": "1d"
       }
     }
   ]
