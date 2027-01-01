@@ -3,15 +3,15 @@
   "deck_id": "slovak_sentences",
   "title": "Slovak Sentence Practice",
   "front_text_scale": 1.2,
-  "batch_id": "2027-01-01",
-  "batch_date": "2027-01-01",
-  "compiled_at": "2027-01-01T09:50:45.843647Z",
-  "state_revision": 775,
+  "batch_id": "2027-01-02",
+  "batch_date": "2027-01-02",
+  "compiled_at": "2027-01-01T16:30:06.803940Z",
+  "state_revision": 776,
   "daily_progress": {
-    "total": 24,
-    "new": 0,
-    "review": 0,
-    "done": 24
+    "total": 12,
+    "new": 3,
+    "review": 9,
+    "done": 0
   },
   "processed_event_ids": [
     "7a834f9a-b829-4f9c-a602-9e8a87e3a759",
@@ -683,5 +683,414 @@
     "84a96acc-0444-488b-9423-ae5dca8b682e",
     "fd3d9422-1a36-4b91-baf7-a01eef8f6c03"
   ],
-  "cards": []
+  "cards": [
+    {
+      "id": "slovak_reading-2026-09-08-slovak-0021",
+      "front": {
+        "text": "Slovenka Ana spravila na mieste konci knihy.",
+        "speak": {
+          "text": "Slovenka Ana spravila na mieste konci knihy.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "The Slovak woman Ana finished the book at the place.",
+        "notes": "Slovenka Ana spravila na mieste konci knihy\n\nSlovenka is the feminine singular noun indicating a woman of Slovenian origin, functioning as the subject of the sentence."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 4.615763637015237,
+        "difficulty": 9.956143730061,
+        "interval_days": 5,
+        "reviews": 30,
+        "passing_reviews": 2,
+        "lapses": 13,
+        "last_rating": "hard",
+        "last_reviewed_at": "2026-12-28T08:32:45.524000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "6d",
+        "good": "6d",
+        "easy": "8d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0149",
+      "front": {
+        "text": "\u010dak\u00e1m na",
+        "speak": {
+          "text": "\u010dak\u00e1m na",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I am waiting for",
+        "notes": null
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 13.935317174702583,
+        "difficulty": 3.4641142975548855,
+        "interval_days": 14,
+        "reviews": 2,
+        "passing_reviews": 1,
+        "lapses": 0,
+        "last_rating": "easy",
+        "last_reviewed_at": "2026-12-19T12:14:48.209000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "35d",
+        "good": "49d",
+        "easy": "79d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-16-slovak-0153",
+      "front": {
+        "text": "My sa chceme hra\u0165.",
+        "speak": {
+          "text": "My sa chceme hra\u0165.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "We want to play.",
+        "notes": "/\u0266ra\u02d0c/\n\nInfinitive verb meaning to play; used here as a complementary infinitive after chceme (we want)."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 13.826903694354568,
+        "difficulty": 2.111214235785395,
+        "interval_days": 14,
+        "reviews": 2,
+        "passing_reviews": 2,
+        "lapses": 0,
+        "last_rating": "good",
+        "last_reviewed_at": "2026-12-19T12:23:05.253000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "38d",
+        "good": "55d",
+        "easy": "90d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-18-slovak-0399",
+      "front": {
+        "text": "\u017dijeme v malej dedine za Bratislavou.",
+        "speak": {
+          "text": "\u017dijeme v malej dedine za Bratislavou.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "We live in a small village beyond Bratislava.",
+        "notes": "[za \u02c8bracisla\u028bou\u032f]\n\n'za' with the instrumental case expresses position; 'Bratislavou' is the instrumental singular of 'Bratislava'; the phrase means 'beyond (on the far side of) Bratislava', locating the village past the city."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.30254722297079945,
+        "difficulty": 9.842314341823583,
+        "interval_days": 1,
+        "reviews": 7,
+        "passing_reviews": 1,
+        "lapses": 2,
+        "last_rating": "hard",
+        "last_reviewed_at": "2027-01-01T08:46:53.344000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-19-slovak-0401",
+      "front": {
+        "text": "Chod\u00edme k lesu ka\u017ed\u00fd de\u0148.",
+        "speak": {
+          "text": "Chod\u00edme k lesu ka\u017ed\u00fd de\u0148.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "We walk towards the forest every day.",
+        "notes": "/k \u02c8l\u025bsu/\n\nPreposition k + dative (lesu) expressing direction towards a place."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.4531451261859383,
+        "difficulty": 9.770161946653744,
+        "interval_days": 1,
+        "reviews": 7,
+        "passing_reviews": 2,
+        "lapses": 2,
+        "last_rating": "good",
+        "last_reviewed_at": "2027-01-01T09:16:15.693000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-19-slovak-0403",
+      "front": {
+        "text": "Za horami za\u010d\u00edna in\u00e1 krajina.",
+        "speak": {
+          "text": "Za horami za\u010d\u00edna in\u00e1 krajina.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Beyond the mountains begins a different landscape.",
+        "notes": "/za \u02c8\u0266orami/\n\nPreposition za + instrumental (horami) meaning beyond or on the far side of."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.26608598373394327,
+        "difficulty": 9.781435035509714,
+        "interval_days": 1,
+        "reviews": 6,
+        "passing_reviews": 1,
+        "lapses": 2,
+        "last_rating": "good",
+        "last_reviewed_at": "2027-01-01T08:48:42.949000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-19-slovak-0404",
+      "front": {
+        "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
+        "speak": {
+          "text": "Chcem \u00eds\u0165 do mesta na n\u00e1kupy.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "I want to go into town for shopping.",
+        "notes": "/d\u0254 \u02c8m\u025bsta/\n\nPreposition do + genitive (mesta) expressing movement into a town."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.7141261520890895,
+        "difficulty": 7.382336607835277,
+        "interval_days": 1,
+        "reviews": 3,
+        "passing_reviews": 2,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2027-01-01T09:33:10.838000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-19-slovak-0405",
+      "front": {
+        "text": "Idu k mestu pomal\u00fdm krokom.",
+        "speak": {
+          "text": "Idu k mestu pomal\u00fdm krokom.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "They are walking towards the town at a slow pace.",
+        "notes": "/k \u02c8m\u025bstu/\n\nPreposition k + dative (mestu) expressing direction towards a town."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.5955270276569983,
+        "difficulty": 9.435148832876964,
+        "interval_days": 1,
+        "reviews": 5,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2027-01-01T09:36:21.590000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2026-12-20-slovak-0408",
+      "front": {
+        "text": "Otec si na koncert obliekol biely oblek.",
+        "speak": {
+          "text": "Otec si na koncert obliekol biely oblek.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "Dad put on a white suit for the concert.",
+        "notes": "[\u02c8bi\u032feli]\n\n'biely' is the masculine singular adjective 'white'. It agrees in gender, number and case with oblek (masculine inanimate; accusative identical to nominative), describing the suit dad put on."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": {
+        "state": "review",
+        "step": null,
+        "stability": 0.5955270276569983,
+        "difficulty": 9.435148832876964,
+        "interval_days": 1,
+        "reviews": 5,
+        "passing_reviews": 1,
+        "lapses": 1,
+        "last_rating": "good",
+        "last_reviewed_at": "2027-01-01T09:16:19.170000Z",
+        "next_due_at": "2027-01-01T16:00:00Z"
+      },
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "1d",
+        "easy": "1d"
+      }
+    },
+    {
+      "id": "slovak_reading-2027-01-01-slovak-0258",
+      "front": {
+        "text": "Tento st\u00f4l je vo\u013en\u00fd.",
+        "speak": {
+          "text": "Tento st\u00f4l je vo\u013en\u00fd.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "This table is free.",
+        "notes": "/\u02c8\u028b\u0254\u028e\u0272i\u02d0/\n\nvo\u013en\u00fd is a masculine singular nominative adjective meaning \u2018free\u2019 or \u2018available\u2019; here it functions as a predicative adjective describing the table."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      }
+    },
+    {
+      "id": "slovak_reading-2027-01-02-slovak-0288",
+      "front": {
+        "text": "M\u00f4j vnuk je mlad\u00fd p\u00e1n.",
+        "speak": {
+          "text": "M\u00f4j vnuk je mlad\u00fd p\u00e1n.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "My grandson is a young man.",
+        "notes": "/\u02c8\u028bnuk/\n\nMasculine animate noun in the nominative singular meaning 'grandson'; it functions as the subject complement after the copula 'je'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      }
+    },
+    {
+      "id": "slovak_reading-2027-01-02-slovak-0292",
+      "front": {
+        "text": "M\u00f4j man\u017eel je novin\u00e1r.",
+        "speak": {
+          "text": "M\u00f4j man\u017eel je novin\u00e1r.",
+          "lang": "sk-SK"
+        },
+        "audio": null,
+        "image": null
+      },
+      "back": {
+        "text": "My husband is a journalist.",
+        "notes": "/\u02c8man\u0292\u025bl/\n\nMasculine animate noun in the nominative singular meaning 'husband' (male spouse); it functions as the subject complement after the copula 'je'."
+      },
+      "presentation": "text_reading",
+      "available_at": "2027-01-01T16:00:00Z",
+      "scheduler_state": null,
+      "schedule_previews": {
+        "again": "10m",
+        "hard": "1d",
+        "good": "2d",
+        "easy": "8d"
+      }
+    }
+  ]
 }
